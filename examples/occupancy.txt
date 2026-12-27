@@ -1,0 +1,5 @@
+[Select one.] An SM has a maximum of 6 blocks and 1024 threads. Each block has 128 threads. What is the highest occupancy per SM?
+A. 25%
+B. 50%
+C. 75%
+D. 100%

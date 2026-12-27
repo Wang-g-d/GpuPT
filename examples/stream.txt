@@ -1,0 +1,5 @@
+[Select one.] A program enqueues kernel K and then kernel L into the same ordinary CUDA stream. There is no error. Which ordering is guaranteed?
+A. L finishes before K starts.
+B. K finishes before L starts.
+C. Both kernels must run simultaneously.
+D. Their order depends on the number of SMs.

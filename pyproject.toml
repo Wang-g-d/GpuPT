@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpu-p0-q4"
+version = "0.1.0"
+description = "Offline P0 routing, verification and evaluation for GPU programming exercises"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Wang-g-d/GPU-P0-Q4"
+
+[project.scripts]
+p0q4 = "p0q4.__main__:main"
+p0q4-benchmark = "p0q4.benchmark:main"
+p0q4-fetch = "p0q4.fetch:main"
+
+[tool.setuptools]
+packages = ["p0q4"]
+license-files = ["THIRD_PARTY_NOTICES.md"]
