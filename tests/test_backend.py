@@ -6,11 +6,11 @@ import json
 import unittest
 from unittest.mock import patch
 
-from p0q4.__main__ import read_questions
-from p0q4.backend import GGUF
-from p0q4.decisions import parse_input
-from p0q4.router import Router, PROFILES
-from p0q4.runtime import add_runtime_args, open_runtime
+from gpupt.__main__ import read_questions
+from gpupt.backend import GGUF
+from gpupt.decisions import parse_input
+from gpupt.router import Router, PROFILES
+from gpupt.runtime import add_runtime_args, open_runtime
 
 
 SAMPLE = "Select the best statement\nA. First\nB. Second\nC. Third"
@@ -77,7 +77,7 @@ class BackendChecks(unittest.TestCase):
         self.api.free.extend([("ANSWER: C", "limit"), ("A", "eos"), ("C", "eos")])
         r = Router(self.net, "fast").answer(self.single, "adaptive")
         self.assertEqual((r["answer"], r["escalated"], r["calls"]), ("B", True, 3))
-        with patch("p0q4.router.solve", side_effect=AssertionError):
+        with patch("gpupt.router.solve", side_effect=AssertionError):
             r = Router(self.net).answer(self.single, "direct")
         self.assertEqual(r["answer"], "C")
 
@@ -90,7 +90,7 @@ class BackendChecks(unittest.TestCase):
     def test_lazy_runtime(self):
         parser = ArgumentParser()
         add_runtime_args(parser)
-        with patch("p0q4.runtime.serve", side_effect=AssertionError):
+        with patch("gpupt.runtime.serve", side_effect=AssertionError):
             with open_runtime(parser.parse_args([])) as runtime:
                 self.assertTrue(
                     Router(runtime).answer(self.single, "rules")["needs_review"]

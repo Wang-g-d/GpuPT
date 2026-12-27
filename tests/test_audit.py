@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from p0q4 import audit
+from gpupt import audit
 
 
 RESULTS = Path(__file__).resolve().parents[1] / "results"

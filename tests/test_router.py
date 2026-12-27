@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import patch
 from itertools import permutations
-from p0q4.decisions import (
+from gpupt.decisions import (
     parse_input,
     task,
     task_id,
@@ -10,8 +10,8 @@ from p0q4.decisions import (
     combine,
     canonical,
 )
-from p0q4.router import Router
-from p0q4.rules import solve
+from gpupt.router import Router
+from gpupt.rules import solve
 
 STEM = "An SM has a maximum of 8 blocks and 2048 threads. Each block has 192 threads. What is the highest occupancy per SM?"
 Q = "Which statements are correct?\nA. One\nB. Two\nC. Three\nD. Four"
@@ -76,11 +76,11 @@ class RouterChecks(unittest.TestCase):
             return p(re.search(r"(?m)^([A-D])\. " + word, text)[1])
 
         with (
-            patch("p0q4.rules.course", lambda item: pick(item, "One")),
-            patch("p0q4.rules.mapping.solve", lambda item: pick(item, "Two")),
+            patch("gpupt.rules.course", lambda item: pick(item, "One")),
+            patch("gpupt.rules.mapping.solve", lambda item: pick(item, "Two")),
         ):
             self.assertIn("conflict", solve(q)["rejected"])
-        with patch("p0q4.rules.course", lambda item: p("A")):
+        with patch("gpupt.rules.course", lambda item: p("A")):
             self.assertIn("course:rotation", solve(q)["rejected"])
 
     def test_disagreement(self):

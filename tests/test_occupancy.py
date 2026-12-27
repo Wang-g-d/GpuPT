@@ -1,6 +1,6 @@
 import unittest
 
-from p0q4.occupancy import solve
+from gpupt.occupancy import solve
 
 
 def problem(stem, options, multi=False):

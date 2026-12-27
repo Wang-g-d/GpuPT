@@ -1,9 +1,15 @@
-# 在自己的题集上评测 P0 Q4
+# 在自己的题集上评测 GpuPT
 
 先按 [README](../README.md) 配置 GGUF 和 llama-server。在仓库根目录执行下列命令，用随附的练习数据检查输入、推理与计分流程。
 
 ```bash
-python -m p0q4.benchmark --input examples/practice.jsonl --output runs/example --profiles original --modes review
+python -m gpupt.benchmark --input examples/practice.jsonl --output runs/example --profiles original --modes review
+```
+
+CPU 用户请先完成[纯 CPU 部署](cpu.md)。评测命令加 `--cpu`，续跑时保留相同的参数。旧版、CUDA 和 CPU 的评测分别使用不同输出目录。
+
+```bash
+python -m gpupt.benchmark --cpu --input examples/practice.jsonl --output runs/cpu-example --profiles fast --modes whole
 ```
 
 ## 数据格式
@@ -48,7 +54,7 @@ python -m p0q4.benchmark --input examples/practice.jsonl --output runs/example -
 在同一份自有题集上比较历史实验的 17 组配置，执行下面的命令。四档各四种策略，加一组直答。`bounded` 和 `rules` 可以另测，未列入历史 17 组。
 
 ```bash
-python -m p0q4.benchmark --input data/questions.jsonl --output runs/comparison --profiles fast balanced quality original --modes direct whole route review adaptive
+python -m gpupt.benchmark --input data/questions.jsonl --output runs/comparison --profiles fast balanced quality original --modes direct whole route review adaptive
 ```
 
 ## 断点和输出
@@ -56,7 +62,7 @@ python -m p0q4.benchmark --input data/questions.jsonl --output runs/comparison -
 每次评测使用单独的空目录。中断后在原命令末尾加 `--resume`，一个目录同一时间只运行一个评测进程。已经完成时续跑会重新生成 CSV，无需再启动模型。
 
 ```bash
-python -m p0q4.benchmark --input examples/practice.jsonl --output runs/example --profiles original --modes review --resume
+python -m gpupt.benchmark --input examples/practice.jsonl --output runs/example --profiles original --modes review --resume
 ```
 
 - `checkpoint.jsonl` 逐题写入，首行记录运行指纹。指纹覆盖规范化后的题集及顺序、评分标签、推理参数、包内 Python 源码以及实际存在的模型和服务器可执行文件内容。环境变量通过解析后的参数生效。更换数据、程序或模型时用新目录。指纹不会检测显卡、驱动或动态库变化。
@@ -68,7 +74,7 @@ python -m p0q4.benchmark --input examples/practice.jsonl --output runs/example -
 在仓库根目录运行下列命令，只需 Python 标准库，无需显卡、模型或原始试卷。
 
 ```bash
-python -m p0q4.audit
+python -m gpupt.audit
 ```
 
 成功时输出 `Verified 2907 observations, 34 summary rows, 714 numeric metrics.`。命令从 [匿名逐条记录](../results/observations.csv) 读取 171 × 17 条记录，检查每个配置的题目是否齐全、题型和子集标签是否一致，再调用与新评测相同的统计函数，按全量和期末子集重新计算 [历史汇总](../results/summary.csv) 全部 34 行、每行 21 项数值。缺行、重复记录或指标不符时命令以非零状态退出。也可以用 `--results 目录` 检查这两个 CSV 的本地副本。

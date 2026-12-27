@@ -2,7 +2,7 @@ import unittest
 from fractions import Fraction
 from itertools import product
 
-from p0q4 import simt
+from gpupt import simt
 
 
 def question(stem, options):

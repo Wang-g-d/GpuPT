@@ -37,7 +37,7 @@ def read_questions(stream, lines, kind):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(
-        description="P0 Q4 | GPU programming multiple-choice practice"
+        description="GpuPT | GPU programming multiple-choice practice"
     )
     parser.add_argument("--version", action="version", version=__version__)
     parser.add_argument(
@@ -88,7 +88,7 @@ def main(argv=None):
                 if args.file:
                     stream.close()
     except (ValueError, OSError, RuntimeError) as exc:
-        parser.exit(2, f"p0q4: {exc}\n")
+        parser.exit(2, f"gpupt: {exc}\n")
 
 
 if __name__ == "__main__":

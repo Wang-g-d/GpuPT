@@ -7,7 +7,7 @@ from contextlib import nullcontext, redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
-from p0q4 import benchmark
+from gpupt import benchmark
 
 
 def rows(path):

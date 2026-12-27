@@ -1,4 +1,4 @@
-"""Question format, prompt templates and model-output parsing for P0 Q4."""
+"""Question format, prompt templates and model-output parsing for GpuPT."""
 
 import re
 from dataclasses import dataclass

@@ -1,3 +1,3 @@
-"""Offline multiple-choice inference for GPU programming exercises."""
+"""Legacy module path for existing python -m p0q4[.command] invocations."""
 
-__version__ = "0.1.0"
+from gpupt import __path__, __version__

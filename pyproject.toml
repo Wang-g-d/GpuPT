@@ -3,21 +3,25 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "gpu-p0-q4"
-version = "0.1.0"
-description = "Offline P0 routing, verification and evaluation for GPU programming exercises"
+name = "GpuPT"
+version = "0.2.0"
+description = "Offline GPU programming practice and evaluation with Qwen on CPU or CUDA"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/Wang-g-d/GPU-P0-Q4"
+Repository = "https://github.com/Wang-g-d/GpuPT"
 
 [project.scripts]
-p0q4 = "p0q4.__main__:main"
-p0q4-benchmark = "p0q4.benchmark:main"
-p0q4-fetch = "p0q4.fetch:main"
+gpupt = "gpupt.__main__:main"
+gpupt-benchmark = "gpupt.benchmark:main"
+gpupt-fetch = "gpupt.fetch:main"
+gpupt-audit = "gpupt.audit:main"
+p0q4 = "gpupt.__main__:main"
+p0q4-benchmark = "gpupt.benchmark:main"
+p0q4-fetch = "gpupt.fetch:main"
 
 [tool.setuptools]
-packages = ["p0q4"]
+packages = ["gpupt", "p0q4"]
 license-files = ["THIRD_PARTY_NOTICES.md"]

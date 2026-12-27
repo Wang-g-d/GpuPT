@@ -1,4 +1,4 @@
-"""Fetch the pinned GGUF and, optionally, the Windows CUDA 12.4 server."""
+"""Fetch the pinned GGUF and, optionally, a Windows x64 CPU or CUDA server."""
 
 import argparse
 import hashlib
@@ -25,6 +25,9 @@ RELEASE_URL = "https://github.com/ggml-org/llama.cpp/releases/download/b13409/"
 WINDOWS_ASSETS = {
     "llama-b13409-bin-win-cuda-12.4-x64.zip": "bca96a6734b4a03e6229bc773047752a70a337951311450c339402c9fee24fba",
     "cudart-llama-bin-win-cuda-12.4-x64.zip": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+}
+WINDOWS_CPU_ASSETS = {
+    "llama-b13409-bin-win-cpu-x64.zip": "ad24386308a83f5c28ecb31343afad4c801374958711b6633c139774f0dee8db",
 }
 CHUNK = 1024 * 1024
 
@@ -110,8 +113,20 @@ def _download(url, dest, expected, size=None):
     _publish(part, dest)
 
 
+def _reject_runtime_link(path):
+    # lstat catches Windows directory junctions on Python 3.10 and 3.11 too.
+    try:
+        info = path.lstat()
+    except FileNotFoundError:
+        return
+    if stat.S_ISLNK(info.st_mode) or (
+        getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT
+    ):
+        raise ValueError(f"Refusing runtime link {path}")
+
+
 def _unpack(archives, directory):
-    # Both archives are hash-checked first. Flatten only the server, its DLLs
+    # All archives are hash-checked first. Flatten only the server, its DLLs
     # and license notices, and check all conflicts before publishing any file.
     with tempfile.TemporaryDirectory(dir=directory) as tmp:
         staged = {}
@@ -150,8 +165,7 @@ def _unpack(archives, directory):
         pending = []
         for src in staged.values():
             dest = directory / src.name
-            if dest.is_symlink():
-                raise ValueError(f"Refusing runtime symlink {dest}")
+            _reject_runtime_link(dest)
             if dest.exists():
                 _check(dest, _sha256(src), src.stat().st_size)
             else:
@@ -172,7 +186,12 @@ def main(argv=None):
     mode.add_argument(
         "--windows-cuda",
         action="store_true",
-        help="Also install runtime/llama-server.exe",
+        help="Also install CUDA 12.4 server at runtime/llama-server.exe",
+    )
+    mode.add_argument(
+        "--windows-cpu",
+        action="store_true",
+        help="Also install CPU server at runtime/cpu/llama-server.exe",
     )
     args = parser.parse_args(argv)
     try:
@@ -181,15 +200,21 @@ def main(argv=None):
         else:
             _download(MODEL_URL, args.model, MODEL_SHA256, MODEL_SIZE)
         print(f"Verified {args.model} SHA256 {MODEL_SHA256}")
-        if args.windows_cuda:
+        if args.windows_cuda or args.windows_cpu:
             runtime = Path("runtime")
             cache = runtime / ".downloads"
-            if runtime.is_symlink() or cache.is_symlink():
-                raise ValueError("Refusing runtime or download cache symlink")
-            for name, digest in WINDOWS_ASSETS.items():
+            target = runtime / "cpu" if args.windows_cpu else runtime
+            assets = WINDOWS_CPU_ASSETS if args.windows_cpu else WINDOWS_ASSETS
+            backend = "CPU" if args.windows_cpu else "CUDA 12.4"
+            _reject_runtime_link(runtime)
+            _reject_runtime_link(cache)
+            _reject_runtime_link(target)
+            for name, digest in assets.items():
+                _reject_runtime_link(cache / name)
                 _download(RELEASE_URL + name, cache / name, digest)
-            _unpack([cache / name for name in WINDOWS_ASSETS], runtime)
-            print("Installed runtime/llama-server.exe (b13409, CUDA 12.4)")
+            target.mkdir(exist_ok=True)
+            _unpack([cache / name for name in assets], target)
+            print(f"Installed {target.as_posix()}/llama-server.exe (b13409, {backend})")
     except (OSError, ValueError, http.client.HTTPException, zipfile.BadZipFile) as exc:
         parser.error(str(exc))
 

@@ -5,8 +5,8 @@ import unittest
 from itertools import permutations
 from unittest.mock import patch
 
-from p0q4.decisions import parse_input
-from p0q4.rules import solve
+from gpupt.decisions import parse_input
+from gpupt.rules import solve
 
 
 STEM = (
@@ -66,7 +66,7 @@ class RuleDispatchTests(unittest.TestCase):
         self.assertEqual(solve(q)["answer"], "B")
 
     def test_unstable_position(self):
-        with patch("p0q4.rules.course", return_value={"answer": "A"}):
+        with patch("gpupt.rules.course", return_value={"answer": "A"}):
             result = solve(parse_input(SIMPLE, "single"))
         self.assertIn("course:rotation", result["rejected"])
         self.assertEqual(result["answer"], "")
@@ -76,8 +76,8 @@ class RuleDispatchTests(unittest.TestCase):
             return {"answer": re.search(r"(?m)^([A-D])\. " + word, text)[1]}
 
         with (
-            patch("p0q4.rules.course", lambda q: pick(q.tagged, "One")),
-            patch("p0q4.rules.mapping.solve", lambda text: pick(text, "Two")),
+            patch("gpupt.rules.course", lambda q: pick(q.tagged, "One")),
+            patch("gpupt.rules.mapping.solve", lambda text: pick(text, "Two")),
         ):
             result = solve(parse_input(SIMPLE, "single"))
         self.assertIn("conflict", result["rejected"])
@@ -88,7 +88,7 @@ class RuleDispatchTests(unittest.TestCase):
             SIMPLE.replace("Pick one value.", "Which value is incorrect?"), "single"
         )
         with patch(
-            "p0q4.rules.mapping.solve",
+            "gpupt.rules.mapping.solve",
             side_effect=AssertionError("Unexpected dispatch"),
         ):
             self.assertEqual(solve(q)["answer"], "")

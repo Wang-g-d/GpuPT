@@ -4,8 +4,8 @@
 
 The following files are adapted from [Wzhongkai/UCAS-GPU-Study-Flow at b790246](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/tree/b790246f0941478d275ea3491ce6ea77ac0e525c).
 
-- `p0q4/course_checks.py` contains the bounded GPU exercise solvers from [src/course_checks.py](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/blob/b790246f0941478d275ea3491ce6ea77ac0e525c/src/course_checks.py) and their GPU-specific fallback checks from [src/course_reasoning.py](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/blob/b790246f0941478d275ea3491ce6ea77ac0e525c/src/course_reasoning.py). The latter are inlined, with semester date lookup omitted.
-- `p0q4/course_parser.py` contains `parse` and its regular expressions from [src/search.py](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/blob/b790246f0941478d275ea3491ce6ea77ac0e525c/src/search.py). Only the imports used by this parser are included.
+- `gpupt/course_checks.py` contains the bounded GPU exercise solvers from [src/course_checks.py](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/blob/b790246f0941478d275ea3491ce6ea77ac0e525c/src/course_checks.py) and their GPU-specific fallback checks from [src/course_reasoning.py](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/blob/b790246f0941478d275ea3491ce6ea77ac0e525c/src/course_reasoning.py). The latter are inlined, with semester date lookup omitted.
+- `gpupt/course_parser.py` contains `parse` and its regular expressions from [src/search.py](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/blob/b790246f0941478d275ea3491ce6ea77ac0e525c/src/search.py). Only the imports used by this parser are included.
 
 The Python code has been reformatted. The [upstream license](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/blob/b790246f0941478d275ea3491ce6ea77ac0e525c/LICENSE) applies to both files.
 

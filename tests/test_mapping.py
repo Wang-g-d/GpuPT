@@ -1,6 +1,6 @@
 import unittest
 
-from p0q4.mapping import bank_profile, launch, mixed_warps, solve, tile_input
+from gpupt.mapping import bank_profile, launch, mixed_warps, solve, tile_input
 
 
 def quiz(stem, *options):

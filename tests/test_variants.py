@@ -2,8 +2,8 @@
 
 import random
 import unittest
-from p0q4.decisions import parse_input
-from p0q4.rules import solve
+from gpupt.decisions import parse_input
+from gpupt.rules import solve
 
 
 class ParameterChecks(unittest.TestCase):

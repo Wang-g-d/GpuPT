@@ -3,14 +3,16 @@
 import hashlib
 import io
 import os
+import stat
 import tempfile
 import unittest
 import zipfile
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
-from p0q4 import fetch
+from gpupt import fetch
 
 
 MODEL = b"GGUF mock data"
@@ -140,6 +142,51 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(Path("runtime/ggml.dll").read_bytes(), b"ggml")
         self.assertEqual(Path("runtime/cudart.dll").read_bytes(), b"cuda")
         self.assertFalse(Path("runtime/other.exe").exists())
+
+    def test_windows_cpu_uses_one_archive_and_preserves_cuda(self):
+        self.install()
+        cpu = zip_bytes({"bin/llama-server.exe": b"cpu", "bin/ggml.dll": b"cpu-dll"})
+        name = "llama-b13409-bin-win-cpu-x64.zip"
+        self.assertEqual(list(fetch.WINDOWS_CPU_ASSETS), [name])
+        self.urlopen.side_effect = [Response(cpu)]
+        with patch.object(fetch, "WINDOWS_CPU_ASSETS", {name: digest(cpu)}):
+            self.invoke("--windows-cpu")
+            self.invoke("--windows-cpu")
+        request = self.urlopen.call_args.args[0]
+        self.assertEqual(request.full_url, fetch.RELEASE_URL + name)
+        self.assertEqual((Path("runtime/.downloads") / name).read_bytes(), cpu)
+        self.assertEqual(Path("runtime/cpu/llama-server.exe").read_bytes(), b"cpu")
+        self.assertEqual(Path("runtime/cpu/ggml.dll").read_bytes(), b"cpu-dll")
+        self.assertEqual(Path("runtime/llama-server.exe").read_bytes(), b"server")
+        self.assertEqual(Path("runtime/ggml.dll").read_bytes(), b"ggml")
+        self.assertFalse(Path("runtime/cpu/cudart.dll").exists())
+
+    def test_cpu_rejects_corrupt_zip_with_custom_model(self):
+        Path("local.gguf").write_bytes(MODEL)
+        self.urlopen.side_effect = [Response(b"invalid")]
+        self.invoke("--windows-cpu", "--model", "local.gguf", error="SHA256")
+        self.assertFalse(Path("runtime/cpu/llama-server.exe").exists())
+
+    def test_cpu_mutually_exclusive_options(self):
+        for other in ("--verify", "--windows-cuda"):
+            with self.subTest(other=other):
+                self.invoke("--windows-cpu", other, error="--windows-cpu")
+        self.urlopen.assert_not_called()
+
+    def test_cpu_rejects_directory_junction(self):
+        # A real junction or symlink may need special privileges in Windows CI.
+        Path("local.gguf").write_bytes(MODEL)
+        junction = SimpleNamespace(
+            st_mode=stat.S_IFDIR, st_file_attributes=stat.FILE_ATTRIBUTE_REPARSE_POINT
+        )
+        original = Path.lstat
+
+        def lstat(path):
+            return junction if path == Path("runtime/cpu") else original(path)
+
+        with patch.object(Path, "lstat", lstat):
+            self.invoke("--windows-cpu", "--model", "local.gguf", error="runtime link")
+        self.urlopen.assert_not_called()
 
     def test_verify_both_archives_before_install(self):
         self.install(error="SHA256", corrupt=True)

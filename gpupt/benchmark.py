@@ -10,7 +10,7 @@ from pathlib import Path
 
 from .decisions import canonical, parse_input
 from .router import MODES, PROFILES, Router
-from .runtime import add_runtime_args, open_runtime
+from .runtime import add_runtime_args, open_runtime, resolve_runtime_args
 
 
 def load_cases(path):
@@ -151,6 +151,7 @@ def write_csv(path, rows):
 
 
 def run(args):
+    resolve_runtime_args(args)
     cases = load_cases(args.input)
     plan = groups(args.profiles, args.modes)
     args.output.mkdir(exist_ok=True, parents=True)

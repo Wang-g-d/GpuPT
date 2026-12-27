@@ -18,10 +18,16 @@ from .fetch import DEFAULT_MODEL
 from .router import PROFILES
 
 
-def find_server():
-    if value := os.environ.get("P0Q4_SERVER"):
-        return Path(value)
+def find_server(cpu=False):
     name = "llama-server.exe" if os.name == "nt" else "llama-server"
+    if cpu:
+        if value := os.environ.get("GPUPT_CPU_SERVER"):
+            return Path(value)
+        candidate = Path("runtime") / "cpu" / name
+        if candidate.is_file():
+            return candidate
+    if value := os.environ.get("GPUPT_SERVER") or os.environ.get("P0Q4_SERVER"):
+        return Path(value)
     candidate = Path("runtime") / name
     if candidate.is_file():
         return candidate
@@ -32,27 +38,52 @@ def find_server():
 def add_runtime_args(parser):
     group = parser.add_argument_group("llama.cpp")
     group.add_argument(
+        "--cpu",
+        action="store_true",
+        help="Disable GPU offload, prefer runtime/cpu and use one slot by default",
+    )
+    group.add_argument(
         "--model",
         type=Path,
-        default=Path(os.environ.get("P0Q4_MODEL") or DEFAULT_MODEL),
+        default=Path(
+            os.environ.get("GPUPT_MODEL")
+            or os.environ.get("P0Q4_MODEL")
+            or DEFAULT_MODEL
+        ),
         help="Qwen3.5-4B GGUF file",
     )
     group.add_argument(
         "--server",
         type=Path,
-        default=find_server(),
         help="Path to the llama-server executable",
     )
     group.add_argument(
-        "--slots", type=int, default=4, help="Parallel option slots (default 4)"
+        "--slots", type=int, help="Parallel option slots (default 1 on CPU, 4 on GPU)"
     )
     group.add_argument(
         "--ctx", type=int, default=6144, help="Context tokens per slot (default 6144)"
     )
     group.add_argument(
-        "--gpu-layers", type=int, default=99, help="Offloaded layers, 0 for CPU"
+        "--gpu-layers", type=int, help="Offloaded layers (default 99, 0 for CPU)"
     )
     group.add_argument("--threads", type=int, default=6, help="CPU worker threads")
+
+
+def resolve_runtime_args(args):
+    """Resolve the effective settings before validation or checkpoint hashing."""
+    if args.cpu and args.gpu_layers not in (None, 0):
+        raise ValueError("--cpu conflicts with nonzero --gpu-layers")
+    args.cpu = args.cpu or args.gpu_layers == 0
+    if args.gpu_layers is None:
+        args.gpu_layers = 0 if args.cpu else 99
+    if args.slots is None:
+        args.slots = 1 if args.cpu else 4
+    if args.server is None:
+        args.server = find_server(cpu=args.cpu)
+    if min(args.slots, args.ctx, args.threads) < 1 or args.gpu_layers < 0:
+        raise ValueError(
+            "Slots, context and threads must be positive. GPU layers must be nonnegative."
+        )
 
 
 class LocalOnly(HTTPRedirectHandler):
@@ -61,8 +92,9 @@ class LocalOnly(HTTPRedirectHandler):
 
 
 class Client:
-    def __init__(self, port, key):
+    def __init__(self, port, key, timeout=900):
         self.base = f"http://127.0.0.1:{port}/"
+        self.timeout = timeout
         self.headers = {
             "Content-Type": "application/json",
             "Authorization": "Bearer " + key,
@@ -76,7 +108,7 @@ class Client:
         )
         try:
             with build_opener(ProxyHandler({}), LocalOnly()).open(
-                req, timeout=1 if path == "health" else 900
+                req, timeout=1 if path == "health" else self.timeout
             ) as r:
                 return json.load(r)
         except HTTPError as exc:
@@ -93,19 +125,20 @@ class Client:
 @contextmanager
 def serve(args):
     if not args.server or not args.server.is_file():
+        option = "--windows-cpu" if args.cpu else "--windows-cuda"
         raise FileNotFoundError(
-            "llama-server missing. Set --server or see README for runtime setup."
+            f"llama-server missing. Set --server or on Windows x64 run python -m gpupt.fetch {option}."
         )
     if not args.model.is_file():
         raise FileNotFoundError(
-            f"Missing {args.model}. Run python -m p0q4.fetch or set --model."
+            f"Missing {args.model}. Run python -m gpupt.fetch or set --model."
         )
     binary = args.server.resolve()
     with socket.socket() as sock:
         sock.bind(("127.0.0.1", 0))
         port = sock.getsockname()[1]
     key = secrets.token_urlsafe(32)
-    api = Client(port, key)
+    api = Client(port, key, timeout=3600 if args.cpu else 900)
     cmd = [
         str(binary),
         "-m",
@@ -139,6 +172,9 @@ def serve(args):
         str(args.threads),
     ]
     env = os.environ.copy()
+    if args.cpu:
+        cmd.extend(["--device", "none", "--no-kv-offload", "--no-op-offload"])
+        env["CUDA_VISIBLE_DEVICES"] = "-1"
     if os.name != "nt":
         env["LD_LIBRARY_PATH"] = os.pathsep.join(
             filter(None, [str(binary.parent), env.get("LD_LIBRARY_PATH")])
@@ -200,9 +236,6 @@ class Runtime:
 
 @contextmanager
 def open_runtime(args):
-    if min(args.slots, args.ctx, args.threads) < 1 or args.gpu_layers < 0:
-        raise ValueError(
-            "Slots, context and threads must be positive. GPU layers must be nonnegative."
-        )
+    resolve_runtime_args(args)
     with ExitStack() as stack:
         yield Runtime(args, stack)
