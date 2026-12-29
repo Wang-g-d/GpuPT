@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "GpuPT"
-version = "0.5.1"
+version = "0.5.2"
 description = "Offline GPU programming practice and evaluation with Qwen on CPU or CUDA"
 readme = "README.md"
 requires-python = ">=3.10"

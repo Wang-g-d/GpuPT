@@ -59,12 +59,13 @@ class CourseDataTests(unittest.TestCase):
         ids = {r["slide_id"] for r in read(KB / "slides_index.json")}
         with tempfile.TemporaryDirectory() as tmp:
             target = Path(tmp) / "course.jsonl"
-            self.assertEqual(combine_notes(target, KB), 6076)
+            self.assertEqual(combine_notes(target, KB), 6215)
             with self.assertRaisesRegex(ValueError, "already exists"):
                 combine_notes(target, KB)
             combined = rows(target)
         offset = 0
-        for name, n in (("clean", 1182), ("astra_core", 324), ("book", 4546), ("official", 24)):
+        for name, n in (("clean", 1182), ("astra_core", 324), ("confusions", 139),
+                        ("book", 4546), ("official", 24)):
             notes = rows(KB / (name + ".jsonl"))
             self.assertEqual(len(notes), n)
             self.assertEqual(combined[offset:offset + n], notes)
@@ -75,6 +76,18 @@ class CourseDataTests(unittest.TestCase):
             if name == "book":
                 self.assertEqual(sorted(Counter(r["title"] for r in notes).values()), [878, 3668])
                 self.assertTrue(all(r["location"] and r["fragments"] for r in notes))
+
+    def test_contrast_cards(self):
+        path = KB / "confusions.jsonl"
+        stats = read(ROOT / "experiments/knowledge/teacher_stats.json")
+        self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), stats["sha"])
+        parents = {r["slide_id"]: r["sources"] for r in rows(KB / "astra_core.jsonl")}
+        cards = rows(path)
+        self.assertEqual(len(cards), stats["selected"])
+        for card in cards:
+            self.assertTrue(card["accepted"])
+            self.assertEqual(card["model"], stats["model"])
+            self.assertEqual(card["sources"], parents[card["parent"]])
 
     def test_evaluation_files(self):
         for split, count in DATASETS.items():

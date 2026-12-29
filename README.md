@@ -2,7 +2,7 @@
 
 用 **Qwen3.5-4B Q4_K_M** 在本地练习 GPU 架构与 CUDA 编程选择题。可导入图片、粘贴截图、使用摄像头或输入文字。桌面端先显示可编辑的 OCR 草稿，由你核对后提交。支持单选、多选、不定项和 JSONL 批量评测。
 
-**v0.5.1** 随源码提供[课程知识库、历年试题、训练数据和实验记录](resources/README.md)。[讲义 PDF 和全套切图](https://github.com/Wang-g-d/GpuPT/releases/tag/v0.5.1) 可单独下载。纯 CPU 和 CUDA 均可用，模型、运行库和可选 OCR 依赖准备好后可断网运行。
+**v0.5.2** 随源码提供[课程知识库、历年试题、训练数据和实验记录](resources/README.md)。[讲义 PDF 和全套切图](https://github.com/Wang-g-d/GpuPT/releases/tag/v0.5.1) 可单独下载。纯 CPU 和 CUDA 均可用，模型、运行库和可选 OCR 依赖准备好后可断网运行。
 
 [课程资料](#课程资料) · [桌面版](#桌面版) · [纯 CPU 部署](docs/cpu.md) · [命令行](#快速开始) · [OCR 录入](docs/experiments-034.md) · [检索与复核](docs/accuracy-3060.md) · [评测](docs/evaluation.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
@@ -11,11 +11,11 @@
 | 想做什么 | 从哪里开始 |
 | --- | --- |
 | 复习课程 | [期末复习路线](resources/study/review.md)含 34 张配图，可跳转到[十个讲义区块](resources/knowledge/README.md#章节索引)查阅 1,422 张幻灯片的转写 |
-| 检索知识点 | [知识库](resources/knowledge/README.md)含清洗讲义、双语概念卡、CUDA 文档卡和两本教材的 4,546 段正文，另附[预建向量索引](resources/indices/README.md) |
+| 检索知识点 | [知识库](resources/knowledge/README.md)含清洗讲义、双语概念卡、易混概念卡、CUDA 文档卡和两本教材的 4,546 段正文，另附[预建向量索引](resources/indices/README.md) |
 | 做题与核对 | [2023–2025 年四套真题与讲评](resources/evaluation/exams/README.md)、[171 题回归集及另三组评测题](resources/evaluation/README.md)、[分卷练习和训练样本](resources/training/README.md) |
 | 复查实验 | [逐题结果与对照报告](resources/experiments/README.md)可按题号关联参考答案，含各组检索到的资料编号和复现范围 |
 
-直接阅读资料无需模型。克隆仓库或下载[该版本源码](https://github.com/Wang-g-d/GpuPT/archive/refs/tags/v0.5.1.zip)后，可在根目录执行以下命令。第一条在本地合并 6,076 条检索材料，第二条按需下载并校验 711 页讲义与 1,422 张切图。两条命令相互独立。
+直接阅读资料无需模型。克隆仓库或下载[该版本源码](https://github.com/Wang-g-d/GpuPT/archive/refs/tags/v0.5.2.zip)后，可在根目录执行以下命令。第一条在本地合并 6,215 条检索材料，第二条按需下载并校验 711 页讲义与 1,422 张切图。两条命令相互独立。
 
 ```bash
 python -m gpupt.materials --combine data/course.jsonl

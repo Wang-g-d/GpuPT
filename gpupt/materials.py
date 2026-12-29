@@ -15,7 +15,7 @@ from .evidence import SlideIndex
 RELEASE_URL = "https://github.com/Wang-g-d/GpuPT/releases/download/v0.5.1/"
 DEFAULT_DIRECTORY = Path("resources/lecture")
 KNOWLEDGE = Path("resources/knowledge")
-NOTES = ("clean.jsonl", "astra_core.jsonl", "book.jsonl", "official.jsonl")
+NOTES = ("clean.jsonl", "astra_core.jsonl", "confusions.jsonl", "book.jsonl", "official.jsonl")
 SLIDE_COUNT = 1422
 ASSETS = {
     "lecture.pdf": (

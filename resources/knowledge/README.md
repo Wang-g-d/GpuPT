@@ -16,14 +16,15 @@ python -m gpupt --cpu --mode retry --profile fast --notes resources/knowledge/cl
 | [slides_structured.jsonl](slides_structured.jsonl) | 1,422 | 1,305 | 讲义全文 OCR 与课程区块、页码、上下半页、置信度。原始检索对照使用此版 |
 | [clean.jsonl](clean.jsonl) | 1,182 | 1,182 | 清理导航页、练习和少文字页面后合并重复页。`sources` 对应原始页面编号 |
 | [astra_core.jsonl](astra_core.jsonl) | 324 | 324 | [双语概念卡的整理方法](astra_notes.md)，依据 522 页讲义，`sources` 可回查课件。模型整理可能出错 |
+| [confusions.jsonl](confusions.jsonl) | 139 | 139 | 35B 模型基于双语概念卡与讲义整理的易混点。`parent` 对应双语卡，`sources` 对应原页。由同一模型二次筛选，仍需人工核实 |
 | [official.jsonl](official.jsonl) | 24 | 24 | 参照 11 个 NVIDIA CUDA 文档页面手工摘写，`sources` 指向原网页，`section` 给出章节。在线文档会更新 |
 | [book.jsonl](book.jsonl) | 4,546 | 4,546 | 两本英文教材的检索片段。按 `title`、`location`、`fragments` 和 `sources` 回查 |
 
 ## 合并检索
 
-在仓库根目录运行 `python -m gpupt.materials --combine data/course.jsonl`。合并顺序为清洗讲义、双语概念卡、教材、CUDA 文档卡。共 6,076 条，保留来源字段。程序检查编号和可索引性，并拒绝覆盖已有文件。通过 `--notes data/course.jsonl` 启用 BM25 检索。
+在仓库根目录运行 `python -m gpupt.materials --combine data/course.jsonl`。合并顺序为清洗讲义、双语概念卡、易混概念卡、教材、CUDA 文档卡。共 6,215 条，保留来源字段。程序检查编号和可索引性，并拒绝覆盖已有文件。通过 `--notes data/course.jsonl` 启用 BM25 检索。
 
-[预建向量索引](../indices/README.md)只匹配原始讲义。合并库不包含历史实验 P1-3 引入的 139 条易混概念卡，详见[实验记录](../experiments/README.md)。
+[预建向量索引](../indices/README.md)只匹配原始讲义。合并顺序与历史 P1-4 的输入一致，各组差异见[实验记录](../experiments/README.md)。
 
 ## 讲义原件
 

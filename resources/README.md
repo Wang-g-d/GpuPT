@@ -4,7 +4,7 @@
 
 | 目录 | 内容 | 如何使用 |
 | --- | --- | --- |
-| [knowledge](knowledge/README.md) | 1,422 张幻灯片的 OCR、版面框、1,182 条清洗讲义、324 张双语概念卡、4,546 段教材正文、24 张 CUDA 文档卡 | 用 `slide_id` 查原页，教材另有书名、位置和原始片段编号 |
+| [knowledge](knowledge/README.md) | 1,422 张幻灯片的 OCR、版面框、1,182 条清洗讲义、324 张双语概念卡、139 张易混概念卡、4,546 段教材正文、24 张 CUDA 文档卡 | 用 `slide_id` 查原页，教材另有书名、位置和原始片段编号 |
 | [study](study/README.md) | 课程大纲、复习稿、34 张配图、73 个主题段 | 直接阅读 Markdown |
 | [indices](indices/README.md) | 讲义向量与两份评测查询缓存 | 仅 `slides.npz` 可传给 `--vectors`，匹配原始讲义 |
 | [evaluation](evaluation/README.md) | 171 道往年题、412 道开发题、50 道模拟题、48 道调参题，另有[四套真题与讲评](evaluation/exams/README.md) | 自测用 `questions.jsonl`，计分用 `benchmark.jsonl` |
@@ -22,7 +22,7 @@ python -m unittest tests.test_course_vectors
 
 ## 启用检索
 
-合并知识库时只读清洗讲义、概念卡、教材和 CUDA 文档卡，保留原始出处。第一条命令离线运行一次即可。第二条需要按[安装说明](../README.md#快速开始)准备模型和运行库，纯 CPU 用户可追加 `--cpu`。
+6,215 条检索材料来自清洗讲义、双语概念卡、易混概念卡、教材和 CUDA 文档卡，合并后保留原始出处。第一条命令离线运行一次即可。第二条需要按[安装说明](../README.md#快速开始)准备模型和运行库，纯 CPU 用户可追加 `--cpu`。
 
 ```bash
 python -m gpupt.materials --combine data/course.jsonl
@@ -45,4 +45,4 @@ python -m gpupt.materials --lecture
 
 项目维护者已确认本版本获准公开分发所收录的讲义、试题及两本教材的正文片段。作者、出版者和资料提供方保留相应权利。本次公开分发不额外授予下游再分发许可。引用时请保留原作者、书名、讲义页码和原始来源。GPU-Course-Lab 的原创题目、解析和编排沿用非商用学习研究说明。详见[第三方声明](../THIRD_PARTY_NOTICES.md)。
 
-本目录收录 GpuPT 实际使用的课程资料。外部对照系统的整库备份、其他书籍、个人记录、原始运行日志和模型权重不在其中。部分历史实验使用的易混概念卡仅留有[统计及摘要](experiments/knowledge/teacher_stats.json)，复现范围见[实验说明](experiments/README.md)。
+本目录收录 GpuPT 实际使用的课程资料。外部对照系统的整库备份、其他书籍、个人记录、原始运行日志和模型权重不在其中。历史检索实验采用的语料组合和计分方法见[实验说明](experiments/README.md)。

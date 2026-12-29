@@ -18,7 +18,7 @@
 
 ## Windows 快速安装
 
-在 PowerShell 中执行。已有仓库时直接进入仓库根目录。也可以下载 [v0.5.1 源码压缩包](https://github.com/Wang-g-d/GpuPT/archive/refs/tags/v0.5.1.zip) 并进入解压后的目录。
+在 PowerShell 中执行。已有仓库时直接进入仓库根目录。也可以下载 [v0.5.2 源码压缩包](https://github.com/Wang-g-d/GpuPT/archive/refs/tags/v0.5.2.zip) 并进入解压后的目录。
 
 ```powershell
 git clone https://github.com/Wang-g-d/GpuPT.git
