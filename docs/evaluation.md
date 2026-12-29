@@ -32,7 +32,7 @@ python -m gpupt.benchmark --cpu --input examples/practice.jsonl --output runs/cp
 
 下表是每个请求的 token 上限。一道题可能触发多次请求。
 
-| `--profiles` | 整题 | 受限判断 | 每次复核 |
+| `--profiles` | 整题 | 受限判断 | 每次双向核验 |
 | --- | ---: | ---: | ---: |
 | fast | 256 | 1024 | 256 |
 | balanced | 512 | 2048 | 384 |
@@ -50,6 +50,16 @@ python -m gpupt.benchmark --cpu --input examples/practice.jsonl --output runs/cp
 | route | 单选用受限判断，多选优先整题，不定项优先逐项判断 |
 | review | 单选同分流，多选和不定项对比整题与逐项结果，只对有分歧的选项做正向和反向核查 |
 | adaptive | 先做整题，截断、无效或多选结果不足两项时追加推理 |
+| recheck | 在 review 后对风险选项追加两次复核，各自不超过 768 token 和整题预算中的较小值 |
+| consensus | 对明确多选的选项分歧做两次短复核，每次最多 24 token |
+| grounded | 增加内置卡片，必要时检索课件再复核 |
+| retry | 在 grounded 后对风险题独立重答，思考上限与当前受限判断预算相同，最终答案另留 32 token |
+
+表中最后四种模式均可选用 `--notes`。下例用自编笔记演示复核，改用自己的材料时请另选输出目录。
+
+```bash
+python -m gpupt.benchmark --input examples/practice.jsonl --output runs/retry-example --profiles original --modes grounded retry --notes examples/notes.jsonl
+```
 
 在同一份自有题集上比较历史实验的 17 组配置，执行下面的命令。四档各四种策略，加一组直答。`bounded` 和 `rules` 可以另测，未列入历史 17 组。
 

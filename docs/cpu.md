@@ -9,7 +9,7 @@
 | 项目 | 建议 |
 | --- | --- |
 | 操作系统 | Windows x64 可直接下载运行库，Linux 可自行编译 |
-| Python | 3.10 或更高，运行时只用标准库 |
+| Python | 3.10 或更高，文本核心只用标准库，桌面版另需 Tk 和 OCR 依赖 |
 | 内存 | 建议整机 16 GB，8 GB 设备请先关闭其他高内存应用并尝试单槽 |
 | 磁盘 | Windows 版建议至少预留 5 GB，包含约 2.74 GB 的 GGUF、运行库和下载缓存 |
 | 处理器 | 先从 4 至 6 个线程试起，低功耗机器可降低线程数 |
@@ -18,7 +18,7 @@
 
 ## Windows 快速安装
 
-在 PowerShell 中执行。已有仓库时直接进入仓库根目录。也可以下载 [v0.2.0 源码压缩包](https://github.com/Wang-g-d/GpuPT/archive/refs/tags/v0.2.0.zip) 并进入解压后的目录。
+在 PowerShell 中执行。已有仓库时直接进入仓库根目录。也可以下载 [v0.5.0 源码压缩包](https://github.com/Wang-g-d/GpuPT/archive/refs/tags/v0.5.0.zip) 并进入解压后的目录。
 
 ```powershell
 git clone https://github.com/Wang-g-d/GpuPT.git
@@ -41,6 +41,17 @@ GpuPT/
 ```
 
 `runtime/cpu/` 与 CUDA 版的 `runtime/llama-server.exe` 分开存放。两者可以共用 `models/`。安装时只需选择所用平台的运行包，不能在一次下载命令中同时传入 `--windows-cpu` 和 `--windows-cuda`。
+
+### 在 CPU 上使用 OCR 和桌面窗口
+
+完成上面的模型准备后，在同一目录执行以下命令。使用系统 Python 时需包含 Tk。OCR 使用本地 CPU，不依赖独立显卡。
+
+```powershell
+python -m pip install -r requirements-ocr.txt
+python -m gpupt.gui --cpu
+```
+
+桌面端 `--cpu` 默认选中 `fast + whole`。需要带资料的独立复核时，可执行 `python -m gpupt.gui --cpu --profile fast --mode retry --notes examples/notes.jsonl`。该策略可能显著增加作答耗时。只看识别结果可直接执行 `python -m gpupt.ocr question.jpg --kind single --json`，无需模型或 llama-server。
 
 ### 验证规则与真实推理
 
@@ -82,7 +93,7 @@ python3 -m gpupt --cpu --profile fast --mode whole --file examples/stream.txt
 
 ## 速度与内存
 
-建议先运行 `fast + whole`，确认响应速度后再按需要增加推理量。`--cpu` 只切换运行设备和默认槽位，省略模式及预算时仍是 `original + review`。该配置在 CPU 上可能很慢。
+建议先运行 `fast + whole`，确认响应速度后再按需要增加推理量。文本命令行 `python -m gpupt --cpu` 保留原有默认值 `original + review`。该配置在 CPU 上可能很慢。
 
 | 用途 | 选项 | 取舍 |
 | --- | --- | --- |
@@ -90,6 +101,7 @@ python3 -m gpupt --cpu --profile fast --mode whole --file examples/stream.txt
 | 快速试用 | `--profile fast --mode whole` | 整题最多 256 tokens，输出无效时回退直答 |
 | 按题型判断 | `--profile balanced --mode route` | 单选采用受限打分，多选优先整题 |
 | 完整复核 | `--profile original --mode review` | 整题和受限推理各最多 4096 tokens，分歧选项另做双向检查 |
+| 独立复核 | `--profile original --mode retry` | 在 grounded 基础上对风险题追加最多 4096 个思考 token 和 32 个答案 token |
 
 单槽会顺序处理各选项。一次批量提交能复用已经加载的模型。内存紧张时可以尝试 `--threads 4 --slots 1 --ctx 3072 --profile fast --mode whole`，若出现上下文不足请提高 `--ctx`。使用 `original` 时建议保留默认 6144。`--threads` 主要影响 CPU 并行度，减少它不一定能显著降低内存。
 
@@ -109,6 +121,8 @@ python -m gpupt.benchmark --cpu --input examples/practice.jsonl --output runs/cp
 1. 在联网的 Windows x64 电脑上完成安装，执行一次 `--verify` 和真实推理验证。
 2. 向相同平台的目标机复制仓库源码、`models/` 和完整的 `runtime/cpu/`。如果使用外部模型路径，请一并带上 GGUF 并重新设置路径。下载缓存 `runtime/.downloads/`、`.git/` 和 `runs/` 可以省略。
 3. 确认目标机有 Python 3.10+，在项目根目录断网执行 `python -m gpupt.fetch --verify`，再执行上面的真实推理命令。模型和运行库未纳入 Git，单独克隆仓库不会携带它们。
+
+离线使用 OCR 时，在相同系统、架构和 Python 版本的联网电脑执行 `python -m pip download --only-binary=:all: -r requirements-ocr.txt -d wheels`。将 `wheels/` 一起复制到目标机，再运行 `python -m pip install --no-index --find-links wheels -r requirements-ocr.txt`。Tk 随 Python 或系统软件包安装。
 
 ## 排查问题
 

@@ -9,7 +9,8 @@ import statistics
 from pathlib import Path
 
 from .decisions import canonical, parse_input
-from .router import MODES, PROFILES, Router
+from .router import MODES, NOTES_MODES, PROFILES, Router
+from .vectors import add_notes_args, open_notes, validate_notes
 from .runtime import add_runtime_args, open_runtime, resolve_runtime_args
 
 
@@ -95,7 +96,9 @@ def fingerprint(args, cases, plan):
     )
     for path in sorted(Path(__file__).parent.rglob("*.py")):
         digest.update(path.read_bytes())
-    for value in (args.model, args.server):
+    for value in (args.model, args.server, getattr(args, "notes", None),
+                  getattr(args, "vectors", None), getattr(args, "embedding_model", None),
+                  getattr(args, "embedding_server", None)):
         if not value or not Path(value).is_file():
             digest.update(b"missing")
             continue
@@ -152,6 +155,7 @@ def write_csv(path, rows):
 
 def run(args):
     resolve_runtime_args(args)
+    validate_notes(args)
     cases = load_cases(args.input)
     plan = groups(args.profiles, args.modes)
     args.output.mkdir(exist_ok=True, parents=True)
@@ -162,9 +166,10 @@ def run(args):
         raise ValueError("Unexpected checkpoint record")
     if len(saved) < len(keys):
         with open_runtime(args) as backend, path.open("a", encoding="utf-8") as dst:
+            notes = open_notes(args, backend)
             for profile, mode in plan:
                 router = Router(
-                    backend, profile="original" if profile == "base" else profile
+                    backend, profile="original" if profile == "base" else profile, notes=notes
                 )
                 for uid, (q, _) in cases.items():
                     key = profile, mode, uid
@@ -216,11 +221,14 @@ def main(argv=None):
     )
     parser.add_argument("--profiles", nargs="+", choices=PROFILES, default=["original"])
     parser.add_argument("--modes", nargs="+", choices=MODES, default=["review"])
+    add_notes_args(parser)
     parser.add_argument(
         "--resume", action="store_true", help="Skip completed predictions in this run"
     )
     add_runtime_args(parser)
     args = parser.parse_args(argv)
+    if args.notes and not set(NOTES_MODES).intersection(args.modes):
+        parser.error("--notes requires at least one of these modes: " + ", ".join(NOTES_MODES))
     try:
         run(args)
     except (ValueError, OSError, RuntimeError) as exc:

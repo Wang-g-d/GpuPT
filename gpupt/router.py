@@ -5,6 +5,8 @@ from typing import NamedTuple
 
 from .decisions import choose, combine, outstanding
 from .rules import solve
+from .recheck import revise
+from .retry import independent, risk_of
 
 
 class Budget(NamedTuple):
@@ -19,15 +21,18 @@ PROFILES = {
     "quality": Budget(1024, 4096, 768),
     "original": Budget(4096, 4096, 384),
 }
-MODES = ("review", "route", "direct", "whole", "bounded", "adaptive", "rules")
+MODES = ("review", "route", "direct", "whole", "bounded", "adaptive", "rules",
+         "recheck", "consensus", "grounded", "retry")
+NOTES_MODES = ("recheck", "consensus", "grounded", "retry")
 
 
 class Router:
-    def __init__(self, model=None, profile="original"):
+    def __init__(self, model=None, profile="original", notes=None):
         if profile not in PROFILES:
             raise ValueError(f"Unknown profile {profile}")
         self.profile = profile
         self.model = model
+        self.notes = notes
 
     def backend(self):
         if self.model is None:
@@ -42,6 +47,32 @@ class Router:
         if mode not in MODES:
             raise ValueError(f"Unknown mode {mode}")
         started = time.monotonic()
+        if mode == "retry":
+            result = self.answer(q, "grounded")
+            risk = not result["rule"].get("answer") and risk_of(result)
+            result.update(mode=mode, grounded_answer=result["answer"], retry_risk=risk, retry=None)
+            if risk:
+                row = independent(q, self.backend(), self.notes)
+                result["retry"] = row
+                # Count one logical attempt, as with bounded reasoning + readout.
+                result["calls"] += int(row["attempted"])
+                result["generated"] += row["generated"]
+                result["forced"] += int(row["forced"]) + int(row["final_limited"])
+                result["escalated"] = True
+                if row["valid"]:
+                    result["answer"] = row["answer"]
+                else:
+                    result["needs_review"] = True
+            result["seconds"] = round(time.monotonic() - started, 4)
+            return result
+        if mode in ("recheck", "consensus", "grounded"):
+            result = self.answer(q, "review")
+            result["mode"] = mode
+            if not result["rule"].get("answer"):
+                revise(q, result, self.backend(), self.notes,
+                       consensus=mode != "recheck", handbook=mode == "grounded")
+            result["seconds"] = round(time.monotonic()-started, 4)
+            return result
         rule = {} if mode == "direct" else solve(q)
         result = dict(
             uid=q.uid,

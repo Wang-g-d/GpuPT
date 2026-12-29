@@ -4,11 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "GpuPT"
-version = "0.2.0"
+version = "0.5.0"
 description = "Offline GPU programming practice and evaluation with Qwen on CPU or CUDA"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
+
+[project.optional-dependencies]
+vectors = ["numpy>=1.23"]
+ocr = ["rapidocr-onnxruntime==1.4.4", "Pillow>=10"]
 
 [project.urls]
 Repository = "https://github.com/Wang-g-d/GpuPT"
@@ -18,6 +22,9 @@ gpupt = "gpupt.__main__:main"
 gpupt-benchmark = "gpupt.benchmark:main"
 gpupt-fetch = "gpupt.fetch:main"
 gpupt-audit = "gpupt.audit:main"
+gpupt-ocr = "gpupt.ocr:main"
+gpupt-gui = "gpupt.gui:main"
+gpupt-vectors = "gpupt.vectors:main"
 p0q4 = "gpupt.__main__:main"
 p0q4-benchmark = "gpupt.benchmark:main"
 p0q4-fetch = "gpupt.fetch:main"

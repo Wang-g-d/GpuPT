@@ -268,8 +268,8 @@ def polynomial(expr, symbols):
     return None
 
 
-def halo(s, q, opts):
-    if "halo" not in s or re.search(
+def halo(s, q, opts, *, require_formulas=False):
+    if ("halo" not in s and not require_formulas) or re.search(
         r"full convolution|valid convolution|stride|padding of|dilat", s
     ):
         return
@@ -290,16 +290,22 @@ def halo(s, q, opts):
     }
 
     def parse_poly(o):
-        expanded = re.sub(r"(?<=[0-9mn])(?=[mnr])", "*", tight(o).replace("x", "*"))
+        if ("[" in o or "]" in o) and not re.fullmatch(r"\[[^][]+\](?:\^2)?", tight(o)):
+            return None
+        text = tight(o).replace("x", "*").replace("[", "(").replace("]", ")")
+        expanded = re.sub(r"(?<=[0-9mnr)])(?=[mnr(])", "*", text)
         return polynomial(expanded, symbols)
 
-    if "how many halo cells" in q or "halo 元素总数" in q:
+    if dim == 1 and "what is the size of p" in q and require_formulas:
+        expr = "n"
+        reason = "题目指定输出与输入等长。"
+    elif "how many halo cells" in q or "halo 元素总数" in q:
         expr = "m-1" if dim == 1 else "(n+m-1)^2-n^2"
         reason = "含 halo 的每轴长度 n+m−1，扣除原输入区域。"
     elif "how many multiplications" in q and "halo cells are" in q:
         if "halo cells are not treated as multiplications" in q:
             expr = "n*m-r*(r+1)" if dim == 1 else "(n*m-r*(r+1))^2"
-            reason = "按奇数掩码、n≥m，半径 r=(m−1)/2。跳过补零时每轴两端合计少 r(r+1) 次，二维要将两轴的有效配对数相乘。"
+            reason = "按奇数掩码、n≥r，半径 r=(m−1)/2。跳过补零时每轴两端合计少 r(r+1) 次，二维要将两轴的有效配对数相乘。"
         elif "halo cells are treated as multiplications" in q:
             expr = "n*m" if dim == 1 else "n^2*m^2"
             reason = "每个输出均执行完整掩码的乘法，包含乘零，不能扣除边界。"
@@ -314,13 +320,21 @@ def halo(s, q, opts):
 
         def mean(o):
             parts = tight(o).split("/")
-            return (
-                len(parts) == 2
-                and parts[1].startswith("(")
-                and parts[1].endswith(")")
-                and parse_poly(parts[0]) == parse_poly("n*m")
-                and parse_poly(parts[1]) == parse_poly("n+m-1")
-            )
+            if len(parts) == 1:
+                return False if parse_poly(o) is not None else None
+            if len(parts) != 2 or not re.fullmatch(r"\([^()]+\)", parts[1]):
+                return None
+            a, b = map(parse_poly, parts)
+            if a is None or not b:
+                return None
+            # A denominator containing e.g. (n-r) can vanish in the allowed
+            # domain. Accept only nonzero constant multiples of n+m-1.
+            scale = b.get("n")
+            if scale and b == {"n": scale, "m": scale, "": -scale}:
+                return a == {"mn": scale}
+
+        if require_formulas and any(mean(o) is None and not _neither(o) for _, o in opts):
+            return
 
         return bind(
             opts,
@@ -330,6 +344,8 @@ def halo(s, q, opts):
     else:
         return
     goal = parse_poly(expr)
+    if require_formulas and any(parse_poly(o) is None and not _neither(o) for _, o in opts):
+        return
     if goal is not None:
         return bind(
             opts,
@@ -339,42 +355,122 @@ def halo(s, q, opts):
         )
 
 
+def _neither(o):
+    return re.fullmatch(r"(?:neither|none of (?:the )?above)\.?", o)
+
+
+def _unit_stride(s):
+    # Remove complete, supported clauses before checking for conflicting settings.
+    # In particular, neither "stride 10" nor "stride 1.5" means unit stride.
+    rest = re.sub(
+        r"(?:\bstride\s*(?:of|is|=|:)?\s*(?:1|one)|步长\s*(?:为|是|等于|=|:)?\s*(?:1|一))"
+        r"(?![a-z0-9_]|[.]\d|\s*(?:[+*/-]|\bor\b|或))|\bunit[- ]stride\b",
+        " ",
+        s,
+    )
+    return not re.search(r"stride|step size|步长|dilat|膨胀|扩张|空洞", rest)
+
+
+def _sample_vector(s, name):
+    """Read exactly one bounded N or M literal, including next to Han characters."""
+    key = rf"(?<![a-z0-9_]){name}\s*=\s*"
+    if len(re.findall(key + r"[\[{]", s)) != 1:
+        return
+    item = re.search(key + r"([\[{])([0-9,、 \-]{1,512})([]}])", s)
+    if not item or (item[1], item[3]) not in (("[", "]"), ("{", "}")):
+        return
+    values = re.split(r" *[,、] *| +", item[2].strip())
+    if values and all(re.fullmatch(r"-?\d{1,8}", v) for v in values):
+        return [int(v) for v in values]
+
+
+def _convolution_sample(s, q, opts):
+    """Evaluate a single indexed output for a non-reversed, odd-length mask."""
+    if not _unit_stride(s) or re.search(r"[23][ -]?d|[二三]维", s):
+        return
+    modes = [mode for mode in ("有效", "同尺寸", "完全") if mode in s]
+    if len(modes) > 1 or not (modes or re.search(r"1[ -]?d|一维", s)):
+        return
+    indexes = list(re.finditer(r"(?<![a-z0-9_])p\s*\[\s*(\d{1,5})\s*\]", q))
+    if len(indexes) != 1 or len(re.findall(r"(?<![a-z0-9_])p\s*\[", s)) != 1:
+        return
+    index = indexes[0]
+    if re.search(r"[+*/\-]\s*$", q[: index.start()]) or re.match(
+        r"\s*[+*/\-\^]", q[index.end() :]
+    ):
+        return
+    if re.search(
+        r"\b(?:non[- ]?zero|no (?:zero|0)|without (?:zero|0)|off[- ]cent[er]+)"
+        r"|不(?:用|做|进行)?(?:补|填充|零填充)|非零|非居中|非中心|不对齐|不居中",
+        s,
+    ):
+        return
+
+    # Both the English and Chinese routes use this guard, so a rejected
+    # convention cannot silently fall through to a different sample solver.
+    rest, explicit = re.subn(
+        r"\b(?:non[ -]?flipp(?:ing|ed)|not flipped|without flipping|do not flip)\b"
+        r"|不(?:进行|需要)?(?:翻转|反转|逆序)",
+        " ",
+        s,
+    )
+    if not explicit:
+        return
+    rest = re.sub(
+        r"\b(?:zero|0)[ -](?:padding|padded|based(?: indexing| indices| indexes)?)\b"
+        r"|\b(?:indexing|indices|indexes|index) (?:starts?|begins?) (?:from|at) (?:zero|0)\b"
+        r"|(?:下标|索引)\s*(?:从|由)\s*[0零](?!\d)\s*(?:开始|起)?"
+        r"|(?:填充|补)\s*[零0](?!\d)|[零0]填充",
+        " ",
+        rest,
+    )
+    if re.search(
+        r"flip|revers|翻转|反转|逆序|periodic|replicat|mirror|wrap|reflec|circular"
+        r"|循环|复制|镜像|反射|pad(?:d|s|\b)|填充|补|index|indices|based|下标|索引"
+        r"|\b(?:valid|full|causal|left|right|shift|offset|anchor|not|except)\b"
+        r"|左对齐|右对齐|偏移|改为|不含|不求|不等于",
+        rest,
+    ):
+        return
+
+    data, mask = _sample_vector(s, "n"), _sample_vector(s, "m")
+    if not data or not mask or len(mask) % 2 == 0 or len(mask) > 31:
+        return
+    i = int(index[1])
+    mode = modes[0] if modes else "同尺寸"
+    pad = {"同尺寸": len(mask) // 2, "有效": 0, "完全": len(mask) - 1}[mode]
+    same = re.search(r"中心对齐|居中|中心对准|cent(?:er|re)|\bsame\b|等长", s)
+    if (not modes and not same) or (mode != "同尺寸" and same):
+        return
+    if i >= len(data) + 2 * pad - len(mask) + 1:
+        return
+    if not modes and (i < pad or i + pad >= len(data)) and not re.search(
+        r"\b(?:zero|0)[ -](?:padding|padded)\b|(?:填充|补)\s*[零0]|[零0]填充", s
+    ):
+        return
+    window = [
+        data[j] if 0 <= j < len(data) else 0
+        for j in range(i - pad, i - pad + len(mask))
+    ]
+    value = sum(a * b for a, b in zip(window, mask))
+    return numeric(
+        opts,
+        value,
+        f"{mode}卷积，步长 1，掩码不翻转，每侧补 {pad} 个零。"
+        f"P[{i}] = {window} · {mask} = {value}。",
+    )
+
+
 def convolution(s, q, opts):
     if "convolution" not in s and "卷积" not in s:
         return
+    if re.search(r"(?<![a-z0-9_])p\s*\[", q):
+        return _convolution_sample(s, q, opts)
     if re.search(
         r"flipp|revers|翻转|stride|dilat|periodic|循环卷积|valid padding|replicat|mirror",
         s,
     ):
         return
-    arrays = re.search(
-        r"\bn\s*=\s*[\[{]([0-9, \-]+)[]}] .*?\bm\s*=\s*[\[{]([0-9, \-]+)[]}]", s
-    )
-    index = re.search(r"\bp\s*\[\s*(\d{1,5})\s*\]", q)
-    if arrays and index and ("1d" in s or "一维" in s):
-        if not all(
-            len(v) <= 512
-            and re.fullmatch(r"-?\d{1,8}(?:(?: *, *| +)-?\d{1,8})*", v.strip())
-            for v in arrays.groups()
-        ):
-            return
-        data, mask = [
-            [int(v) for v in re.split("[, ]+", a.strip())] for a in arrays.groups()
-        ]
-        i = int(index[1])
-        if i >= len(data) or len(mask) % 2 != 1 or len(mask) > 31:
-            return
-        start = i - len(mask) // 2
-        window = [
-            data[j] if 0 <= j < len(data) else 0
-            for j in range(start, start + len(mask))
-        ]
-        value = sum(a * b for a, b in zip(window, mask))
-        return numeric(
-            opts,
-            value,
-            f"按课程默认的同序模板，中心对齐、越界补零。P[{i}] = {window} · {mask} = {value}。",
-        )
     one = re.search(r"1d convolution mask \[([01, ]{3,62})\]", s)
     if one:
         bits = re.split("[, ]+", one[1].strip())
@@ -1174,8 +1270,8 @@ def residency(s, q, opts, multi):
 
 
 def convolution_1d(s, q, opts):
-    if "卷积" not in s or re.search(
-        r"步长[为= ]+[2-9]|膨胀|扩张|二维|跳过|不计|不含|不执行", s
+    if "卷积" not in s or not _unit_stride(s) or re.search(
+        r"二维|跳过|不计|不含|不执行|(?<![a-z0-9_])p\s*\[", s
     ):
         return
 
@@ -1210,21 +1306,6 @@ def convolution_1d(s, q, opts):
     if ("乘法" in q and "次数" in q) or "多少次乘法" in q:
         return numeric(
             opts, length * m, proof + f"计入补零乘法，{length}×{m}={length*m} 次。"
-        )
-    index = unique(r"p\[(\d+)\]", q)
-    if (
-        index is not None
-        and index < length
-        and "不翻转" in s
-        and not re.search(r"反转|逆序|改为", q)
-    ):
-        start = index - pad
-        pairs = [(data[start + i], v) for i, v in enumerate(mask) if 0 <= start + i < n]
-        result = sum(a * b for a, b in pairs)
-        return numeric(
-            opts,
-            result,
-            proof + " + ".join(f"{a}×{b}" for a, b in pairs) + f" = {result}。",
         )
 
 

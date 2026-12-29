@@ -123,7 +123,7 @@ class Client:
 
 
 @contextmanager
-def serve(args):
+def serve(args, *, embeddings=False):
     if not args.server or not args.server.is_file():
         option = "--windows-cpu" if args.cpu else "--windows-cuda"
         raise FileNotFoundError(
@@ -171,15 +171,21 @@ def serve(args):
         "-t",
         str(args.threads),
     ]
+    if embeddings:
+        cmd.extend(["--embeddings", "--pooling", "last"])
+        for flag in ("-b", "-ub"):
+            cmd[cmd.index(flag) + 1] = str(args.ctx)
     env = os.environ.copy()
     if args.cpu:
         cmd.extend(["--device", "none", "--no-kv-offload", "--no-op-offload"])
         env["CUDA_VISIBLE_DEVICES"] = "-1"
+    elif getattr(args, "require_cuda", False):
+        cmd.extend(["--device", "CUDA0", "-lv", "4"])
     if os.name != "nt":
         env["LD_LIBRARY_PATH"] = os.pathsep.join(
             filter(None, [str(binary.parent), env.get("LD_LIBRARY_PATH")])
         )
-    with tempfile.TemporaryFile() as log:
+    with tempfile.TemporaryDirectory() as folder, (Path(folder) / "server.log").open("w+b") as log:
         proc = subprocess.Popen(
             cmd,
             stdin=subprocess.DEVNULL,
@@ -205,6 +211,14 @@ def serve(args):
                 time.sleep(0.1)
             else:
                 raise TimeoutError("llama-server startup timed out")
+            if getattr(args, "require_cuda", False):
+                # Read the child log without changing its open file position.
+                import re
+                with Path(log.name).open("rb") as reader:
+                    data = reader.read(4 * 1024 * 1024).decode("utf8", "replace")
+                offload = re.search(r"offloaded (\d+)/(\d+) layers to GPU", data)
+                if not offload or offload[1] != offload[2] or int(offload[1]) == 0:
+                    raise RuntimeError("Could not verify full CUDA offload")
             yield api
         finally:
             if proc.poll() is None:

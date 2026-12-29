@@ -4,7 +4,10 @@ import re
 
 from .decisions import canonical
 from .protocol import Question, TAGS
-from . import course_checks, course_parser, occupancy, mapping, simt
+from . import (
+    api_facts, banks, cfg, course_checks, course_parser, extra_math, occupancy,
+    mapping, simt, stencil, tiles, transactions,
+)
 
 
 def course(q):
@@ -58,6 +61,13 @@ def solve(q, *, original_only=False):
         ("occupancy", occupancy.solve),
         ("mapping", mapping.solve),
         ("simt", simt.solve),
+        ("stencil", stencil.solve),
+        ("cfg", cfg.solve),
+        ("tiles", tiles.solve),
+        ("transactions", transactions.solve),
+        ("banks", banks.solve),
+        ("extra_math", extra_math.solve),
+        ("api_facts", api_facts.solve),
     ):
         if original_only and name != "course":
             break

@@ -8,7 +8,8 @@ from pathlib import Path
 from . import __version__
 from .decisions import parse_input
 from .protocol import TAGS
-from .router import MODES, PROFILES, Router
+from .router import MODES, NOTES_MODES, PROFILES, Router
+from .vectors import add_notes_args, open_notes
 from .runtime import add_runtime_args, open_runtime
 
 
@@ -40,6 +41,7 @@ def main(argv=None):
         description="GpuPT | GPU programming multiple-choice practice"
     )
     parser.add_argument("--version", action="version", version=__version__)
+    add_notes_args(parser)
     parser.add_argument(
         "--file", type=Path, help="UTF-8 text or JSON Lines file (default stdin)"
     )
@@ -66,12 +68,14 @@ def main(argv=None):
     )
     add_runtime_args(parser)
     args = parser.parse_args(argv)
+    if args.notes and args.mode not in NOTES_MODES:
+        parser.error("--notes requires one of these modes: " + ", ".join(NOTES_MODES))
     for stream in (sys.stdin, sys.stdout):
         if hasattr(stream, "reconfigure") and not stream.isatty():
             stream.reconfigure(encoding="utf-8")
     try:
         with open_runtime(args) as runtime:
-            router = Router(runtime, args.profile)
+            router = Router(runtime, args.profile, open_notes(args, runtime))
             stream = args.file.open(encoding="utf-8-sig") if args.file else sys.stdin
             try:
                 for q in read_questions(stream, args.jsonl, args.kind):

@@ -1,0 +1,3 @@
+{"slide_id":"demo-stream","text":"Kernels queued into the same ordinary CUDA stream execute in submission order. Different streams may overlap when dependencies and device resources permit."}
+{"slide_id":"demo-sync","text":"A barrier at block scope coordinates the participating threads of that block. It does not by itself synchronize all blocks in the grid."}
+{"slide_id":"demo-occupancy","text":"理论占用率比较驻留的活跃 warp 数与硬件允许的最大 warp 数。寄存器、共享内存、线程数和线程块数量都可能限制同时驻留的线程块数。"}

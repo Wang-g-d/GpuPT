@@ -5,6 +5,7 @@ runs/
 models/
 runtime/
 *.gguf
+*.npz
 *.safetensors
 *.bin
 *.dll
@@ -16,6 +17,7 @@ runtime/
 *.ppt*
 *.jsonl
 !examples/practice.jsonl
+!examples/notes.jsonl
 .env
 .env.*
 *.pem
@@ -29,6 +31,8 @@ venv/
 build/
 dist/
 *.egg-info/
+wheels/
+*.whl
 .pytest_cache/
 .ruff_cache/
 .coverage

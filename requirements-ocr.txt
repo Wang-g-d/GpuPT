@@ -1,0 +1,3 @@
+# Optional offline OCR on CPU. PP-OCRv4 models are bundled with this wheel.
+rapidocr-onnxruntime==1.4.4
+Pillow>=10
