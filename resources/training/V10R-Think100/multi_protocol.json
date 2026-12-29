@@ -1,0 +1,15 @@
+{
+  "system": "Solve this GPU question independently. One or more options can be correct. For A, B, C, D in order, provide a brief verdict and one checkable fact or calculation per option (at most 16 words each). Finish with an isolated line containing ANSWER: followed by all correct uppercase letters in order. Never guess from answer patterns.",
+  "questions": 28,
+  "teacher": "Qwen3.5-35B-A3B-Q4_K_M.gguf",
+  "modes": [
+    "off",
+    "on"
+  ],
+  "budget": 1024,
+  "rag": false,
+  "temperature": 0,
+  "max_tokens": 1408,
+  "seed": 42,
+  "sha256": "f858c46999790b00e123a025f429b137e5a3369f1dc9d61ca44f39ce78c8d561"
+}

@@ -18,7 +18,7 @@
 
 ## Windows 快速安装
 
-在 PowerShell 中执行。已有仓库时直接进入仓库根目录。也可以下载 [v0.5.0 源码压缩包](https://github.com/Wang-g-d/GpuPT/archive/refs/tags/v0.5.0.zip) 并进入解压后的目录。
+在 PowerShell 中执行。已有仓库时直接进入仓库根目录。也可以下载 [v0.5.1 源码压缩包](https://github.com/Wang-g-d/GpuPT/archive/refs/tags/v0.5.1.zip) 并进入解压后的目录。
 
 ```powershell
 git clone https://github.com/Wang-g-d/GpuPT.git
@@ -51,7 +51,7 @@ python -m pip install -r requirements-ocr.txt
 python -m gpupt.gui --cpu
 ```
 
-桌面端 `--cpu` 默认选中 `fast + whole`。需要带资料的独立复核时，可执行 `python -m gpupt.gui --cpu --profile fast --mode retry --notes examples/notes.jsonl`。该策略可能显著增加作答耗时。只看识别结果可直接执行 `python -m gpupt.ocr question.jpg --kind single --json`，无需模型或 llama-server。
+桌面端 `--cpu` 默认选中 `fast + whole`。需要带资料的独立复核时，可执行 `python -m gpupt.gui --cpu --profile fast --mode retry --notes resources/knowledge/clean.jsonl`。该策略可能显著增加作答耗时。只看识别结果可直接执行 `python -m gpupt.ocr question.jpg --kind single --json`，无需模型或 llama-server。
 
 ### 验证规则与真实推理
 

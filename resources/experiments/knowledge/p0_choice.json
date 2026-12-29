@@ -1,0 +1,58 @@
+{
+ "challenger": "P0-5",
+ "parts": [
+  3,
+  4
+ ],
+ "tune": {
+  "P0-0": {
+   "n": 48,
+   "correct": 27,
+   "valid": 28,
+   "tokens": 164857,
+   "limited": 20,
+   "forced": 29
+  },
+  "P0-1": {
+   "n": 48,
+   "correct": 29,
+   "valid": 29,
+   "tokens": 169378,
+   "limited": 19,
+   "forced": 34
+  },
+  "P0-2": {
+   "n": 48,
+   "correct": 30,
+   "valid": 31,
+   "tokens": 172008,
+   "limited": 17,
+   "forced": 31
+  },
+  "P0-3": {
+   "n": 48,
+   "correct": 39,
+   "valid": 44,
+   "tokens": 170980,
+   "limited": 4,
+   "forced": 35
+  },
+  "P0-4": {
+   "n": 48,
+   "correct": 36,
+   "valid": 41,
+   "tokens": 164275,
+   "limited": 7,
+   "forced": 33
+  },
+  "P0-5": {
+   "n": 48,
+   "correct": 44,
+   "valid": 48,
+   "tokens": 172354,
+   "limited": 0,
+   "forced": 37
+  }
+ },
+ "best_including_control": "P0-5"
+}

@@ -1,0 +1,112 @@
+{
+ "split": "holdout",
+ "arms": {
+  "A": "CV-A",
+  "B": "CV-B",
+  "C": "CV-C",
+  "D": "CV-D"
+ },
+ "n": 50,
+ "rule": 0,
+ "risk": 29,
+ "by_kind": {
+  "multi": 5,
+  "single": 45
+ },
+ "reference": "A",
+ "metrics": {
+  "A": {
+   "correct": 47,
+   "pct": 94.0,
+   "fixed": [],
+   "lost": [],
+   "changed": 0,
+   "p": 1.0,
+   "wrong": [
+    "HX35",
+    "HX44",
+    "HX47"
+   ],
+   "unique_correct": 47,
+   "valid": 19,
+   "limited": 10,
+   "retry_tokens": 111356,
+   "single": 42,
+   "multi": 5,
+   "variable": 0
+  },
+  "B": {
+   "correct": 45,
+   "pct": 90.0,
+   "fixed": [
+    "HX35"
+   ],
+   "lost": [
+    "HX08",
+    "HX27",
+    "HX36"
+   ],
+   "changed": 4,
+   "p": 0.625,
+   "wrong": [
+    "HX08",
+    "HX27",
+    "HX36",
+    "HX44",
+    "HX47"
+   ],
+   "unique_correct": 45,
+   "valid": 29,
+   "limited": 0,
+   "retry_tokens": 107981,
+   "single": 40,
+   "multi": 5,
+   "variable": 0
+  },
+  "C": {
+   "correct": 49,
+   "pct": 98.0,
+   "fixed": [
+    "HX35",
+    "HX47"
+   ],
+   "lost": [],
+   "changed": 2,
+   "p": 0.5,
+   "wrong": [
+    "HX44"
+   ],
+   "unique_correct": 49,
+   "valid": 19,
+   "limited": 10,
+   "retry_tokens": 116880,
+   "single": 44,
+   "multi": 5,
+   "variable": 0
+  },
+  "D": {
+   "correct": 46,
+   "pct": 92.0,
+   "fixed": [],
+   "lost": [
+    "HX01"
+   ],
+   "changed": 1,
+   "p": 1.0,
+   "wrong": [
+    "HX01",
+    "HX35",
+    "HX44",
+    "HX47"
+   ],
+   "unique_correct": 46,
+   "valid": 27,
+   "limited": 2,
+   "retry_tokens": 100320,
+   "single": 42,
+   "multi": 4,
+   "variable": 0
+  }
+ },
+ "unique_n": 50
+}

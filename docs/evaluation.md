@@ -12,6 +12,16 @@ CPU 用户请先完成[纯 CPU 部署](cpu.md)。评测命令加 `--cpu`，续�
 python -m gpupt.benchmark --cpu --input examples/practice.jsonl --output runs/cpu-example --profiles fast --modes whole
 ```
 
+## 使用课程题库
+
+[四组题库](../resources/evaluation/README.md)均提供仅含题面的 `questions.jsonl`、单独的参考答案 `answers.json` 和带标签的 `benchmark.jsonl`。下例给出 [171 题复核对照](../resources/experiments/retry/report.md)的原始讲义、槽数和上下文设置。当前评测器逐配置独立运行，历史实验复用了初答，结果和耗时可能不同。
+
+```bash
+python -m gpupt.benchmark --input resources/evaluation/exam171/benchmark.jsonl --output runs/exam171-retry --profiles original --modes grounded retry --notes resources/knowledge/slides_structured.jsonl --slots 4 --ctx 12288
+```
+
+`tune48` 从 V10R 训练题中抽取，`holdout50` 已用于历史检查。请勿把训练题、标答、讲评或预测表用作 `--notes`。
+
 ## 数据格式
 
 输入为 UTF-8 JSONL，每行一题，允许 UTF-8 BOM。下面两题仅用于演示格式。
@@ -61,10 +71,10 @@ python -m gpupt.benchmark --cpu --input examples/practice.jsonl --output runs/cp
 python -m gpupt.benchmark --input examples/practice.jsonl --output runs/retry-example --profiles original --modes grounded retry --notes examples/notes.jsonl
 ```
 
-在同一份自有题集上比较历史实验的 17 组配置，执行下面的命令。四档各四种策略，加一组直答。`bounded` 和 `rules` 可以另测，未列入历史 17 组。
+用[历史 171 题](../resources/evaluation/exam171/README.md)比较 17 组配置，执行下面的命令。四档各四种策略，加一组直答。`bounded` 和 `rules` 可以另测，未列入历史 17 组。
 
 ```bash
-python -m gpupt.benchmark --input data/questions.jsonl --output runs/comparison --profiles fast balanced quality original --modes direct whole route review adaptive
+python -m gpupt.benchmark --input resources/evaluation/exam171/benchmark.jsonl --output runs/comparison --profiles fast balanced quality original --modes direct whole route review adaptive
 ```
 
 ## 断点和输出
@@ -95,7 +105,7 @@ python -m gpupt.audit
 - `config` 为 0 时对应 `base/direct`。1–4、5–8、9–12、13–16 分别对应 `fast`、`balanced`、`quality`、`original`，每组依次为 `whole`、`route`、`review`、`adaptive`。
 - `multi`、`final`、`correct`、`empty`、`rule`、`flagged`、`escalated` 均为 0 或 1，分别表示多选、属于期末子集、答对、空答案、命中规则、待复核、按需追加。`seconds` 为估算秒数，`tokens`、`calls`、`forced` 分别为生成量、请求数、强制收尾次数。
 
-复算以已记录的 `correct` 为依据。公开文件省略题面、参考答案和模型选项，因此只能检验计分标记到汇总指标的计算，无法独立核对每道题的对错判定或重跑这套原卷。A6000 复测仅提供汇总，未纳入该命令。
+复算以已记录的 `correct` 为依据。早期匿名 CSV 省略了题面、参考答案和模型选项，因此只能核对计分标记到汇总的计算。另行收录的[复核实验](../resources/experiments/README.md)保留原题号，可与[评测库](../resources/evaluation/README.md)逐题比对。A6000 复测仅提供汇总，未纳入该命令。
 
 ## 如何解读历史记录
 

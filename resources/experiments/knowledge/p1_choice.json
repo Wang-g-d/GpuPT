@@ -1,0 +1,56 @@
+{
+ "challenger": "P1-1",
+ "tune": {
+  "P0-5": {
+   "n": 48,
+   "correct": 44,
+   "valid": 48,
+   "tokens": 172354,
+   "limited": 0,
+   "forced": 37
+  },
+  "P1-1": {
+   "n": 48,
+   "correct": 44,
+   "valid": 48,
+   "tokens": 177202,
+   "limited": 0,
+   "forced": 37
+  },
+  "P1-2": {
+   "n": 48,
+   "correct": 43,
+   "valid": 48,
+   "tokens": 176733,
+   "limited": 0,
+   "forced": 36
+  },
+  "P1-3": {
+   "n": 48,
+   "correct": 43,
+   "valid": 48,
+   "tokens": 180355,
+   "limited": 0,
+   "forced": 37
+  },
+  "P1-4": {
+   "n": 48,
+   "correct": 40,
+   "valid": 46,
+   "tokens": 181268,
+   "limited": 2,
+   "forced": 39
+  },
+  "P1-5": {
+   "n": 48,
+   "correct": 42,
+   "valid": 48,
+   "tokens": 180805,
+   "limited": 0,
+   "forced": 39
+  }
+ },
+ "best_including_control": "P0-5",
+ "prompt": "P0-5",
+ "level": 1
+}

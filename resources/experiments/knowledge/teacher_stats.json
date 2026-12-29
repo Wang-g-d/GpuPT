@@ -1,0 +1,7 @@
+{
+ "proposed": 324,
+ "selected": 139,
+ "model": "Qwen3.5-35B-A3B-Q4_K_M",
+ "verification": "second prompt, same teacher plus structural checks",
+ "sha": "1073e72b8c023163a5df3758acba4cb075d1034e6361ad4dbf99c51ad269a7b8"
+}

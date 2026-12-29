@@ -1,0 +1,17 @@
+{
+ "prompt": "P0-5",
+ "parts": [
+  3,
+  4
+ ],
+ "knowledge": "P1-1",
+ "level": 1,
+ "arms": {
+  "A": "original prompt + original notes",
+  "B": "selected prompt + original notes",
+  "C": "original prompt + selected notes",
+  "D": "selected prompt + selected notes"
+ },
+ "tuning": "tune only, different from exam, dev and holdout",
+ "repeat_selection": "dev accuracy then retry tokens"
+}

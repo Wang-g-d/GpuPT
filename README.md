@@ -2,9 +2,25 @@
 
 用 **Qwen3.5-4B Q4_K_M** 在本地练习 GPU 架构与 CUDA 编程选择题。可导入图片、粘贴截图、使用摄像头或输入文字。桌面端先显示可编辑的 OCR 草稿，由你核对后提交。支持单选、多选、不定项和 JSONL 批量评测。
 
-**v0.5.0** 提供完整的纯 CPU 与 CUDA 两条部署路径。模型、运行库和可选 OCR 依赖准备好后可断网运行。模型权重、私人照片、课程课件与原始试题不随源码分发。
+**v0.5.1** 随源码提供[课程知识库、历年试题、训练数据和实验记录](resources/README.md)。[讲义 PDF 和全套切图](https://github.com/Wang-g-d/GpuPT/releases/tag/v0.5.1) 可单独下载。纯 CPU 和 CUDA 均可用，模型、运行库和可选 OCR 依赖准备好后可断网运行。
 
-[桌面版](#桌面版) · [纯 CPU 部署](docs/cpu.md) · [命令行](#快速开始) · [OCR 录入](docs/experiments-034.md) · [检索与复核](docs/accuracy-3060.md) · [评测](docs/evaluation.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
+[课程资料](#课程资料) · [桌面版](#桌面版) · [纯 CPU 部署](docs/cpu.md) · [命令行](#快速开始) · [OCR 录入](docs/experiments-034.md) · [检索与复核](docs/accuracy-3060.md) · [评测](docs/evaluation.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
+
+## 课程资料
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 复习课程 | [期末复习路线](resources/study/review.md)含 34 张配图，可跳转到[十个讲义区块](resources/knowledge/README.md#章节索引)查阅 1,422 张幻灯片的转写 |
+| 检索知识点 | [知识库](resources/knowledge/README.md)含清洗讲义、双语概念卡、CUDA 文档卡和两本教材的 4,546 段正文，另附[预建向量索引](resources/indices/README.md) |
+| 做题与核对 | [2023–2025 年四套真题与讲评](resources/evaluation/exams/README.md)、[171 题回归集及另三组评测题](resources/evaluation/README.md)、[分卷练习和训练样本](resources/training/README.md) |
+| 复查实验 | [逐题结果与对照报告](resources/experiments/README.md)可按题号关联参考答案，含各组检索到的资料编号和复现范围 |
+
+直接阅读资料无需模型。克隆仓库或下载[该版本源码](https://github.com/Wang-g-d/GpuPT/archive/refs/tags/v0.5.1.zip)后，可在根目录执行以下命令。第一条在本地合并 6,076 条检索材料，第二条按需下载并校验 711 页讲义与 1,422 张切图。两条命令相互独立。
+
+```bash
+python -m gpupt.materials --combine data/course.jsonl
+python -m gpupt.materials --lecture
+```
 
 ## 桌面版
 
@@ -36,13 +52,13 @@ python -m gpupt.gui
 
 只想识字时可直接运行 `python -m gpupt.ocr question.jpg --kind single --json`，不需要下载 4B 模型。没有 Tk 的环境可使用这个命令。请仅录入有权处理的材料。
 
-### 使用自己的参考资料
+### 使用课程知识库或自己的笔记
 
-没有课件也能运行。要试用 BM25 检索，可先用 [3 条自编笔记](examples/notes.jsonl) 验证入口，再换成自己的 UTF-8 JSONL 文件。每行包含 `slide_id` 和 `text`。只有触发相应复核时才使用匹配片段。详见[资料过滤和规则计算](docs/rules-and-notes.md)。
+第一条命令直接使用随库的清洗讲义。第二条使用上面合并的讲义、教材和卡片。也可换成[自编笔记](examples/notes.jsonl)或自己的 UTF-8 JSONL 文件，每行包含 `slide_id` 和 `text`。只有触发相应复核时才会检索。评测时请将题面、答案与讲评分开存放，避免把它们传给 `--notes`。详见[资料过滤和规则计算](docs/rules-and-notes.md)。
 
 ```powershell
-python -m gpupt.gui --notes examples/notes.jsonl
-python -m gpupt.gui --cpu --mode retry --profile fast --notes examples/notes.jsonl
+python -m gpupt.gui --mode retry --notes resources/knowledge/clean.jsonl
+python -m gpupt.gui --cpu --mode retry --profile fast --notes data/course.jsonl
 ```
 
 ## 快速开始
@@ -151,7 +167,7 @@ python -m gpupt --file question.txt --letters
 
 ### 为什么桌面 GPU 版采用 retry
 
-在同一次 171 道文本题对照中，`original + grounded` 答对 160 道，`original + retry` 答对 **162 道（94.74%）**。后者改对 4 道、改错 2 道。该实验使用 Q4_K_M、llama.cpp b13409、4 槽、每槽 12,288 token 和本地课件检索。默认桌面端每槽 6,144 token，公开示例笔记与实验课件不同。以上是历史推理结果，未计入 OCR 误差，也不代表当前发布包在其他材料上的准确率。
+在[同一次 171 道文本题对照](resources/experiments/retry/report.md)中，`original + grounded` 答对 160 道，`original + retry` 答对 **162 道（94.74%）**。后者改对 4 道、改错 2 道。该实验使用 Q4_K_M、llama.cpp b13409、4 槽、每槽 12,288 token 和[原始讲义检索](resources/knowledge/slides_structured.jsonl)。默认桌面端每槽 6,144 token。以上是历史推理结果，未计入 OCR 误差，也不代表当前发布包在其他材料上的准确率。
 
 ### 早期版本对照
 
@@ -163,7 +179,7 @@ python -m gpupt --file question.txt --letters
 | original / route | 151/171 (88.30%) | 126/135 | 25/36 | 149/171 |
 | **original / review** | **152/171 (88.89%)** | **126/135** | **26/36** | **150/171** |
 
-**复现范围**。仓库包含完整推理代码、公开样例、[匿名逐条指标](results/observations.csv)、[历史汇总](results/summary.csv)和 [A6000 对照](results/replication.csv)。`python -m gpupt.audit` 可以在无 GPU 环境下核对 2,907 条记录聚合出的 34 行统计。原始试卷和答案未随仓库发布，匿名指标只支持核算统计量。要重新推理这 171 题并独立验证答案，需要自行提供获准使用的相同题面和标签。
+用[往年题面与参考答案](resources/evaluation/exam171/README.md)可以重新推理这 171 题。`python -m gpupt.audit` 可以在无 GPU 环境下从 2,907 条[匿名逐条指标](results/observations.csv)复算 34 行[历史汇总](results/summary.csv)。早期匿名记录未提供与原题号的对应表。[A6000 对照](results/replication.csv)仅含汇总。
 
 历史扫预算时复用了长生成前缀并折算耗时。本仓库的评测入口分别运行每个配置并实际计时。硬件、并发及解码过程均可能改变预测。详见[完整 17 组对照命令、续跑和计时口径](docs/evaluation.md)。
 

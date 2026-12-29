@@ -1,0 +1,66 @@
+{
+ "split": "holdout",
+ "arms": {
+  "first": "CV-B",
+  "again": "rep-B"
+ },
+ "n": 50,
+ "rule": 0,
+ "risk": 29,
+ "by_kind": {
+  "multi": 5,
+  "single": 45
+ },
+ "reference": "first",
+ "metrics": {
+  "first": {
+   "correct": 45,
+   "pct": 90.0,
+   "fixed": [],
+   "lost": [],
+   "changed": 0,
+   "p": 1.0,
+   "wrong": [
+    "HX08",
+    "HX27",
+    "HX36",
+    "HX44",
+    "HX47"
+   ],
+   "unique_correct": 45,
+   "valid": 29,
+   "limited": 0,
+   "retry_tokens": 107981,
+   "single": 40,
+   "multi": 5,
+   "variable": 0
+  },
+  "again": {
+   "correct": 47,
+   "pct": 94.0,
+   "fixed": [
+    "HX27",
+    "HX36",
+    "HX47"
+   ],
+   "lost": [
+    "HX09"
+   ],
+   "changed": 4,
+   "p": 0.625,
+   "wrong": [
+    "HX08",
+    "HX09",
+    "HX44"
+   ],
+   "unique_correct": 47,
+   "valid": 29,
+   "limited": 0,
+   "retry_tokens": 109208,
+   "single": 43,
+   "multi": 4,
+   "variable": 0
+  }
+ },
+ "unique_n": 50
+}

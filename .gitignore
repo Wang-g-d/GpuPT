@@ -18,6 +18,14 @@ runtime/
 *.jsonl
 !examples/practice.jsonl
 !examples/notes.jsonl
+!/resources/knowledge/*.jsonl
+!/resources/evaluation/*/questions.jsonl
+!/resources/evaluation/*/benchmark.jsonl
+!/resources/training/*/*.jsonl
+!/resources/indices/slides.npz
+!/resources/indices/exam.npz
+!/resources/indices/dev.npz
+/resources/lecture/
 .env
 .env.*
 *.pem

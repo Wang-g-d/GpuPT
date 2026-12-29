@@ -1,0 +1,413 @@
+uid,kind,risk,rule,grounded,A,A_valid,A_limited,A_tokens,A_ids,B,B_valid,B_limited,B_tokens,B_ids,C,C_valid,C_limited,C_tokens,C_ids,D,D_valid,D_limited,D_tokens,D_ids,gold
+paper-c_1,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+paper-c_2,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_3,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_4,single,True,False,A,A,1,0,4098,slide_0315 slide_0162 slide_0295,A,1,0,4098,slide_0315 slide_0162 slide_0295,A,1,0,3901,slide_0315 slide_0162 slide_0295,A,1,0,4098,slide_0315 slide_0162 slide_0295,A
+paper-c_5,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_6,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_7,single,True,False,A,A,0,1,4128,slide_0326 slide_0330 slide_0528,D,1,0,4098,slide_0326 slide_0330 slide_0528,A,0,1,4128,slide_0326 slide_0330 slide_0261,C,1,0,4105,slide_0326 slide_0330 slide_0261,C
+paper-c_8,single,True,False,B,B,1,0,4098,slide_0261 slide_0464 slide_0262,B,1,0,4098,slide_0261 slide_0464 slide_0262,B,1,0,4098,slide_0261 slide_0464 slide_0262,B,1,0,4098,slide_0261 slide_0464 slide_0262,B
+paper-c_9,single,True,False,C,C,1,0,3662,slide_0214 slide_0215 slide_0464,C,1,0,4098,slide_0214 slide_0215 slide_0464,C,1,0,3427,slide_0214 slide_0215 slide_0464,C,1,0,4102,slide_0214 slide_0215 slide_0464,C
+paper-c_11,single,True,False,D,D,1,0,4098,slide_0282 slide_0288 slide_0274,D,1,0,4105,slide_0282 slide_0288 slide_0274,D,1,0,4098,slide_0282 slide_0288 slide_0274,D,1,0,4105,slide_0282 slide_0288 slide_0274,D
+paper-c_15,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+paper-c_16,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_19,single,True,False,C,C,1,0,4098,slide_0163 slide_0330 slide_0254,C,1,0,4105,slide_0163 slide_0330 slide_0254,C,0,1,4128,slide_0163 slide_0330 slide_0254,C,1,0,4098,slide_0163 slide_0330 slide_0254,A
+paper-c_20,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_22,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_23,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+paper-c_25,single,False,True,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_29,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+paper-c_30,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_31,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+paper-c_33,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_34,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_35,single,True,False,C,C,1,0,4098,slide_0602 slide_0603 slide_0460,C,1,0,4098,slide_0602 slide_0603 slide_0460,C,1,0,4098,slide_0602 slide_0603 slide_0475,C,1,0,3890,slide_0602 slide_0603 slide_0475,C
+paper-c_37,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+paper-c_38,single,True,False,C,C,1,0,3972,slide_0162 slide_0426 slide_0206,C,1,0,4098,slide_0162 slide_0426 slide_0206,C,1,0,2456,slide_0426 slide_0162 slide_0562,C,1,0,4105,slide_0426 slide_0162 slide_0562,C
+paper-c_40,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_41,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+paper-c_42,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+paper-c_43,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+paper-c_44,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_45,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+paper-c_47,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+paper-c_50,single,False,True,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+paper-c_52,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+paper-c_53,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+paper-c_54,single,True,False,B,B,1,0,1094,slide_0405 slide_0407 slide_0276,B,1,0,4098,slide_0405 slide_0407 slide_0276,B,1,0,2025,slide_0405 slide_0407 slide_0276,B,1,0,4105,slide_0405 slide_0407 slide_0276,B
+paper-c_57,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+paper-c_58,single,True,False,B,B,1,0,4098,slide_0371 slide_0284 slide_0191,B,1,0,4098,slide_0371 slide_0284 slide_0191,B,1,0,3217,slide_0284 slide_0191 slide_0343,B,1,0,4098,slide_0284 slide_0191 slide_0343,B
+paper-c_59,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_60,single,True,False,C,C,1,0,4098,slide_0443 slide_0674 slide_0581,C,1,0,4098,slide_0443 slide_0674 slide_0581,C,1,0,4098,slide_0443 slide_0674 slide_0581,C,1,0,4098,slide_0443 slide_0674 slide_0581,C
+paper-c_61,multi,True,False,ACD,ACD,0,1,4128,slide_0408 slide_0268 slide_0398,CD,1,0,4098,slide_0408 slide_0268 slide_0398,ACD,0,1,4128,slide_0408 slide_0268 slide_0398,CD,1,0,4098,slide_0408 slide_0268 slide_0398,CD
+paper-c_62,multi,True,False,ABC,ABC,1,0,2816,slide_0379 slide_0280 slide_0459,ABC,1,0,4105,slide_0379 slide_0280 slide_0459,ABC,1,0,4098,slide_0379 slide_0280 slide_0459,ABC,1,0,4098,slide_0379 slide_0280 slide_0459,ABC
+paper-c_63,multi,True,False,AD,AD,1,0,4098,slide_0280 slide_0205 slide_0274,AD,1,0,4098,slide_0280 slide_0205 slide_0274,AD,0,1,4128,slide_0280 slide_0205 slide_0274,AD,1,0,4098,slide_0280 slide_0205 slide_0274,AD
+paper-c_67,multi,True,False,AB,AB,0,1,4128,slide_0681 slide_0406 slide_0315,AB,1,0,4098,slide_0681 slide_0406 slide_0315,AB,0,1,4128,slide_0681 slide_0406 slide_0315,AB,1,0,4098,slide_0681 slide_0406 slide_0315,AB
+paper-c_68,multi,True,False,ABD,ABD,0,1,4128,slide_0302 slide_0280 slide_0180,ABD,1,0,4105,slide_0302 slide_0280 slide_0180,ABD,1,0,4098,slide_0302 slide_0280 slide_0180,ABD,1,0,4098,slide_0302 slide_0280 slide_0180,ABD
+paper-c_70,multi,True,False,ABD,ABD,1,0,4098,slide_0269 slide_0124 slide_0691,ABD,1,0,4098,slide_0269 slide_0124 slide_0691,ABD,1,0,4098,slide_0124 slide_0269 slide_0691,ABD,1,0,4098,slide_0124 slide_0269 slide_0691,ABD
+paper-c_72,multi,True,False,BD,BD,1,0,4098,slide_0315 slide_0465 slide_0522,BD,0,1,4128,slide_0315 slide_0465 slide_0522,BD,1,0,4098,slide_0315 slide_0465 slide_0522,BD,1,0,4098,slide_0315 slide_0465 slide_0522,BD
+paper-c_73,multi,True,False,ABCD,ABCD,0,1,4128,slide_0330 slide_0674 slide_0682,BCD,1,0,3785,slide_0330 slide_0674 slide_0682,BCD,1,0,4099,slide_0674 slide_0330 slide_0682,BCD,1,0,3178,slide_0674 slide_0330 slide_0682,BCD
+paper-c_74,multi,True,False,ABC,ABC,1,0,4098,slide_0254 slide_0585 slide_0580,AC,1,0,1140,slide_0254 slide_0585 slide_0580,ABC,0,1,4128,slide_0254 slide_0585 slide_0580,ABC,1,0,4098,slide_0254 slide_0585 slide_0580,ABC
+paper-c_75,multi,True,False,D,D,0,1,4128,slide_0363 slide_0367 slide_0376,BD,1,0,4098,slide_0363 slide_0367 slide_0376,D,0,1,4128,slide_0367 slide_0376 slide_0374,D,1,0,4098,slide_0367 slide_0376 slide_0374,BD
+paper-c_76,multi,True,False,A,A,0,1,4128,slide_0376 slide_0379 slide_0377,A,1,0,4098,slide_0376 slide_0379 slide_0377,A,0,1,4128,slide_0376 slide_0379 slide_0377,A,1,0,4098,slide_0376 slide_0379 slide_0377,AC
+paper-c_77,multi,False,False,ABD,ABD,0,0,0,,ABD,0,0,0,,ABD,0,0,0,,ABD,0,0,0,,ABD
+paper-c_78,multi,True,False,AC,AD,1,0,4098,slide_0430 slide_0418 slide_0526,AC,1,0,4105,slide_0430 slide_0418 slide_0526,AD,1,0,4098,slide_0430 slide_0418 slide_0526,AC,1,0,4105,slide_0430 slide_0418 slide_0526,ACD
+paper-c_79,multi,True,False,ACD,ABCD,1,0,4099,slide_0243 slide_0414 slide_0507,ABCD,1,0,4099,slide_0243 slide_0414 slide_0507,ACD,0,1,4128,slide_0243 slide_0414 slide_0507,ABCD,1,0,4099,slide_0243 slide_0414 slide_0507,ABCD
+paper-c_80,multi,True,False,CD,CD,1,0,1130,slide_0597 slide_0598 slide_0592,CD,1,0,2927,slide_0597 slide_0598 slide_0592,CD,1,0,882,slide_0597 slide_0598 slide_0592,CD,1,0,3523,slide_0597 slide_0598 slide_0592,CD
+paper-c_83,multi,True,False,AD,AD,1,0,1553,slide_0577 slide_0578 slide_0575,AD,1,0,1442,slide_0577 slide_0578 slide_0575,AD,1,0,1478,slide_0577 slide_0578 slide_0575,AD,1,0,1737,slide_0577 slide_0578 slide_0575,AD
+paper-c_84,multi,True,False,AB,AB,0,1,4128,slide_0622 slide_0623 slide_0651,AB,1,0,4105,slide_0622 slide_0623 slide_0651,AB,0,1,4128,slide_0622 slide_0623 slide_0651,AB,1,0,4098,slide_0622 slide_0623 slide_0651,ABD
+paper-c_85,multi,True,False,ACD,ACD,1,0,4099,slide_0674 slide_0704 slide_0722,ACD,1,0,4099,slide_0674 slide_0704 slide_0722,ACD,1,0,4099,slide_0674 slide_0704 slide_0722,ACD,1,0,4099,slide_0674 slide_0704 slide_0722,ACD
+paper-c_87,multi,True,False,ABC,ABC,0,1,4128,slide_0705 slide_0704 slide_0276,BC,1,0,4098,slide_0705 slide_0704 slide_0276,ABC,0,1,4128,slide_0705 slide_0704 slide_0276,BC,1,0,4098,slide_0705 slide_0704 slide_0276,ABC
+paper-c_88,multi,True,False,AD,AD,0,1,4128,slide_0750 slide_0526 slide_0188,AD,1,0,4105,slide_0750 slide_0526 slide_0188,AD,1,0,4098,slide_0526 slide_0750 slide_0188,AD,1,0,3828,slide_0526 slide_0750 slide_0188,AD
+paper-c_89,multi,True,False,ACD,ACD,1,0,4099,slide_0712 slide_0225 slide_0326,ACD,1,0,4099,slide_0712 slide_0225 slide_0326,ACD,1,0,4099,slide_0712 slide_0225 slide_0326,ACD,1,0,4099,slide_0712 slide_0225 slide_0326,ACD
+paper-c_91,multi,True,False,BC,BC,0,1,4128,slide_0803 slide_0802 slide_0794,BC,1,0,2440,slide_0803 slide_0802 slide_0794,BC,0,1,4128,slide_0803 slide_0802 slide_0794,BC,1,0,3405,slide_0803 slide_0802 slide_0794,BC
+paper-c_93,multi,True,False,BD,BD,1,0,4098,slide_0086 slide_0905 slide_0938,BD,1,0,4098,slide_0086 slide_0905 slide_0938,BD,0,1,3965,slide_0086 slide_0948 slide_0912,BD,1,0,3414,slide_0086 slide_0948 slide_0912,BD
+paper-c_94,multi,False,False,BCD,BCD,0,0,0,,BCD,0,0,0,,BCD,0,0,0,,BCD,0,0,0,,BCD
+paper-c_96,multi,True,False,ABD,ABD,1,0,4098,slide_0405 slide_0406 slide_0398,ABD,1,0,4098,slide_0405 slide_0406 slide_0398,ABD,1,0,3489,slide_0405 slide_0406 slide_0398,ABD,1,0,4098,slide_0405 slide_0406 slide_0398,ABD
+paper-c_97,multi,True,False,ABCD,ABCD,0,1,4128,slide_0417 slide_0324 slide_0539,ABD,1,0,4105,slide_0417 slide_0324 slide_0539,ABCD,0,1,4128,slide_0417 slide_0151 slide_0324,ABD,1,0,4098,slide_0417 slide_0151 slide_0324,ABCD
+paper-c_98,multi,False,False,BCD,BCD,0,0,0,,BCD,0,0,0,,BCD,0,0,0,,BCD,0,0,0,,BCD
+paper-c_99,multi,True,False,BC,BC,1,0,3388,slide_0363 slide_0280 slide_0602,BC,1,0,4098,slide_0363 slide_0280 slide_0602,BC,1,0,4098,slide_0280 slide_0602 slide_0318,BC,1,0,2119,slide_0280 slide_0602 slide_0318,BC
+paper-c_100,multi,False,False,AB,AB,0,0,0,,AB,0,0,0,,AB,0,0,0,,AB,0,0,0,,AB
+paper-c_101,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_102,single,True,False,C,C,1,0,4098,slide_0516 slide_0532 slide_0615,C,1,0,4098,slide_0516 slide_0532 slide_0615,C,1,0,4098,slide_0615 slide_0507 slide_0558,C,1,0,4098,slide_0615 slide_0507 slide_0558,A
+paper-c_103,single,True,False,B,B,1,0,3410,slide_0269 slide_0293 slide_0232,C,1,0,4098,slide_0269 slide_0293 slide_0232,C,1,0,4105,slide_0269 slide_0293 slide_0232,C,1,0,4098,slide_0269 slide_0293 slide_0232,C
+paper-c_104,single,True,False,B,B,0,1,4128,slide_0502 slide_0507 slide_0061,B,1,0,4098,slide_0502 slide_0507 slide_0061,B,1,0,4098,slide_0502 slide_0179 slide_0507,D,1,0,4105,slide_0502 slide_0179 slide_0507,B
+paper-c_106,single,True,False,D,D,1,0,3782,slide_0682 slide_0657 slide_0275,D,1,0,4098,slide_0682 slide_0657 slide_0275,D,1,0,4001,slide_0682 slide_0657 slide_0275,D,1,0,4098,slide_0682 slide_0657 slide_0275,D
+paper-c_107,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,D
+paper-c_108,single,True,False,D,D,1,0,4098,slide_0539 slide_0540 slide_0254,B,1,0,4098,slide_0539 slide_0540 slide_0254,D,1,0,4098,slide_0539 slide_0540 slide_0254,B,1,0,4098,slide_0539 slide_0540 slide_0254,A
+paper-c_109,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_110,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_111,single,True,False,A,A,1,0,1895,slide_0768 slide_0727 slide_0510,A,1,0,1454,slide_0768 slide_0727 slide_0510,A,1,0,2834,slide_0768 slide_0727 slide_0510,A,1,0,2172,slide_0768 slide_0727 slide_0510,A
+paper-c_112,single,True,False,A,C,1,0,2357,slide_0553 slide_0491 slide_0562,C,1,0,4098,slide_0553 slide_0491 slide_0562,C,1,0,4105,slide_0553 slide_0491 slide_0695,C,1,0,4098,slide_0553 slide_0491 slide_0695,C
+paper-c_113,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,B
+paper-c_114,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_115,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_116,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+paper-c_117,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_118,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+paper-c_119,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_120,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+paper-c_121,single,True,False,C,C,1,0,4098,slide_0430 slide_0610 slide_0608,C,1,0,4098,slide_0430 slide_0610 slide_0608,C,1,0,4098,slide_0610 slide_0430 slide_0608,C,1,0,3519,slide_0610 slide_0430 slide_0608,C
+paper-c_122,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+paper-c_123,single,True,False,B,B,1,0,3571,slide_0465 slide_0222 slide_0965,B,1,0,4098,slide_0465 slide_0222 slide_0965,B,1,0,4098,slide_0465 slide_0222 slide_0965,B,1,0,4098,slide_0465 slide_0222 slide_0965,A
+paper-c_124,single,True,False,D,A,1,0,4098,slide_0493 slide_0506 slide_0285,A,1,0,4105,slide_0493 slide_0506 slide_0285,A,1,0,4098,slide_0493 slide_0506 slide_0285,A,1,0,3455,slide_0493 slide_0506 slide_0285,A
+paper-c_125,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_1,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+simple_2,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+simple_3,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_4,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_5,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+simple_6,single,True,False,D,D,1,0,4098,slide_0166 slide_0451 slide_0048,D,1,0,4098,slide_0166 slide_0451 slide_0048,D,1,0,838,slide_0166 slide_0451 slide_0048,D,1,0,4098,slide_0166 slide_0451 slide_0048,D
+simple_7,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_8,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_9,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+simple_10,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_11,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,C
+simple_12,single,False,True,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+simple_13,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+simple_14,single,True,False,B,B,1,0,4098,slide_0330 slide_0184 slide_0214,B,1,0,4098,slide_0330 slide_0184 slide_0214,B,0,1,4128,slide_0330 slide_0184 slide_0153,B,1,0,4105,slide_0330 slide_0184 slide_0153,B
+simple_15,single,False,True,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+simple_16,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_17,single,False,True,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_18,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+simple_19,single,False,True,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_20,single,True,False,B,B,1,0,4098,slide_0302 slide_0539 slide_0540,B,1,0,4098,slide_0302 slide_0539 slide_0540,B,1,0,3798,slide_0302 slide_0539 slide_0540,B,1,0,4098,slide_0302 slide_0539 slide_0540,B
+simple_21,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_22,single,False,True,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_23,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_24,single,False,True,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+simple_25,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+simple_26,single,True,False,A,A,1,0,4098,slide_0376 slide_0522 slide_0139,A,1,0,4098,slide_0376 slide_0522 slide_0139,A,1,0,4098,slide_0376 slide_0522 slide_0704,A,1,0,4098,slide_0376 slide_0522 slide_0704,A
+simple_27,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+simple_28,single,True,False,A,A,0,1,4128,slide_0256 slide_0413 slide_0279,A,1,0,4105,slide_0256 slide_0413 slide_0279,A,0,1,4128,slide_0256 slide_0413 slide_0279,A,1,0,4105,slide_0256 slide_0413 slide_0279,A
+simple_29,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+simple_30,single,True,False,B,B,1,0,2733,slide_0458 slide_0520 slide_0459,B,1,0,4098,slide_0458 slide_0520 slide_0459,B,1,0,1240,slide_0458 slide_0459 slide_0520,B,1,0,4098,slide_0458 slide_0459 slide_0520,B
+simple_31,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_32,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_33,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_34,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+simple_35,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+simple_36,single,True,False,B,B,0,1,4128,slide_0616 slide_0284 slide_0313,B,0,1,4128,slide_0616 slide_0284 slide_0313,B,1,0,4098,slide_0616 slide_0284 slide_0632,B,1,0,4098,slide_0616 slide_0284 slide_0632,B
+simple_37,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_38,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_39,single,False,True,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_40,single,True,False,D,D,1,0,2597,slide_0705 slide_0704 slide_0268,D,1,0,4098,slide_0705 slide_0704 slide_0268,D,1,0,1737,slide_0705 slide_0704 slide_0315,D,1,0,1021,slide_0705 slide_0704 slide_0315,D
+simple_41,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_42,single,True,False,B,B,0,1,4128,slide_0794 slide_0802 slide_0803,B,1,0,4105,slide_0794 slide_0802 slide_0803,B,0,1,4128,slide_0794 slide_0802 slide_0803,B,1,0,4105,slide_0794 slide_0802 slide_0803,B
+simple_43,single,True,False,D,D,0,1,4128,slide_0280 slide_0279 slide_0254,D,1,0,4098,slide_0280 slide_0279 slide_0254,D,0,1,4128,slide_0280 slide_0279 slide_0254,D,1,0,4105,slide_0280 slide_0279 slide_0254,D
+simple_44,single,True,False,A,A,1,0,3419,slide_0909 slide_0949 slide_0331,A,1,0,4098,slide_0909 slide_0949 slide_0331,A,1,0,2084,slide_0949 slide_0331 slide_0948,A,1,0,4098,slide_0949 slide_0331 slide_0948,A
+simple_45,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+simple_46,single,True,False,B,B,1,0,1049,slide_0398 slide_0530 slide_0573,B,1,0,4098,slide_0398 slide_0530 slide_0573,B,1,0,4098,slide_0398 slide_0530 slide_0573,B,1,0,1611,slide_0398 slide_0530 slide_0573,B
+simple_47,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_48,single,False,True,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_49,single,True,False,A,A,1,0,1913,slide_0755 slide_0433 slide_1179,A,1,0,2023,slide_0755 slide_0433 slide_1179,A,1,0,1955,slide_0755 slide_0433 slide_1179,A,1,0,4098,slide_0755 slide_0433 slide_1179,A
+simple_50,single,True,False,B,B,0,1,4128,slide_0278 slide_0363 slide_0276,B,1,0,4098,slide_0278 slide_0363 slide_0276,B,0,1,4128,slide_0278 slide_0276 slide_0243,B,1,0,1170,slide_0278 slide_0276 slide_0243,B
+simple_51,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_52,single,False,True,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+simple_53,single,False,True,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+simple_54,single,True,False,B,B,0,1,4128,slide_0524 slide_0376 slide_0405,B,1,0,4098,slide_0524 slide_0376 slide_0405,B,1,0,3797,slide_0524 slide_0376 slide_0405,B,1,0,4098,slide_0524 slide_0376 slide_0405,B
+simple_55,single,True,False,B,B,0,1,4128,slide_0278 slide_0379 slide_0326,B,1,0,3347,slide_0278 slide_0379 slide_0326,B,0,1,4128,slide_0278 slide_0379 slide_0326,B,1,0,3347,slide_0278 slide_0379 slide_0326,B
+simple_56,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_57,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+simple_58,single,True,False,D,D,0,1,4128,slide_0539 slide_0540 slide_0379,D,1,0,4098,slide_0539 slide_0540 slide_0379,D,0,1,4128,slide_0539 slide_0540 slide_0379,D,1,0,4098,slide_0539 slide_0540 slide_0379,D
+simple_59,single,True,False,A,A,0,1,4128,slide_0674 slide_0682 slide_0180,C,1,0,4098,slide_0674 slide_0682 slide_0180,A,0,1,4128,slide_0674 slide_0682 slide_0180,C,1,0,4098,slide_0674 slide_0682 slide_0180,C
+simple_60,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+simple_61,multi,True,False,AB,AB,1,0,4098,slide_0013 slide_0017 slide_0589,AB,1,0,4098,slide_0013 slide_0017 slide_0589,AB,1,0,1221,slide_0013 slide_0017 slide_0589,AB,1,0,4098,slide_0013 slide_0017 slide_0589,AB
+simple_62,multi,True,False,ACD,ACD,0,1,4128,slide_0603 slide_0438 slide_0290,ACD,1,0,4099,slide_0603 slide_0438 slide_0290,ACD,1,0,1883,slide_0603 slide_0438 slide_0708,CD,1,0,4105,slide_0603 slide_0438 slide_0708,ACD
+simple_63,multi,False,False,AD,AD,0,0,0,,AD,0,0,0,,AD,0,0,0,,AD,0,0,0,,AD
+simple_64,multi,True,False,ACD,ACD,1,0,4099,slide_0124 slide_0123 slide_0094,ACD,1,0,1459,slide_0124 slide_0123 slide_0094,ACD,1,0,4099,slide_0124 slide_0123 slide_0094,ACD,0,1,4128,slide_0124 slide_0123 slide_0094,ACD
+simple_65,multi,True,False,CD,CD,0,1,3937,slide_0208 slide_0206 slide_0204,CD,1,0,4105,slide_0208 slide_0206 slide_0204,CD,0,1,4128,slide_0204 slide_0205 slide_0274,CD,1,0,4098,slide_0204 slide_0205 slide_0274,CD
+simple_66,multi,True,False,BCD,BCD,0,1,4128,slide_0205 slide_0243 slide_0290,BCD,1,0,4099,slide_0205 slide_0243 slide_0290,BCD,0,1,4128,slide_0243 slide_0205 slide_0163,BCD,1,0,4107,slide_0243 slide_0205 slide_0163,BCD
+simple_67,multi,True,False,AB,ABC,1,0,733,slide_0182 slide_0387 slide_0507,AB,1,0,4098,slide_0182 slide_0387 slide_0507,ABC,1,0,2827,slide_0182 slide_0387 slide_0685,AB,1,0,4105,slide_0182 slide_0387 slide_0685,AB
+simple_68,multi,True,False,ABCD,ABCD,1,0,4099,slide_0208 slide_0163 slide_0254,ABCD,1,0,4099,slide_0208 slide_0163 slide_0254,ABCD,0,1,4128,slide_0163 slide_0254 slide_0330,ABCD,1,0,4099,slide_0163 slide_0254 slide_0330,ABC
+simple_69,multi,True,False,AB,AB,1,0,1084,slide_0254 slide_0163 slide_0174,AB,1,0,1667,slide_0254 slide_0163 slide_0174,AB,1,0,1174,slide_0254 slide_0163 slide_0174,AB,1,0,4098,slide_0254 slide_0163 slide_0174,AB
+simple_70,multi,True,False,ABCD,AC,1,0,4098,slide_0586 slide_0173 slide_0154,BD,1,0,3682,slide_0586 slide_0173 slide_0154,ABCD,0,1,4128,slide_0586 slide_0173 slide_0154,BD,1,0,4067,slide_0586 slide_0173 slide_0154,BD
+simple_71,multi,True,False,AC,AC,0,1,4128,slide_0530 slide_0682 slide_0230,C,1,0,4105,slide_0530 slide_0682 slide_0230,AC,0,1,4128,slide_0530 slide_0682 slide_0230,C,1,0,4105,slide_0530 slide_0682 slide_0230,AC
+simple_72,multi,True,False,ACD,ACD,0,1,4128,slide_0279 slide_0280 slide_0806,ACD,1,0,4099,slide_0279 slide_0280 slide_0806,ACD,0,1,4128,slide_0279 slide_0280 slide_0806,ACD,1,0,4099,slide_0279 slide_0280 slide_0806,ACD
+simple_73,multi,True,False,AD,AD,1,0,4098,slide_0163 slide_0326 slide_0330,AD,1,0,3930,slide_0163 slide_0326 slide_0330,AD,0,1,4128,slide_0163 slide_0326 slide_0330,AD,1,0,4098,slide_0163 slide_0326 slide_0330,AD
+simple_74,multi,True,False,ABC,ABC,1,0,4098,slide_0443 slide_0330 slide_0404,ABC,1,0,4105,slide_0443 slide_0330 slide_0404,ABC,0,1,4128,slide_0443 slide_0330 slide_0404,ABC,1,0,4098,slide_0443 slide_0330 slide_0404,ABC
+simple_75,multi,True,False,BD,BD,1,0,2951,slide_0201 slide_0013 slide_0211,BD,1,0,4098,slide_0201 slide_0013 slide_0211,BD,0,1,4128,slide_0201 slide_0013 slide_0315,BD,1,0,4098,slide_0201 slide_0013 slide_0315,BD
+simple_76,multi,False,False,ABC,ABC,0,0,0,,ABC,0,0,0,,ABC,0,0,0,,ABC,0,0,0,,ABC
+simple_77,multi,True,False,ACD,ACD,0,1,4128,slide_0414 slide_0416 slide_0602,CD,1,0,4105,slide_0414 slide_0416 slide_0602,C,1,0,4098,slide_0414 slide_0416 slide_0602,C,1,0,4098,slide_0414 slide_0416 slide_0602,CD
+simple_78,multi,True,False,ABD,ABD,0,1,4128,slide_0587 slide_0536 slide_0588,ABD,1,0,4098,slide_0587 slide_0536 slide_0588,ABD,1,0,4098,slide_0587 slide_0536 slide_0588,ABD,1,0,4098,slide_0587 slide_0536 slide_0588,ABD
+simple_79,multi,True,False,CD,CD,1,0,3239,slide_0418 slide_0497 slide_0430,CD,1,0,4105,slide_0418 slide_0497 slide_0430,CD,1,0,2641,slide_0418 slide_0497 slide_0430,CD,1,0,4098,slide_0418 slide_0497 slide_0430,CD
+simple_80,multi,False,False,AC,AC,0,0,0,,AC,0,0,0,,AC,0,0,0,,AC,0,0,0,,AC
+simple_81,multi,True,False,AC,AC,0,1,4128,slide_0629 slide_0451 slide_0313,ABC,1,0,4105,slide_0629 slide_0451 slide_0313,AC,0,1,4128,slide_0451 slide_0629 slide_0632,AC,1,0,4098,slide_0451 slide_0629 slide_0632,ABC
+simple_82,multi,True,False,ABD,ABD,1,0,4105,slide_0570 slide_0447 slide_0507,AD,1,0,4098,slide_0570 slide_0447 slide_0507,ABD,0,1,4128,slide_0570 slide_0447 slide_0162,AD,1,0,4105,slide_0570 slide_0447 slide_0162,AD
+simple_83,multi,True,False,BD,ABD,1,0,4098,slide_0674 slide_0704 slide_0705,ABD,1,0,4105,slide_0674 slide_0704 slide_0705,ABD,1,0,4098,slide_0674 slide_0704 slide_0705,ABD,1,0,4105,slide_0674 slide_0704 slide_0705,ABD
+simple_84,multi,True,False,C,C,0,1,4128,slide_0681 slide_0262 slide_0682,BC,1,0,2790,slide_0681 slide_0262 slide_0682,C,0,1,4128,slide_0681 slide_0262 slide_0682,BC,1,0,2790,slide_0681 slide_0262 slide_0682,BC
+simple_85,multi,True,False,AB,AB,1,0,2457,slide_0670 slide_0614 slide_0261,AB,1,0,1338,slide_0670 slide_0614 slide_0261,AB,1,0,4098,slide_0261 slide_0288 slide_0285,AB,1,0,2898,slide_0261 slide_0288 slide_0285,AB
+simple_86,multi,True,False,BCD,BCD,1,0,1349,slide_0078 slide_0834 slide_1083,BCD,1,0,1967,slide_0078 slide_0834 slide_1083,BCD,1,0,1674,slide_0078 slide_0834 slide_1083,BCD,1,0,4099,slide_0078 slide_0834 slide_1083,BCD
+simple_87,multi,True,False,BD,BD,1,0,4098,slide_0279 slide_0280 slide_0841,BD,1,0,4098,slide_0279 slide_0280 slide_0841,BD,0,1,4128,slide_0279 slide_0280 slide_0841,BD,1,0,4105,slide_0279 slide_0280 slide_0841,BD
+simple_88,multi,True,False,AB,AB,0,1,4128,slide_0154 slide_0174 slide_0173,AB,1,0,4105,slide_0154 slide_0174 slide_0173,AB,1,0,3689,slide_0154 slide_0174 slide_0530,AB,1,0,4105,slide_0154 slide_0174 slide_0530,AB
+simple_89,multi,True,False,ABD,ABD,0,1,4128,slide_0206 slide_0685 slide_0205,ABD,1,0,4098,slide_0206 slide_0685 slide_0205,ABD,1,0,4098,slide_0685 slide_0205 slide_0570,ABD,1,0,4098,slide_0685 slide_0205 slide_0570,ABD
+simple_90,multi,True,False,BC,BC,0,1,4128,slide_0205 slide_0458 slide_0207,C,1,0,4105,slide_0205 slide_0458 slide_0207,BC,0,1,4128,slide_0205 slide_0458 slide_0207,C,1,0,4098,slide_0205 slide_0458 slide_0207,BC
+simple_91,multi,False,False,ACD,ACD,0,0,0,,ACD,0,0,0,,ACD,0,0,0,,ACD,0,0,0,,ACD
+simple_92,multi,False,False,BC,BC,0,0,0,,BC,0,0,0,,BC,0,0,0,,BC,0,0,0,,BC
+simple_93,multi,True,False,CD,CD,1,0,1508,slide_0131 slide_1383 slide_0692,CD,1,0,992,slide_0131 slide_1383 slide_0692,CD,1,0,3230,slide_0131 slide_1383 slide_0692,CD,1,0,1268,slide_0131 slide_1383 slide_0692,CD
+simple_94,multi,True,False,ACD,ACD,1,0,4102,slide_1325 slide_0230 slide_0276,ACD,1,0,1755,slide_1325 slide_0230 slide_0276,ACD,1,0,4099,slide_0230 slide_0276 slide_0163,ACD,1,0,4099,slide_0230 slide_0276 slide_0163,ACD
+simple_95,multi,True,False,BC,BC,0,1,4128,slide_0254 slide_0253 slide_0444,BC,1,0,4098,slide_0254 slide_0253 slide_0444,BC,0,1,4128,slide_0254 slide_0253 slide_0444,BC,1,0,4098,slide_0254 slide_0253 slide_0444,BC
+simple_96,multi,True,False,ACD,ACD,1,0,4099,slide_0298 slide_0303 slide_0296,ACD,1,0,4099,slide_0298 slide_0303 slide_0296,ACD,1,0,4099,slide_0298 slide_0303 slide_0296,ACD,1,0,1210,slide_0298 slide_0303 slide_0296,ACD
+simple_97,multi,True,False,ACD,ACD,1,0,4099,slide_0417 slide_0416 slide_0639,ACD,1,0,4099,slide_0417 slide_0416 slide_0639,ACD,1,0,4099,slide_0417 slide_0416 slide_0639,ACD,1,0,4107,slide_0417 slide_0416 slide_0639,ACD
+simple_98,multi,True,False,BC,BC,1,0,2050,slide_0433 slide_0418 slide_0608,BC,1,0,2985,slide_0433 slide_0418 slide_0608,BC,0,1,4128,slide_0433 slide_0418 slide_0608,BC,1,0,4098,slide_0433 slide_0418 slide_0608,BC
+simple_99,multi,True,False,ABD,ABD,0,1,4128,slide_0681 slide_0676 slide_0682,ABD,1,0,3997,slide_0681 slide_0676 slide_0682,ABD,1,0,4098,slide_0681 slide_0682 slide_0676,ABD,1,0,3934,slide_0681 slide_0682 slide_0676,ABD
+hard_T001,single,True,False,B,B,1,0,4098,slide_0124 slide_0575,B,1,0,4098,slide_0124 slide_0575,B,1,0,4098,slide_0124 slide_0575,B,1,0,4098,slide_0124 slide_0575,B
+hard_T002,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T003,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T004,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T005,single,True,False,C,C,1,0,1008,slide_0616 slide_0629 slide_0574,C,1,0,4098,slide_0616 slide_0629 slide_0574,C,1,0,4098,slide_0574 slide_0615 slide_0616,C,1,0,4098,slide_0574 slide_0615 slide_0616,C
+hard_T006,single,True,False,D,C,1,0,4098,slide_0222 slide_0326 slide_0330,C,1,0,4098,slide_0222 slide_0326 slide_0330,C,1,0,4098,slide_0222 slide_0326 slide_0330,C,1,0,4098,slide_0222 slide_0326 slide_0330,C
+hard_T007,single,True,False,A,A,1,0,4098,slide_0254 slide_0191 slide_0405,A,1,0,3771,slide_0254 slide_0191 slide_0405,A,0,1,4128,slide_0254 slide_0191 slide_0405,A,1,0,4098,slide_0254 slide_0191 slide_0405,A
+hard_T008,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T009,single,True,False,C,C,1,0,2408,slide_0204 slide_0208 slide_0254,C,1,0,4098,slide_0204 slide_0208 slide_0254,C,1,0,2441,slide_0204 slide_0254 slide_0685,C,1,0,4098,slide_0204 slide_0254 slide_0685,C
+hard_T010,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T011,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T012,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T013,single,True,False,B,B,1,0,4098,slide_0330 slide_0326 slide_0253,B,1,0,4098,slide_0330 slide_0326 slide_0253,B,1,0,4098,slide_0330 slide_0326 slide_0253,B,1,0,4098,slide_0330 slide_0326 slide_0253,B
+hard_T014,single,True,False,B,B,1,0,4098,slide_0490 slide_0487 slide_0491,B,1,0,4098,slide_0490 slide_0487 slide_0491,B,1,0,2947,slide_0490 slide_0487 slide_0491,B,1,0,3858,slide_0490 slide_0487 slide_0491,B
+hard_T015,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T016,single,True,False,A,A,1,0,4098,slide_0075 slide_0207 slide_0741,A,1,0,4105,slide_0075 slide_0207 slide_0741,A,0,1,4128,slide_0075 slide_0207 slide_0741,A,1,0,4105,slide_0075 slide_0207 slide_0741,A
+hard_T017,single,True,False,D,D,1,0,1896,slide_0293 slide_0298 slide_0294,D,1,0,4098,slide_0293 slide_0298 slide_0294,D,1,0,2805,slide_0293 slide_0298 slide_0294,D,1,0,4098,slide_0293 slide_0298 slide_0294,D
+hard_T018,single,True,False,B,B,0,1,4128,slide_0200 slide_0324 slide_0201,B,0,1,4128,slide_0200 slide_0324 slide_0201,B,0,1,4128,slide_0200 slide_0324 slide_0196,B,1,0,4105,slide_0200 slide_0324 slide_0196,C
+hard_T019,single,True,False,A,A,0,1,4128,slide_0464 slide_0201 slide_0211,A,1,0,4098,slide_0464 slide_0201 slide_0211,A,1,0,4098,slide_0464 slide_0201 slide_0211,A,1,0,4098,slide_0464 slide_0201 slide_0211,B
+hard_T020,single,True,False,D,D,1,0,4098,slide_0530 slide_0207 slide_0303,D,1,0,4098,slide_0530 slide_0207 slide_0303,D,0,1,4128,slide_0530 slide_0303 slide_0207,D,1,0,4098,slide_0530 slide_0303 slide_0207,D
+hard_T021,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T022,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T023,single,True,False,A,A,1,0,1344,slide_0280 slide_0497 slide_0479,A,1,0,4098,slide_0280 slide_0497 slide_0479,A,1,0,4098,slide_0280 slide_0497 slide_0479,A,1,0,4105,slide_0280 slide_0497 slide_0479,A
+hard_T024,single,True,False,A,A,1,0,4098,slide_0708 slide_0630 slide_0396,A,1,0,2018,slide_0708 slide_0630 slide_0396,A,1,0,4098,slide_0708 slide_0630 slide_0396,A,1,0,4098,slide_0708 slide_0630 slide_0396,A
+hard_T025,single,True,False,C,C,1,0,3484,slide_0230 slide_0262 slide_0691,C,1,0,4098,slide_0230 slide_0262 slide_0691,C,1,0,3484,slide_0230 slide_0262 slide_0691,C,1,0,4098,slide_0230 slide_0262 slide_0691,C
+hard_T026,single,True,False,D,D,1,0,4098,slide_0438 slide_0156 slide_0176,D,1,0,4098,slide_0438 slide_0156 slide_0176,D,1,0,2379,slide_0438 slide_0156 slide_0176,D,1,0,4098,slide_0438 slide_0156 slide_0176,D
+hard_T027,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T028,single,True,False,D,D,0,1,4128,slide_0524 slide_0520 slide_0521,D,1,0,4098,slide_0524 slide_0520 slide_0521,D,0,1,4128,slide_0524 slide_0520 slide_0521,D,1,0,4098,slide_0524 slide_0520 slide_0521,D
+hard_T029,single,True,False,B,C,1,0,4098,slide_0449 slide_0376 slide_0207,B,1,0,4098,slide_0449 slide_0376 slide_0207,C,1,0,4098,slide_0449 slide_0376 slide_0207,B,1,0,4098,slide_0449 slide_0376 slide_0207,B
+hard_T030,single,False,True,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T031,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T032,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T033,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T034,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T035,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T036,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T037,single,True,False,D,D,1,0,3689,slide_0540 slide_0539 slide_0519,D,1,0,4098,slide_0540 slide_0539 slide_0519,D,1,0,3689,slide_0540 slide_0539 slide_0519,D,1,0,4098,slide_0540 slide_0539 slide_0519,D
+hard_T038,single,True,False,A,A,0,1,4128,slide_0276 slide_0282 slide_0222,D,1,0,4105,slide_0276 slide_0282 slide_0222,A,0,1,4128,slide_0276 slide_0282 slide_0222,D,1,0,4105,slide_0276 slide_0282 slide_0222,D
+hard_T039,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T040,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T041,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T042,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T043,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T044,single,True,False,D,D,0,1,4128,slide_0708 slide_0635 slide_0380,D,0,1,4128,slide_0708 slide_0635 slide_0380,D,1,0,4098,slide_0708 slide_0635 slide_0380,D,1,0,4098,slide_0708 slide_0635 slide_0380,D
+hard_T045,single,True,False,C,C,1,0,3229,slide_0674 slide_0154 slide_0174,C,1,0,4098,slide_0674 slide_0154 slide_0174,C,0,1,4128,slide_0674 slide_0154 slide_0174,C,1,0,3231,slide_0674 slide_0154 slide_0174,C
+hard_T046,single,True,False,B,B,1,0,2346,slide_0530 slide_0523 slide_0459,B,1,0,4098,slide_0530 slide_0523 slide_0459,B,1,0,4098,slide_0530 slide_0523 slide_0459,B,1,0,2269,slide_0530 slide_0523 slide_0459,B
+hard_T047,single,True,False,A,A,1,0,4098,slide_0086 slide_0522 slide_0277,D,1,0,4098,slide_0086 slide_0522 slide_0277,A,0,1,4128,slide_0086 slide_0277 slide_0522,A,1,0,4105,slide_0086 slide_0277 slide_0522,A
+hard_T048,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T049,single,True,False,A,A,1,0,1090,slide_1068 slide_1080 slide_0602,A,1,0,4098,slide_1068 slide_1080 slide_0602,A,1,0,998,slide_1068 slide_1080 slide_0602,A,1,0,1892,slide_1068 slide_1080 slide_0602,A
+hard_T050,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T051,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T052,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T053,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T054,single,True,False,D,D,0,1,4128,slide_0405 slide_0086 slide_0391,D,1,0,4105,slide_0405 slide_0086 slide_0391,D,0,1,4128,slide_0405 slide_0086 slide_0391,A,1,0,4098,slide_0405 slide_0086 slide_0391,D
+hard_T055,single,True,False,C,C,1,0,4098,slide_0574 slide_0405 slide_0648,C,1,0,4105,slide_0574 slide_0405 slide_0648,C,1,0,3924,slide_0574 slide_0405 slide_0648,C,1,0,4098,slide_0574 slide_0405 slide_0648,C
+hard_T056,single,True,False,C,D,1,0,4105,slide_0302 slide_1363 slide_0254,C,1,0,3139,slide_0302 slide_1363 slide_0254,C,1,0,3748,slide_0302 slide_0174 slide_0173,C,1,0,4002,slide_0302 slide_0174 slide_0173,C
+hard_T057,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T058,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T059,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T060,single,True,False,C,C,1,0,3115,slide_0439 slide_0438 slide_0156,C,1,0,4098,slide_0439 slide_0438 slide_0156,C,1,0,2475,slide_0439 slide_0438 slide_0156,C,1,0,4098,slide_0439 slide_0438 slide_0156,C
+hard_T061,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T062,single,True,False,C,C,0,1,4128,slide_0326 slide_0302 slide_0335,C,1,0,4098,slide_0326 slide_0302 slide_0335,C,0,1,4128,slide_0326 slide_0302 slide_0335,A,1,0,4105,slide_0326 slide_0302 slide_0335,C
+hard_T063,single,True,False,A,C,1,0,4098,slide_0363 slide_0394 slide_1285,A,1,0,4098,slide_0363 slide_0394 slide_1285,A,0,1,4128,slide_0394 slide_1285 slide_0377,A,1,0,4098,slide_0394 slide_1285 slide_0377,A
+hard_T064,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T065,single,True,False,B,B,0,1,4128,slide_0276 slide_0274 slide_0207,C,1,0,4098,slide_0276 slide_0274 slide_0207,B,0,1,4128,slide_0276 slide_0274 slide_0207,C,1,0,4098,slide_0276 slide_0274 slide_0207,C
+hard_T066,single,False,True,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T067,single,True,False,D,D,0,1,4128,slide_0394 slide_0603 slide_0708,D,1,0,1283,slide_0394 slide_0603 slide_0708,D,0,1,4128,slide_0394 slide_0603 slide_0708,D,1,0,902,slide_0394 slide_0603 slide_0708,D
+hard_T068,single,True,False,D,D,1,0,4098,slide_0212 slide_0310 slide_0245,D,1,0,4098,slide_0212 slide_0310 slide_0245,D,1,0,4098,slide_0212 slide_0310 slide_0245,D,1,0,4098,slide_0212 slide_0310 slide_0245,D
+hard_T069,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T070,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T071,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T072,single,True,False,B,C,1,0,4098,slide_0163 slide_0523 slide_0520,C,1,0,4098,slide_0163 slide_0523 slide_0520,C,1,0,2720,slide_0163 slide_0523 slide_0520,C,1,0,3271,slide_0163 slide_0523 slide_0520,C
+hard_T073,single,True,False,A,A,1,0,4098,slide_0253 slide_0184 slide_0254,A,1,0,4098,slide_0253 slide_0184 slide_0254,A,0,1,4128,slide_0253 slide_0184 slide_0254,A,1,0,4105,slide_0253 slide_0184 slide_0254,A
+hard_T074,single,True,False,C,C,1,0,4098,slide_0490 slide_0487 slide_0489,C,1,0,4098,slide_0490 slide_0487 slide_0489,C,1,0,4098,slide_0490 slide_0487 slide_0489,C,1,0,4098,slide_0490 slide_0487 slide_0489,C
+hard_T075,single,True,False,B,B,1,0,2887,slide_0293 slide_0267 slide_0232,B,1,0,4098,slide_0293 slide_0267 slide_0232,B,1,0,4098,slide_0267 slide_0191 slide_0214,B,1,0,4098,slide_0267 slide_0191 slide_0214,B
+hard_T076,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T077,single,False,True,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T078,single,True,False,A,A,0,1,4128,slide_0163 slide_0252 slide_0251,A,0,1,4128,slide_0163 slide_0252 slide_0251,A,0,1,4128,slide_0250 slide_0252 slide_0163,C,1,0,4098,slide_0250 slide_0252 slide_0163,A
+hard_T079,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T080,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T081,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T082,single,True,False,D,D,1,0,4098,slide_0376 slide_0449 slide_0284,D,1,0,4098,slide_0376 slide_0449 slide_0284,D,1,0,4098,slide_0376 slide_0449 slide_0284,D,1,0,4098,slide_0376 slide_0449 slide_0284,D
+hard_T083,single,True,False,B,B,1,0,1493,slide_0363 slide_0374 slide_0375,B,1,0,4098,slide_0363 slide_0374 slide_0375,B,1,0,2149,slide_0374 slide_0375 slide_0368,B,1,0,4098,slide_0374 slide_0375 slide_0368,B
+hard_T084,single,True,False,D,D,0,1,4128,slide_0393 slide_0433 slide_0397,D,1,0,4098,slide_0393 slide_0433 slide_0397,D,0,1,4128,slide_0393 slide_0433 slide_0397,D,1,0,4098,slide_0393 slide_0433 slide_0397,B
+hard_T085,single,True,False,D,B,1,0,4098,slide_0429 slide_0603 slide_0700,B,1,0,4098,slide_0429 slide_0603 slide_0700,D,0,1,4128,slide_0603 slide_0429 slide_0700,B,1,0,4098,slide_0603 slide_0429 slide_0700,B
+hard_T086,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T087,single,True,False,A,A,0,1,4128,slide_0207 slide_0233 slide_0286,D,1,0,4105,slide_0207 slide_0233 slide_0286,D,1,0,4098,slide_0207 slide_0233 slide_0286,A,0,1,4128,slide_0207 slide_0233 slide_0286,C
+hard_T088,single,True,False,B,B,1,0,4098,slide_0279 slide_0806 slide_0429,B,1,0,4098,slide_0279 slide_0806 slide_0429,B,0,1,4128,slide_0279 slide_0806 slide_0376,B,0,1,4128,slide_0279 slide_0806 slide_0376,A
+hard_T089,single,False,True,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T090,single,True,False,B,B,0,1,4128,slide_0155 slide_0471 slide_0468,B,1,0,4098,slide_0155 slide_0471 slide_0468,B,0,1,4128,slide_0155 slide_0471 slide_0468,B,1,0,4098,slide_0155 slide_0471 slide_0468,B
+hard_T091,single,True,False,D,D,1,0,4098,slide_0222 slide_0326 slide_0331,D,1,0,4098,slide_0222 slide_0326 slide_0331,D,1,0,4098,slide_0222 slide_0326 slide_0343,D,1,0,1849,slide_0222 slide_0326 slide_0343,D
+hard_T092,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T093,single,True,False,C,C,1,0,1504,slide_0206 slide_0405 slide_0704,C,1,0,4098,slide_0206 slide_0405 slide_0704,C,1,0,3811,slide_0405 slide_0704 slide_0326,C,1,0,1022,slide_0405 slide_0704 slide_0326,C
+hard_T094,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T095,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T096,single,True,False,D,D,1,0,4098,slide_0530 slide_0536 slide_0439,D,1,0,4098,slide_0530 slide_0536 slide_0439,D,1,0,1899,slide_0530 slide_0536 slide_0439,D,1,0,4098,slide_0530 slide_0536 slide_0439,D
+hard_T097,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T098,single,True,False,B,B,0,1,4128,slide_0464 slide_0480 slide_0214,C,1,0,4105,slide_0464 slide_0480 slide_0214,B,0,1,4128,slide_0464 slide_0480 slide_0214,C,1,0,4105,slide_0464 slide_0480 slide_0214,B
+hard_T099,single,True,False,D,D,1,0,2591,slide_0530 slide_0536 slide_0507,D,1,0,4098,slide_0530 slide_0536 slide_0507,D,1,0,1425,slide_0530 slide_0536 slide_0507,D,1,0,4098,slide_0530 slide_0536 slide_0507,D
+hard_T100,single,False,True,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T101,single,True,False,D,C,1,0,4098,slide_0660 slide_0417 slide_0452,C,1,0,4105,slide_0660 slide_0417 slide_0452,D,0,1,4128,slide_0417 slide_0660 slide_0452,D,1,0,4098,slide_0417 slide_0660 slide_0452,D
+hard_T102,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T103,single,True,False,B,B,1,0,1727,slide_1332 slide_0176 slide_0131,B,1,0,4098,slide_1332 slide_0176 slide_0131,B,1,0,2224,slide_1332 slide_0176 slide_0131,B,1,0,4098,slide_1332 slide_0176 slide_0131,B
+hard_T104,single,True,False,D,D,0,1,4128,slide_0274 slide_0899 slide_0685,C,1,0,4098,slide_0274 slide_0899 slide_0685,D,0,1,4128,slide_0274 slide_0948 slide_0899,C,1,0,4098,slide_0274 slide_0948 slide_0899,D
+hard_T105,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T106,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T107,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T108,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T109,single,True,False,D,D,1,0,2916,slide_0948 slide_0905 slide_0938,D,1,0,4098,slide_0948 slide_0905 slide_0938,D,1,0,4098,slide_0948 slide_0950 slide_0949,D,1,0,4098,slide_0948 slide_0950 slide_0949,D
+hard_T110,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T111,single,True,False,D,B,1,0,4098,slide_0705 slide_0704 slide_0682,D,1,0,4098,slide_0705 slide_0704 slide_0682,B,1,0,4098,slide_0705 slide_0704 slide_0682,D,1,0,4098,slide_0705 slide_0704 slide_0682,D
+hard_T112,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T113,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T114,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T115,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T116,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T117,single,True,False,D,D,0,1,4128,slide_0363 slide_0368 slide_0377,D,1,0,4098,slide_0363 slide_0368 slide_0377,D,0,1,4128,slide_0368 slide_0377 slide_0364,D,1,0,4098,slide_0368 slide_0377 slide_0364,A
+hard_T118,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T119,single,True,False,A,A,1,0,2230,slide_0222 slide_0293 slide_0376,A,1,0,4098,slide_0222 slide_0293 slide_0376,A,1,0,3582,slide_0222 slide_0293 slide_0376,A,1,0,4098,slide_0222 slide_0293 slide_0376,A
+hard_T120,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T121,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T122,single,True,False,D,D,1,0,4098,slide_0280 slide_0274 slide_0207,D,1,0,2471,slide_0280 slide_0274 slide_0207,D,1,0,2480,slide_0280 slide_0274 slide_0207,D,1,0,4098,slide_0280 slide_0274 slide_0207,D
+hard_T123,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T124,single,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T125,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T126,single,False,True,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T127,single,True,False,A,A,1,0,2172,slide_0646 slide_0392 slide_0622,A,1,0,4098,slide_0646 slide_0392 slide_0622,A,1,0,988,slide_0646 slide_0392 slide_0622,A,1,0,4098,slide_0646 slide_0392 slide_0622,A
+hard_T128,single,True,False,A,A,0,1,4128,slide_0315 slide_0653 slide_0417,A,1,0,4098,slide_0315 slide_0653 slide_0417,A,0,1,4128,slide_0315 slide_0653 slide_0417,A,1,0,4098,slide_0315 slide_0653 slide_0417,A
+hard_T129,single,True,False,A,A,1,0,1411,slide_0276 slide_0254 slide_0163,A,1,0,4098,slide_0276 slide_0254 slide_0163,A,1,0,613,slide_0276 slide_0163 slide_0254,A,1,0,1465,slide_0276 slide_0163 slide_0254,A
+hard_T130,single,True,False,D,C,1,0,1262,slide_0414 slide_0278 slide_0205,C,1,0,4098,slide_0414 slide_0278 slide_0205,C,1,0,3416,slide_0257 slide_0414 slide_0278,C,1,0,4098,slide_0257 slide_0414 slide_0278,C
+hard_T131,single,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T132,single,True,False,D,D,1,0,4098,slide_0261 slide_0285 slide_0552,D,1,0,4098,slide_0261 slide_0285 slide_0552,D,1,0,4098,slide_0261 slide_0285 slide_0552,D,1,0,4098,slide_0261 slide_0285 slide_0552,D
+hard_T133,single,True,False,D,D,0,1,4128,slide_0489 slide_0508 slide_0406,D,1,0,4098,slide_0489 slide_0508 slide_0406,D,0,1,4128,slide_0489 slide_0508 slide_0406,D,1,0,4098,slide_0489 slide_0508 slide_0406,B
+hard_T134,single,True,False,C,C,1,0,4098,slide_0051 slide_0055 slide_0451,C,1,0,4098,slide_0051 slide_0055 slide_0451,C,1,0,3790,slide_0451 slide_0055 slide_0630,C,1,0,2837,slide_0451 slide_0055 slide_0630,C
+hard_T135,single,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T136,single,False,False,D,D,0,0,0,,D,0,0,0,,D,0,0,0,,D,0,0,0,,D
+hard_T137,single,True,False,C,C,0,1,4128,slide_0476 slide_0540 slide_0396,C,1,0,4098,slide_0476 slide_0540 slide_0396,C,1,0,4098,slide_0540 slide_0476 slide_0396,D,1,0,4098,slide_0540 slide_0476 slide_0396,C
+hard_T138,single,True,False,D,D,1,0,4098,slide_0712 slide_0681 slide_0630,D,1,0,4098,slide_0712 slide_0681 slide_0630,D,0,1,4128,slide_0712 slide_0681 slide_0630,D,1,0,4098,slide_0712 slide_0681 slide_0630,D
+hard_T139,single,True,False,A,A,1,0,1126,slide_0589 slide_0598 slide_0293,A,1,0,2160,slide_0589 slide_0598 slide_0293,A,1,0,4066,slide_0589 slide_0598 slide_0293,A,1,0,4098,slide_0589 slide_0598 slide_0293,A
+hard_T140,single,True,False,B,B,0,1,4128,slide_0704 slide_0375 slide_0341,A,1,0,4105,slide_0704 slide_0375 slide_0341,B,0,1,4128,slide_0704 slide_0341 slide_0375,A,1,0,4098,slide_0704 slide_0341 slide_0375,A
+hard_T141,variable,True,False,ACD,ACD,1,0,4099,slide_0507 slide_0802 slide_0446,ACD,1,0,4099,slide_0507 slide_0802 slide_0446,ACD,0,1,4128,slide_0507 slide_0802 slide_0446,ACD,1,0,4099,slide_0507 slide_0802 slide_0446,ACD
+hard_T142,variable,True,False,D,D,1,0,3250,slide_0163 slide_0276 slide_0523,D,1,0,4098,slide_0163 slide_0276 slide_0523,D,1,0,4098,slide_0163 slide_0276 slide_0523,D,1,0,4098,slide_0163 slide_0276 slide_0523,D
+hard_T143,variable,False,False,B,B,0,0,0,,B,0,0,0,,B,0,0,0,,B,0,0,0,,B
+hard_T144,variable,True,False,ACD,ACD,0,1,4128,slide_0526 slide_0475 slide_0478,ABCD,1,0,4107,slide_0526 slide_0475 slide_0478,ACD,1,0,4107,slide_0526 slide_0475 slide_0478,ACD,1,0,4099,slide_0526 slide_0475 slide_0478,ABCD
+hard_T145,variable,True,False,BD,BD,0,1,4128,slide_0124 slide_0123 slide_0296,BD,1,0,4098,slide_0124 slide_0123 slide_0296,BD,1,0,4105,slide_0124 slide_0123 slide_0296,BCD,1,0,4099,slide_0124 slide_0123 slide_0296,BD
+hard_T146,variable,True,False,ACD,ACD,1,0,4099,slide_0330 slide_0163 slide_0577,ACD,1,0,4099,slide_0330 slide_0163 slide_0577,ACD,1,0,4099,slide_0330 slide_0163 slide_0230,ACD,1,0,4099,slide_0330 slide_0163 slide_0230,ACD
+hard_T147,variable,False,False,ABCD,ABCD,0,0,0,,ABCD,0,0,0,,ABCD,0,0,0,,ABCD,0,0,0,,ABCD
+hard_T148,variable,True,False,BCD,BCD,0,1,4128,slide_0296 slide_1363 slide_0261,BCD,1,0,4107,slide_0296 slide_1363 slide_0261,CD,1,0,4105,slide_0296 slide_1363 slide_0261,BCD,1,0,2378,slide_0296 slide_1363 slide_0261,BCD
+hard_T149,variable,True,False,BCD,BCD,0,1,4128,slide_0331 slide_0330 slide_0196,BCD,1,0,4099,slide_0331 slide_0330 slide_0196,BCD,0,1,4128,slide_0331 slide_0196 slide_0330,BCD,1,0,4099,slide_0331 slide_0196 slide_0330,ABCD
+hard_T150,variable,True,False,ABC,ABC,0,1,4128,slide_0926 slide_0298 slide_0446,ABCD,1,0,4099,slide_0926 slide_0298 slide_0446,ABC,0,1,4128,slide_0926 slide_0298 slide_0446,ABCD,1,0,4107,slide_0926 slide_0298 slide_0446,ABCD
+hard_T151,variable,True,False,AC,AC,0,1,4128,slide_0634 slide_0196 slide_0195,BD,1,0,4098,slide_0634 slide_0196 slide_0195,AC,0,1,4128,slide_0634 slide_0196 slide_0195,AC,1,0,4098,slide_0634 slide_0196 slide_0195,CD
+hard_T152,variable,False,False,AB,AB,0,0,0,,AB,0,0,0,,AB,0,0,0,,AB,0,0,0,,AB
+hard_T153,variable,True,False,AD,AD,1,0,4098,slide_0131 slide_0530 slide_1332,D,1,0,4105,slide_0131 slide_0530 slide_1332,AD,0,1,4128,slide_0131 slide_0530 slide_1332,AD,1,0,4098,slide_0131 slide_0530 slide_1332,AD
+hard_T154,variable,True,False,ABD,ABD,0,1,4128,slide_1332 slide_0405 slide_0606,ACD,1,0,4107,slide_1332 slide_0405 slide_0606,ABD,0,1,4128,slide_1332 slide_0405 slide_0606,CD,1,0,4098,slide_1332 slide_0405 slide_0606,ABCD
+hard_T155,variable,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T156,variable,True,False,ABD,ABD,0,1,4128,slide_1325 slide_1403 slide_0507,D,1,0,4098,slide_1325 slide_1403 slide_0507,BD,1,0,4098,slide_1403 slide_0507 slide_0219,BD,1,0,4098,slide_1403 slide_0507 slide_0219,BCD
+hard_T157,variable,False,False,ABC,ABC,0,0,0,,ABC,0,0,0,,ABC,0,0,0,,ABC,0,0,0,,ABC
+hard_T158,variable,True,False,B,B,0,1,4128,slide_0376 slide_0363 slide_0212,B,1,0,3174,slide_0376 slide_0363 slide_0212,B,0,1,4128,slide_0376 slide_0212 slide_0276,B,1,0,2499,slide_0376 slide_0212 slide_0276,B
+hard_T159,variable,True,False,BCD,BCD,1,0,4099,slide_0207 slide_0274 slide_0278,BCD,1,0,4099,slide_0207 slide_0274 slide_0278,BCD,1,0,4099,slide_0207 slide_0274 slide_0278,BCD,1,0,4099,slide_0207 slide_0274 slide_0278,BCD
+hard_T160,variable,False,False,AC,AC,0,0,0,,AC,0,0,0,,AC,0,0,0,,AC,0,0,0,,AC
+hard_T161,variable,True,False,A,A,1,0,4098,slide_0433 slide_0588 slide_0063,A,1,0,4098,slide_0433 slide_0588 slide_0063,A,1,0,4098,slide_0433 slide_0588 slide_0063,A,1,0,4098,slide_0433 slide_0588 slide_0063,A
+hard_T162,variable,True,False,C,C,0,1,4128,slide_0589 slide_0434 slide_0155,BC,1,0,4098,slide_0589 slide_0434 slide_0155,C,0,1,4128,slide_0589 slide_0434 slide_0155,BC,1,0,4105,slide_0589 slide_0434 slide_0155,BC
+hard_T163,variable,True,False,AD,AD,0,1,4128,slide_0674 slide_0722 slide_0704,AD,1,0,4098,slide_0674 slide_0722 slide_0704,AD,0,1,4128,slide_0674 slide_0722 slide_0704,AD,1,0,4098,slide_0674 slide_0722 slide_0704,ABD
+hard_T164,variable,True,False,ABC,ABC,1,0,4098,slide_0391 slide_0302 slide_0406,AC,1,0,4105,slide_0391 slide_0302 slide_0406,ABC,0,1,4128,slide_0391 slide_0302 slide_0406,ABC,1,0,4098,slide_0391 slide_0302 slide_0406,ABC
+hard_T165,variable,False,False,ABD,ABD,0,0,0,,ABD,0,0,0,,ABD,0,0,0,,ABD,0,0,0,,ABD
+hard_T166,variable,True,False,ABD,ABD,1,0,3352,slide_0447 slide_0558 slide_0141,ABD,1,0,4098,slide_0447 slide_0558 slide_0141,ABD,0,1,4128,slide_0447 slide_0558 slide_0548,ABD,1,0,2527,slide_0447 slide_0558 slide_0548,ABD
+hard_T167,variable,True,False,ABCD,ABCD,0,1,4128,slide_0364 slide_0318 slide_0490,ABCD,1,0,4107,slide_0364 slide_0318 slide_0490,ABCD,1,0,4099,slide_0364 slide_0318 slide_0490,ABCD,1,0,4099,slide_0364 slide_0318 slide_0490,ABCD
+hard_T168,variable,True,False,ABCD,ABCD,0,1,4128,slide_0154 slide_0593 slide_0433,ABCD,1,0,4099,slide_0154 slide_0593 slide_0433,ABCD,1,0,1220,slide_0154 slide_0593 slide_0433,AB,1,0,4098,slide_0154 slide_0593 slide_0433,ABCD
+hard_T169,variable,True,False,B,B,0,1,4128,slide_0464 slide_0682 slide_0480,B,1,0,4098,slide_0464 slide_0682 slide_0480,B,0,1,4128,slide_0464 slide_0682 slide_0480,B,1,0,4098,slide_0464 slide_0682 slide_0480,B
+hard_T170,variable,True,False,B,B,0,1,4128,slide_0685 slide_0203 slide_0675,AB,1,0,4098,slide_0685 slide_0203 slide_0675,B,0,1,4128,slide_0685 slide_0203 slide_0675,AB,1,0,4098,slide_0685 slide_0203 slide_0675,AB
+hard_T171,variable,False,False,ACD,ACD,0,0,0,,ACD,0,0,0,,ACD,0,0,0,,ACD,0,0,0,,ACD
+hard_T172,variable,True,False,AB,AB,1,0,4098,slide_0488 slide_0495 slide_0497,AB,1,0,2027,slide_0488 slide_0495 slide_0497,AB,1,0,3021,slide_0488 slide_0495 slide_0497,AB,1,0,4098,slide_0488 slide_0495 slide_0497,AB
+hard_T173,variable,True,False,C,C,1,0,2502,slide_0207,C,1,0,2542,slide_0207,C,1,0,2502,slide_0207,C,1,0,2542,slide_0207,C
+hard_T174,variable,True,False,B,B,1,0,3914,slide_0406 slide_0398 slide_0212,B,1,0,4098,slide_0406 slide_0398 slide_0212,B,1,0,3965,slide_0406 slide_0398 slide_0212,B,1,0,1053,slide_0406 slide_0398 slide_0212,B
+hard_T175,variable,True,False,ABCD,ABCD,0,1,4128,slide_0414 slide_0176 slide_0507,ABC,1,0,4098,slide_0414 slide_0176 slide_0507,ABCD,0,1,4128,slide_0414 slide_0176 slide_0507,C,1,0,4105,slide_0414 slide_0176 slide_0507,ABCD
+hard_T176,variable,True,False,BD,BD,1,0,4098,slide_0530 slide_0443 slide_0588,BD,1,0,2253,slide_0530 slide_0443 slide_0588,BD,0,1,4128,slide_0530 slide_0443 slide_0588,BD,1,0,4098,slide_0530 slide_0443 slide_0588,BD
+hard_T177,variable,True,False,ABCD,ABCD,0,1,4128,slide_0406 slide_0397 slide_0592,ABCD,1,0,4107,slide_0406 slide_0397 slide_0592,ABCD,0,1,4128,slide_0406 slide_0397 slide_0592,ABCD,1,0,4107,slide_0406 slide_0397 slide_0592,ABCD
+hard_T178,variable,True,False,ABCD,ABCD,0,1,4128,slide_0303 slide_0278 slide_0585,ACD,1,0,4099,slide_0303 slide_0278 slide_0585,ABCD,0,1,4128,slide_0303 slide_0278 slide_0585,ABCD,1,0,4107,slide_0303 slide_0278 slide_0585,ABCD
+hard_T179,variable,True,False,B,B,0,1,4128,slide_0787 slide_1068 slide_0685,B,1,0,4098,slide_0787 slide_1068 slide_0685,B,1,0,4098,slide_1068 slide_0685 slide_0968,B,1,0,1055,slide_1068 slide_0685 slide_0968,B
+hard_T180,variable,True,False,A,A,1,0,1222,slide_0629 slide_0628 slide_0626,A,1,0,3360,slide_0629 slide_0628 slide_0626,A,1,0,2872,slide_0629 slide_0628 slide_0626,A,1,0,2021,slide_0629 slide_0628 slide_0626,A
+hard_T181,variable,True,False,AC,AC,1,0,3585,slide_0363 slide_0372 slide_0748,AC,1,0,4098,slide_0363 slide_0372 slide_0748,AC,1,0,4098,slide_0372 slide_0748 slide_0104,AC,1,0,4098,slide_0372 slide_0748 slide_0104,AC
+hard_T182,variable,True,False,CD,CD,0,1,4128,slide_1068 slide_0207 slide_0606,CD,1,0,1399,slide_1068 slide_0207 slide_0606,CD,0,1,4128,slide_1068 slide_0207 slide_0606,CD,1,0,4105,slide_1068 slide_0207 slide_0606,CD
+hard_T183,variable,True,False,AD,AD,1,0,1862,slide_0339 slide_0338 slide_0254,AD,1,0,4098,slide_0339 slide_0338 slide_0254,AD,1,0,2668,slide_0338 slide_0254 slide_0345,AD,1,0,4105,slide_0338 slide_0254 slide_0345,AD
+hard_T184,variable,True,False,BC,BC,0,1,4128,slide_0568 slide_0576 slide_0521,BC,1,0,3398,slide_0568 slide_0576 slide_0521,BC,1,0,4098,slide_0269 slide_0568 slide_0576,BC,1,0,4105,slide_0269 slide_0568 slide_0576,BC
+hard_T185,variable,False,False,A,A,0,0,0,,A,0,0,0,,A,0,0,0,,A,0,0,0,,A
+hard_T186,variable,True,False,C,C,0,1,4128,slide_0203 slide_0280 slide_0376,C,1,0,4098,slide_0203 slide_0280 slide_0376,C,0,1,4128,slide_0203 slide_0280 slide_0376,C,1,0,4011,slide_0203 slide_0280 slide_0376,C
+hard_T187,variable,True,False,ACD,ACD,0,1,4128,slide_0467 slide_0475 slide_0489,ACD,1,0,4099,slide_0467 slide_0475 slide_0489,ACD,0,1,4128,slide_0467 slide_0475 slide_0489,AC,1,0,4105,slide_0467 slide_0475 slide_0489,ACD
+hard_T188,variable,True,False,ABC,ABC,0,1,4128,slide_0653 slide_0657 slide_0450,ABC,1,0,4098,slide_0653 slide_0657 slide_0450,ABC,0,1,4128,slide_0653 slide_0657 slide_0450,ABC,1,0,4098,slide_0653 slide_0657 slide_0450,ABC
+hard_T189,variable,True,False,ABD,ABD,0,1,4128,slide_0330 slide_0163 slide_0262,AD,1,0,4098,slide_0330 slide_0163 slide_0262,ABD,1,0,4098,slide_0330 slide_0163 slide_0262,ABD,1,0,4098,slide_0330 slide_0163 slide_0262,AD
+hard_T190,variable,True,False,ABD,ABD,1,0,3973,slide_0187 slide_0347 slide_0480,ABD,1,0,1306,slide_0187 slide_0347 slide_0480,ABD,1,0,3038,slide_0187 slide_0480 slide_0347,ABD,1,0,4098,slide_0187 slide_0480 slide_0347,ABD
+hard_T191,variable,True,False,AC,AC,1,0,4105,slide_0324 slide_0201 slide_0200,AC,1,0,4098,slide_0324 slide_0201 slide_0200,AC,1,0,4098,slide_0324 slide_0200 slide_0201,AC,1,0,4098,slide_0324 slide_0200 slide_0201,AC
+hard_T192,variable,True,False,D,D,1,0,3664,slide_0530 slide_0392 slide_0397,D,1,0,1060,slide_0530 slide_0392 slide_0397,D,1,0,4098,slide_0530 slide_0392 slide_0397,D,1,0,4098,slide_0530 slide_0392 slide_0397,D
+hard_T193,variable,True,False,D,D,1,0,4098,slide_0303 slide_1332 slide_0692,D,1,0,1140,slide_0303 slide_1332 slide_0692,D,0,1,4128,slide_0303 slide_1332 slide_0692,D,1,0,4098,slide_0303 slide_1332 slide_0692,D
+hard_T194,variable,True,False,D,D,1,0,4098,slide_0582 slide_0262 slide_0222,D,1,0,4098,slide_0582 slide_0262 slide_0222,D,0,1,4128,slide_0582 slide_0683 slide_0262,CD,1,0,4105,slide_0582 slide_0683 slide_0262,CD
+hard_T195,variable,True,False,BD,BD,1,0,4105,slide_0695 slide_0696 slide_0682,D,1,0,4098,slide_0695 slide_0696 slide_0682,BD,1,0,4105,slide_0695 slide_0696 slide_0682,D,1,0,4098,slide_0695 slide_0696 slide_0682,BD
+hard_T196,variable,False,False,C,C,0,0,0,,C,0,0,0,,C,0,0,0,,C,0,0,0,,C
+hard_T197,variable,True,False,A,AB,1,0,4098,slide_0086 slide_0905 slide_0938,AB,1,0,4105,slide_0086 slide_0905 slide_0938,A,0,1,4128,slide_0086 slide_1295 slide_0948,B,1,0,4105,slide_0086 slide_1295 slide_0948,AB
+hard_T198,variable,True,False,ABC,ABC,0,1,4128,slide_0905 slide_0938 slide_0948,ABC,1,0,4098,slide_0905 slide_0938 slide_0948,ABC,0,1,4128,slide_0948 slide_0950 slide_0380,BC,1,0,4098,slide_0948 slide_0950 slide_0380,ABC
+hard_T199,variable,True,False,ABD,ABD,0,1,4128,slide_1083 slide_0834 slide_1084,AD,1,0,4098,slide_1083 slide_0834 slide_1084,ABD,0,1,4128,slide_1083 slide_0834 slide_1084,ABD,1,0,4098,slide_1083 slide_0834 slide_1084,ABD
+hard_T200,variable,True,False,BCD,BCD,1,0,4099,slide_0254 slide_0205 slide_0274,BCD,1,0,4099,slide_0254 slide_0205 slide_0274,BCD,1,0,4099,slide_0254 slide_0205 slide_0274,BCD,1,0,4099,slide_0254 slide_0205 slide_0274,BCD
+hard_T201,variable,True,False,ACD,ACD,0,1,4128,slide_0329 slide_0444 slide_0352,ACD,1,0,4107,slide_0329 slide_0444 slide_0352,ACD,1,0,4107,slide_0444 slide_0352 slide_0261,ACD,1,0,1808,slide_0444 slide_0352 slide_0261,ACD
+hard_T202,variable,True,False,BC,BC,1,0,4098,slide_0163 slide_0282 slide_0162,BC,1,0,4098,slide_0163 slide_0282 slide_0162,BC,0,1,4128,slide_0163 slide_0282 slide_0162,BC,1,0,4105,slide_0163 slide_0282 slide_0162,BC
+hard_T203,variable,True,False,D,D,1,0,4098,slide_0262 slide_0285 slide_0261,D,1,0,4105,slide_0262 slide_0285 slide_0261,D,0,1,4128,slide_0262 slide_0285 slide_0191,D,1,0,4098,slide_0262 slide_0285 slide_0191,D
+hard_T204,variable,True,False,BCD,BCD,0,1,4128,slide_0368 slide_0372 slide_0369,ABCD,1,0,4099,slide_0368 slide_0372 slide_0369,ABCD,1,0,4099,slide_0368 slide_0372 slide_0369,ABCD,1,0,1323,slide_0368 slide_0372 slide_0369,ABCD
+hard_T205,variable,False,True,BD,BD,0,0,0,,BD,0,0,0,,BD,0,0,0,,BD,0,0,0,,BD
+hard_T206,variable,True,False,CD,CD,1,0,4098,slide_0297 slide_0441 slide_0305,CD,1,0,2021,slide_0297 slide_0441 slide_0305,CD,1,0,1718,slide_0297 slide_0441 slide_0406,CD,1,0,887,slide_0297 slide_0441 slide_0406,CD
+hard_T207,variable,True,False,ABCD,ABCD,0,1,4128,slide_0326 slide_0257 slide_0442,ABCD,1,0,4099,slide_0326 slide_0257 slide_0442,ABCD,0,1,4128,slide_0326 slide_0442 slide_0577,ABCD,1,0,4099,slide_0326 slide_0442 slide_0577,ABCD
+hard_T208,variable,True,False,ABCD,ABCD,0,1,4128,slide_0276 slide_0282 slide_0768,BCD,1,0,2841,slide_0276 slide_0282 slide_0768,ABCD,0,1,4128,slide_0276 slide_0282 slide_0768,BCD,1,0,2841,slide_0276 slide_0282 slide_0768,ABCD
+hard_T209,variable,True,False,AD,AD,0,1,4128,slide_0024 slide_0363 slide_0383,AD,1,0,3849,slide_0024 slide_0363 slide_0383,AD,1,0,4098,slide_0024 slide_0383 slide_0163,AD,1,0,4098,slide_0024 slide_0383 slide_0163,ACD
+hard_T210,variable,True,False,ABCD,ABCD,0,1,4128,slide_0585 slide_0262 slide_0274,ABCD,1,0,4107,slide_0585 slide_0262 slide_0274,ABCD,0,1,4128,slide_0585 slide_0262 slide_0274,ABCD,1,0,4099,slide_0585 slide_0262 slide_0274,ABCD
+hard_T211,variable,True,False,AD,AD,0,1,4128,slide_0521 slide_0522 slide_0524,BC,1,0,4098,slide_0521 slide_0522 slide_0524,ABCD,1,0,4104,slide_0521 slide_0522 slide_0524,AC,1,0,4098,slide_0521 slide_0522 slide_0524,ABCD
+hard_T212,variable,True,False,ABC,ABC,1,0,2890,slide_0530 slide_0574 slide_0276,ABC,1,0,4098,slide_0530 slide_0574 slide_0276,ABC,1,0,3681,slide_0530 slide_0574 slide_0276,ABC,1,0,1606,slide_0530 slide_0574 slide_0276,ABC
+hard_T213,variable,True,False,BC,BC,1,0,4105,slide_0520 slide_0540 slide_0539,AB,1,0,4098,slide_0520 slide_0540 slide_0539,BC,0,1,4128,slide_0520 slide_0540 slide_0539,AB,1,0,4105,slide_0520 slide_0540 slide_0539,BC
+hard_T214,variable,True,False,BD,BD,0,1,4128,slide_0604 slide_0416 slide_0363,BD,1,0,4098,slide_0604 slide_0416 slide_0363,BD,1,0,4098,slide_0604 slide_0416 slide_0043,BD,1,0,4098,slide_0604 slide_0416 slide_0043,ABD
+hard_T215,variable,True,False,ABCD,ABCD,0,1,4128,slide_0521 slide_0530 slide_0523,ABCD,0,1,4128,slide_0521 slide_0530 slide_0523,ABCD,0,1,4128,slide_0521 slide_0530 slide_0523,ABCD,0,1,4128,slide_0521 slide_0530 slide_0523,ABCD
+hard_T216,variable,True,False,A,A,1,0,4098,slide_0707 slide_0507 slide_0276,A,1,0,4098,slide_0707 slide_0507 slide_0276,A,1,0,4098,slide_0707 slide_0276 slide_0507,AB,1,0,4098,slide_0707 slide_0276 slide_0507,A
+hard_T217,variable,True,False,BC,BC,0,1,4128,slide_0587 slide_0430 slide_0363,C,1,0,4105,slide_0587 slide_0430 slide_0363,BD,1,0,4098,slide_0587 slide_0430 slide_0589,BD,1,0,4098,slide_0587 slide_0430 slide_0589,BCD
+hard_T218,variable,True,False,ABD,ABD,0,1,4128,slide_0287 slide_0230 slide_0275,ABCD,1,0,4099,slide_0287 slide_0230 slide_0275,ABD,0,1,4128,slide_0287 slide_0230 slide_0275,ABCD,1,0,4099,slide_0287 slide_0230 slide_0275,ABCD
+hard_T219,variable,True,False,AC,AC,1,0,2440,slide_0641 slide_0626 slide_0659,AC,1,0,4098,slide_0641 slide_0626 slide_0659,AC,1,0,2443,slide_0641 slide_0626 slide_0659,AC,1,0,3185,slide_0641 slide_0626 slide_0659,AC
+hard_T220,variable,True,False,ABC,ABC,1,0,4098,slide_0262 slide_0550 slide_0708,ABC,1,0,4098,slide_0262 slide_0550 slide_0708,ABC,1,0,4105,slide_0262 slide_0550 slide_0708,ABC,1,0,4098,slide_0262 slide_0550 slide_0708,ABC

@@ -45,10 +45,10 @@ python -m gpupt --file graph.txt --mode rules
 ```bash
 python -m gpupt --file question.txt --mode review
 python -m gpupt --file question.txt --mode recheck
-python -m gpupt --file question.txt --mode recheck --notes data/slides.jsonl
+python -m gpupt --file question.txt --mode recheck --notes resources/knowledge/slides_structured.jsonl
 ```
 
-准备自有 UTF-8 JSONL，每行一个课件片段。`text` 必须是字符串，`slide_id` 可省略，默认使用行号。示例只说明格式。
+也可换成自己的 UTF-8 JSONL，每行一个课件片段。`text` 必须是字符串，`slide_id` 可省略，默认使用行号。示例只说明格式。
 
 ```json
 {"slide_id":"notes-01","text":"A shared memory bank may broadcast the same word to multiple lanes. Different word addresses mapped to the same bank may require multiple service rounds."}
@@ -72,8 +72,8 @@ from pathlib import Path
 from gpupt.decisions import parse_input
 from gpupt.evidence import SlideIndex
 
-question = parse_input(Path("question.txt").read_text(encoding="utf-8-sig"))
-index = SlideIndex("data/slides.jsonl")
+question = parse_input(Path("examples/stream.txt").read_text(encoding="utf-8-sig"))
+index = SlideIndex("resources/knowledge/slides_structured.jsonl")
 for slide_id, excerpt in index.lookup(question):
     print(slide_id, excerpt)
 ```

@@ -1,0 +1,51 @@
+uid,kind,risk,rule,grounded,first,first_valid,first_limited,first_tokens,first_ids,again,again_valid,again_limited,again_tokens,again_ids,gold
+HX01,multi,True,False,AD,AD,1,0,4098,slide_0154 slide_0393 slide_0397,AD,1,0,4098,slide_0154 slide_0393 slide_0397,AD
+HX02,single,False,False,C,C,0,0,0,,C,0,0,0,,C
+HX03,single,False,False,B,B,0,0,0,,B,0,0,0,,B
+HX04,single,False,False,B,B,0,0,0,,B,0,0,0,,B
+HX05,single,True,False,A,A,1,0,4098,slide_0286 slide_0232 slide_0287,A,1,0,4098,slide_0286 slide_0232 slide_0287,A
+HX06,single,False,False,C,C,0,0,0,,C,0,0,0,,C
+HX07,single,False,False,C,C,0,0,0,,C,0,0,0,,C
+HX08,single,True,False,A,C,1,0,4098,slide_0196 slide_0195 slide_0194,C,1,0,4098,slide_0196 slide_0195 slide_0194,A
+HX09,multi,True,False,AC,AC,1,0,1799,slide_0282 slide_0305 slide_0163,A,1,0,4098,slide_0282 slide_0305 slide_0163,AC
+HX10,single,True,False,B,B,1,0,4098,slide_0352 slide_0288 slide_0357,B,1,0,4098,slide_0352 slide_0288 slide_0357,B
+HX11,single,True,False,A,A,1,0,4105,slide_0302 slide_0491 slide_0305,A,1,0,3257,slide_0302 slide_0491 slide_0305,A
+HX12,single,False,False,A,A,0,0,0,,A,0,0,0,,A
+HX13,single,True,False,A,A,1,0,3603,slide_0207 slide_0274 slide_0205,A,1,0,2573,slide_0207 slide_0274 slide_0205,A
+HX14,multi,True,False,ABC,ABC,1,0,3790,slide_0208 slide_0206 slide_0204,ABC,1,0,3450,slide_0208 slide_0206 slide_0204,ABC
+HX15,single,False,False,C,C,0,0,0,,C,0,0,0,,C
+HX16,single,True,False,C,C,1,0,4098,slide_0674 slide_0327 slide_0704,C,1,0,2842,slide_0674 slide_0327 slide_0704,C
+HX17,single,False,False,C,C,0,0,0,,C,0,0,0,,C
+HX18,single,False,False,A,A,0,0,0,,A,0,0,0,,A
+HX19,multi,False,False,BC,BC,0,0,0,,BC,0,0,0,,BC
+HX20,single,False,False,B,B,0,0,0,,B,0,0,0,,B
+HX21,single,False,False,B,B,0,0,0,,B,0,0,0,,B
+HX22,single,False,False,C,C,0,0,0,,C,0,0,0,,C
+HX23,single,False,False,A,A,0,0,0,,A,0,0,0,,A
+HX24,single,False,False,D,D,0,0,0,,D,0,0,0,,D
+HX25,single,False,False,C,C,0,0,0,,C,0,0,0,,C
+HX26,single,True,False,D,D,1,0,4098,slide_0163 slide_0282 slide_0162,D,1,0,4098,slide_0163 slide_0282 slide_0162,D
+HX27,single,True,False,B,D,1,0,4105,slide_0280 slide_0279 slide_0787,B,1,0,4098,slide_0280 slide_0279 slide_0787,B
+HX28,single,True,False,C,C,1,0,4098,slide_0589 slide_0393 slide_0522,C,1,0,4098,slide_0589 slide_0393 slide_0522,C
+HX29,single,True,False,B,B,1,0,4098,slide_0276 slide_0280 slide_0275,B,1,0,4098,slide_0276 slide_0280 slide_0275,B
+HX30,single,True,False,B,B,1,0,4105,slide_0556 slide_0589 slide_0588,B,1,0,3390,slide_0556 slide_0589 slide_0588,B
+HX31,single,True,False,D,D,1,0,4098,slide_0674 slide_0704 slide_0182,D,1,0,4098,slide_0674 slide_0704 slide_0182,D
+HX32,single,False,False,D,D,0,0,0,,D,0,0,0,,D
+HX33,single,True,False,A,A,1,0,3316,slide_0276 slide_0280 slide_0173,A,1,0,2337,slide_0276 slide_0280 slide_0173,A
+HX34,single,True,False,A,A,1,0,4098,slide_0587 slide_0254 slide_0539,A,1,0,4098,slide_0587 slide_0254 slide_0539,A
+HX35,single,True,False,B,D,1,0,4098,slide_0393 slide_0806 slide_0279,D,1,0,4105,slide_0393 slide_0806 slide_0279,D
+HX36,single,True,False,C,B,1,0,4098,slide_0338 slide_0187 slide_0469,C,1,0,3288,slide_0338 slide_0187 slide_0469,C
+HX37,single,True,False,D,D,1,0,4098,slide_0393 slide_0580 slide_0598,D,1,0,3957,slide_0393 slide_0580 slide_0598,D
+HX38,single,False,False,C,C,0,0,0,,C,0,0,0,,C
+HX39,single,True,False,B,B,1,0,2077,slide_0539 slide_0540 slide_0589,B,1,0,3371,slide_0539 slide_0540 slide_0589,B
+HX40,single,True,False,B,B,1,0,2837,slide_0533 slide_0493 slide_0243,B,1,0,4098,slide_0533 slide_0493 slide_0243,B
+HX41,multi,True,False,ACD,ACD,1,0,4081,slide_0293 slide_0464 slide_0214,ACD,1,0,4099,slide_0293 slide_0464 slide_0214,ACD
+HX42,single,False,False,D,D,0,0,0,,D,0,0,0,,D
+HX43,single,True,False,A,A,1,0,1511,slide_0393 slide_0628 slide_0622,A,1,0,2873,slide_0393 slide_0628 slide_0622,A
+HX44,single,True,False,A,A,1,0,4098,slide_0802 slide_0798 slide_0279,A,1,0,4098,slide_0802 slide_0798 slide_0279,D
+HX45,single,False,False,D,D,0,0,0,,D,0,0,0,,D
+HX46,single,False,False,D,D,0,0,0,,D,0,0,0,,D
+HX47,single,True,False,C,C,1,0,4105,slide_0280 slide_0393 slide_0279,D,1,0,4098,slide_0280 slide_0393 slide_0279,D
+HX48,single,True,False,B,B,1,0,4098,slide_0261 slide_0405 slide_0465,B,1,0,4098,slide_0261 slide_0405 slide_0465,B
+HX49,single,True,False,B,B,1,0,2972,slide_0208 slide_0206 slide_0204,B,1,0,4098,slide_0208 slide_0206 slide_0204,B
+HX50,single,True,False,A,A,1,0,4105,slide_0443 slide_0284 slide_0298,A,1,0,4098,slide_0443 slide_0284 slide_0298,A

@@ -1,0 +1,251 @@
+{
+ "empty_lt10": [
+  "slide_0032",
+  "slide_0136",
+  "slide_0270",
+  "slide_0359",
+  "slide_0513",
+  "slide_0668",
+  "slide_0785",
+  "slide_0976",
+  "slide_1323",
+  "slide_1422"
+ ],
+ "sparse_lt40": [
+  "slide_0032",
+  "slide_0034",
+  "slide_0044",
+  "slide_0064",
+  "slide_0090",
+  "slide_0136",
+  "slide_0198",
+  "slide_0199",
+  "slide_0270",
+  "slide_0321",
+  "slide_0359",
+  "slide_0513",
+  "slide_0668",
+  "slide_0785",
+  "slide_0788",
+  "slide_0976",
+  "slide_1323",
+  "slide_1422"
+ ],
+ "low_mean_score_lt0.9": [
+  {
+   "slide_id": "slide_0270",
+   "mean_score": 0.682
+  },
+  {
+   "slide_id": "slide_0359",
+   "mean_score": 0.687
+  },
+  {
+   "slide_id": "slide_0513",
+   "mean_score": 0.687
+  },
+  {
+   "slide_id": "slide_0785",
+   "mean_score": 0.687
+  },
+  {
+   "slide_id": "slide_1323",
+   "mean_score": 0.687
+  },
+  {
+   "slide_id": "slide_0668",
+   "mean_score": 0.708
+  },
+  {
+   "slide_id": "slide_0136",
+   "mean_score": 0.722
+  },
+  {
+   "slide_id": "slide_0032",
+   "mean_score": 0.74
+  },
+  {
+   "slide_id": "slide_0559",
+   "mean_score": 0.795
+  },
+  {
+   "slide_id": "slide_0976",
+   "mean_score": 0.819
+  },
+  {
+   "slide_id": "slide_1422",
+   "mean_score": 0.819
+  },
+  {
+   "slide_id": "slide_0263",
+   "mean_score": 0.867
+  },
+  {
+   "slide_id": "slide_0059",
+   "mean_score": 0.872
+  },
+  {
+   "slide_id": "slide_0336",
+   "mean_score": 0.875
+  },
+  {
+   "slide_id": "slide_0738",
+   "mean_score": 0.875
+  },
+  {
+   "slide_id": "slide_0239",
+   "mean_score": 0.877
+  },
+  {
+   "slide_id": "slide_0217",
+   "mean_score": 0.882
+  },
+  {
+   "slide_id": "slide_0238",
+   "mean_score": 0.882
+  },
+  {
+   "slide_id": "slide_0258",
+   "mean_score": 0.885
+  },
+  {
+   "slide_id": "slide_0235",
+   "mean_score": 0.888
+  },
+  {
+   "slide_id": "slide_0275",
+   "mean_score": 0.89
+  },
+  {
+   "slide_id": "slide_0306",
+   "mean_score": 0.892
+  },
+  {
+   "slide_id": "slide_0029",
+   "mean_score": 0.893
+  },
+  {
+   "slide_id": "slide_0712",
+   "mean_score": 0.893
+  },
+  {
+   "slide_id": "slide_0836",
+   "mean_score": 0.893
+  },
+  {
+   "slide_id": "slide_0077",
+   "mean_score": 0.895
+  },
+  {
+   "slide_id": "slide_0186",
+   "mean_score": 0.897
+  },
+  {
+   "slide_id": "slide_0240",
+   "mean_score": 0.899
+  },
+  {
+   "slide_id": "slide_0758",
+   "mean_score": 0.899
+  }
+ ],
+ "low_conf_boxes_gt5": [
+  {
+   "slide_id": "slide_0029",
+   "low_conf": 49
+  },
+  {
+   "slide_id": "slide_0059",
+   "low_conf": 29
+  },
+  {
+   "slide_id": "slide_0139",
+   "low_conf": 16
+  },
+  {
+   "slide_id": "slide_0663",
+   "low_conf": 16
+  },
+  {
+   "slide_id": "slide_0242",
+   "low_conf": 14
+  },
+  {
+   "slide_id": "slide_0948",
+   "low_conf": 13
+  },
+  {
+   "slide_id": "slide_0058",
+   "low_conf": 11
+  },
+  {
+   "slide_id": "slide_0712",
+   "low_conf": 11
+  },
+  {
+   "slide_id": "slide_0275",
+   "low_conf": 10
+  },
+  {
+   "slide_id": "slide_0806",
+   "low_conf": 9
+  },
+  {
+   "slide_id": "slide_0238",
+   "low_conf": 8
+  },
+  {
+   "slide_id": "slide_0909",
+   "low_conf": 8
+  },
+  {
+   "slide_id": "slide_0559",
+   "low_conf": 7
+  },
+  {
+   "slide_id": "slide_0141",
+   "low_conf": 6
+  },
+  {
+   "slide_id": "slide_0186",
+   "low_conf": 6
+  },
+  {
+   "slide_id": "slide_0235",
+   "low_conf": 6
+  },
+  {
+   "slide_id": "slide_0241",
+   "low_conf": 6
+  },
+  {
+   "slide_id": "slide_0665",
+   "low_conf": 6
+  }
+ ],
+ "diagram_like": [
+  "slide_0007",
+  "slide_0022",
+  "slide_0028",
+  "slide_0036",
+  "slide_0040",
+  "slide_0043",
+  "slide_0069",
+  "slide_0086",
+  "slide_0321",
+  "slide_0326",
+  "slide_0329",
+  "slide_0331",
+  "slide_0339",
+  "slide_0349",
+  "slide_0368",
+  "slide_0370",
+  "slide_0373",
+  "slide_0559",
+  "slide_0808",
+  "slide_0905",
+  "slide_0909",
+  "slide_0938",
+  "slide_0948"
+ ]
+}

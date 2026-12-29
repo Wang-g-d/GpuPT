@@ -1,0 +1,82 @@
+{
+ "split": "exam",
+ "arms": {
+  "first": "P0-5",
+  "again": "rep-B"
+ },
+ "n": 171,
+ "rule": 97,
+ "risk": 39,
+ "by_kind": {
+  "multi": 36,
+  "single": 135
+ },
+ "reference": "first",
+ "metrics": {
+  "first": {
+   "correct": 159,
+   "pct": 92.982,
+   "fixed": [],
+   "lost": [],
+   "changed": 0,
+   "p": 1.0,
+   "wrong": [
+    "F23-1.1",
+    "F23-4",
+    "F23-6.1",
+    "F23-7.5",
+    "F23-21",
+    "M23-M4.9",
+    "M23-M12.1",
+    "M23-M21.2",
+    "F24-2.1",
+    "F24-2.3",
+    "F24-2.5",
+    "F24-3.1"
+   ],
+   "unique_correct": 158,
+   "valid": 38,
+   "limited": 1,
+   "retry_tokens": 152594,
+   "single": 130,
+   "multi": 29,
+   "variable": 0
+  },
+  "again": {
+   "correct": 159,
+   "pct": 92.982,
+   "fixed": [
+    "F23-7.5",
+    "F24-2.5"
+   ],
+   "lost": [
+    "F23-1.2",
+    "M23-M4.10"
+   ],
+   "changed": 7,
+   "p": 1.0,
+   "wrong": [
+    "F23-1.1",
+    "F23-1.2",
+    "F23-4",
+    "F23-6.1",
+    "F23-21",
+    "M23-M4.9",
+    "M23-M4.10",
+    "M23-M12.1",
+    "M23-M21.2",
+    "F24-2.1",
+    "F24-2.3",
+    "F24-3.1"
+   ],
+   "unique_correct": 158,
+   "valid": 38,
+   "limited": 1,
+   "retry_tokens": 154530,
+   "single": 129,
+   "multi": 30,
+   "variable": 0
+  }
+ },
+ "unique_n": 170
+}

@@ -1,0 +1,75 @@
+{
+ "split": "exam",
+ "arms": {
+  "first": "CV-C",
+  "again": "rep-C"
+ },
+ "n": 171,
+ "rule": 97,
+ "risk": 39,
+ "by_kind": {
+  "multi": 36,
+  "single": 135
+ },
+ "reference": "first",
+ "metrics": {
+  "first": {
+   "correct": 160,
+   "pct": 93.567,
+   "fixed": [],
+   "lost": [],
+   "changed": 0,
+   "p": 1.0,
+   "wrong": [
+    "F23-1.1",
+    "F23-3",
+    "F23-6.1",
+    "F23-7.3",
+    "F23-21",
+    "M23-M4.9",
+    "M23-M4.10",
+    "M23-M18.3",
+    "F24-2.1",
+    "F24-2.3",
+    "F24-3.1"
+   ],
+   "unique_correct": 159,
+   "valid": 23,
+   "limited": 16,
+   "retry_tokens": 139157,
+   "single": 131,
+   "multi": 29,
+   "variable": 0
+  },
+  "again": {
+   "correct": 162,
+   "pct": 94.737,
+   "fixed": [
+    "M23-M4.10",
+    "F24-3.1"
+   ],
+   "lost": [],
+   "changed": 5,
+   "p": 0.5,
+   "wrong": [
+    "F23-1.1",
+    "F23-3",
+    "F23-6.1",
+    "F23-7.3",
+    "F23-21",
+    "M23-M4.9",
+    "M23-M18.3",
+    "F24-2.1",
+    "F24-2.3"
+   ],
+   "unique_correct": 161,
+   "valid": 21,
+   "limited": 18,
+   "retry_tokens": 141195,
+   "single": 133,
+   "multi": 29,
+   "variable": 0
+  }
+ },
+ "unique_n": 170
+}

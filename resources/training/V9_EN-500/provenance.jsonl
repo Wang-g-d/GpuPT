@@ -1,0 +1,500 @@
+{"id": "EN-001-01", "group": 1, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["544"]}
+{"id": "EN-001-02", "group": 1, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-001-03", "group": 1, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["1394"]}
+{"id": "EN-001-04", "group": 1, "topic": 5, "topic_name": "Algorithms", "origin": "self-authored:1387", "kind": "single", "correct": ["Input"]}
+{"id": "EN-001-05", "group": 1, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["33"]}
+{"id": "EN-001-06", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["130"]}
+{"id": "EN-001-07", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-001-08", "group": 1, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["68"]}
+{"id": "EN-001-09", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["9"]}
+{"id": "EN-001-10", "group": 1, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "multi", "correct": ["Which node immediately postdominates D? Proposed answer: P", "Which node immediately dominates D? Proposed answer: C", "How many strict dominators does D have? Proposed answer: 2"]}
+{"id": "EN-001-11", "group": 1, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-001-12", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["64"]}
+{"id": "EN-001-13", "group": 1, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "multi", "correct": ["How many warps can be resident? Proposed answer: 32", "How many blocks fit considering only registers? Proposed answer: 6"]}
+{"id": "EN-001-14", "group": 1, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["1856"]}
+{"id": "EN-001-15", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["16"]}
+{"id": "EN-001-16", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["7"]}
+{"id": "EN-001-17", "group": 1, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["-4"]}
+{"id": "EN-001-18", "group": 1, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["25"]}
+{"id": "EN-001-19", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-001-20", "group": 1, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["192"]}
+{"id": "EN-001-21", "group": 1, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["8364"]}
+{"id": "EN-001-22", "group": 1, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-001-23", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["14"]}
+{"id": "EN-001-24", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["8"]}
+{"id": "EN-001-25", "group": 1, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["3840"]}
+{"id": "EN-001-26", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["198"]}
+{"id": "EN-001-27", "group": 1, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["337"]}
+{"id": "EN-001-28", "group": 1, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["540"]}
+{"id": "EN-001-29", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["163"]}
+{"id": "EN-001-30", "group": 1, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["55"]}
+{"id": "EN-001-31", "group": 1, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["E"]}
+{"id": "EN-001-32", "group": 1, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-001-33", "group": 1, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["6144"]}
+{"id": "EN-001-34", "group": 1, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "multi", "correct": ["What is the source byte offset? Proposed answer: 96", "What is the count argument in bytes? Proposed answer: 29608"]}
+{"id": "EN-001-35", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-001-36", "group": 1, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["6068"]}
+{"id": "EN-001-37", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-001-38", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["30"]}
+{"id": "EN-001-39", "group": 1, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "multi", "correct": ["What is the first global index in the last block? Proposed answer: 1792", "How many valid threads are in the last block? Proposed answer: 124"]}
+{"id": "EN-001-40", "group": 1, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["952"]}
+{"id": "EN-001-41", "group": 1, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["2208"]}
+{"id": "EN-001-42", "group": 1, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["13"]}
+{"id": "EN-001-43", "group": 1, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["3"]}
+{"id": "EN-001-44", "group": 1, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["16"]}
+{"id": "EN-001-45", "group": 1, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["How many lane-instruction slots are inactive? Proposed answer: 160", "How many warp instructions issue? Proposed answer: 13"]}
+{"id": "EN-001-46", "group": 1, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["184"]}
+{"id": "EN-001-47", "group": 1, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-001-48", "group": 1, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-001-49", "group": 1, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["16"]}
+{"id": "EN-001-50", "group": 1, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-002-01", "group": 2, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["One thread"]}
+{"id": "EN-002-02", "group": 2, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-002-03", "group": 2, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["5580"]}
+{"id": "EN-002-04", "group": 2, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["12"]}
+{"id": "EN-002-05", "group": 2, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["32"]}
+{"id": "EN-002-06", "group": 2, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["420"]}
+{"id": "EN-002-07", "group": 2, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["N"]}
+{"id": "EN-002-08", "group": 2, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["K"]}
+{"id": "EN-002-09", "group": 2, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-002-10", "group": 2, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["4160"]}
+{"id": "EN-002-11", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["15"]}
+{"id": "EN-002-12", "group": 2, "topic": 3, "topic_name": "Shared memory", "origin": "authored", "kind": "single", "correct": ["Ensure participating threads have completed their writes before consumption"]}
+{"id": "EN-002-13", "group": 2, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["520"]}
+{"id": "EN-002-14", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-002-15", "group": 2, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["4004"]}
+{"id": "EN-002-16", "group": 2, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["3192"]}
+{"id": "EN-002-17", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-002-18", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["23"]}
+{"id": "EN-002-19", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-002-20", "group": 2, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "multi", "correct": ["What is the useful byte percentage, rounded down? Proposed answer: 12", "How many sectors are touched? Proposed answer: 7"]}
+{"id": "EN-002-21", "group": 2, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["28"]}
+{"id": "EN-002-22", "group": 2, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-002-23", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["17"]}
+{"id": "EN-002-24", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["9"]}
+{"id": "EN-002-25", "group": 2, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["3496"]}
+{"id": "EN-002-26", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["146"]}
+{"id": "EN-002-27", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-002-28", "group": 2, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["38"]}
+{"id": "EN-002-29", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-002-30", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["9"]}
+{"id": "EN-002-31", "group": 2, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["25088"]}
+{"id": "EN-002-32", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["16"]}
+{"id": "EN-002-33", "group": 2, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["89"]}
+{"id": "EN-002-34", "group": 2, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "multi", "correct": ["Which node immediately dominates T? Proposed answer: S", "How many successors does T have? Proposed answer: 3"]}
+{"id": "EN-002-35", "group": 2, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["11"]}
+{"id": "EN-002-36", "group": 2, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["1536"]}
+{"id": "EN-002-37", "group": 2, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "multi", "correct": ["Which bank serves the last active lane? Proposed answer: 9", "How many banks are used? Proposed answer: 16"]}
+{"id": "EN-002-38", "group": 2, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["8"]}
+{"id": "EN-002-39", "group": 2, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["7680"]}
+{"id": "EN-002-40", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-002-41", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["How many lane-instructions do useful work? Proposed answer: 320", "What is SIMD utilization in whole percent, rounded down? Proposed answer: 76", "How many lane-instruction slots are inactive? Proposed answer: 96"]}
+{"id": "EN-002-42", "group": 2, "topic": 5, "topic_name": "Algorithms", "origin": "long-code:10", "kind": "single", "correct": ["0 and 16"]}
+{"id": "EN-002-43", "group": 2, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["40"]}
+{"id": "EN-002-44", "group": 2, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["1056"]}
+{"id": "EN-002-45", "group": 2, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-002-46", "group": 2, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-002-47", "group": 2, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "multi", "correct": ["How many values are used from one row of the left operand for a single dot product? Proposed answer: 74", "How many scalar multiplications are required? Proposed answer: 92352"]}
+{"id": "EN-002-48", "group": 2, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-002-49", "group": 2, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["40"]}
+{"id": "EN-002-50", "group": 2, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["5734"]}
+{"id": "EN-003-01", "group": 3, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-003-02", "group": 3, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["409"]}
+{"id": "EN-003-03", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["134217728"]}
+{"id": "EN-003-04", "group": 3, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-003-05", "group": 3, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-003-06", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["9"]}
+{"id": "EN-003-07", "group": 3, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-003-08", "group": 3, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["193"]}
+{"id": "EN-003-09", "group": 3, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["34"]}
+{"id": "EN-003-10", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-003-11", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["64"]}
+{"id": "EN-003-12", "group": 3, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["Device memory with possible caching"]}
+{"id": "EN-003-13", "group": 3, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-003-14", "group": 3, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-003-15", "group": 3, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-003-16", "group": 3, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "multi", "correct": ["How many bytes are required for the input tile? Proposed answer: 3476", "How many input elements are staged? Proposed answer: 869"]}
+{"id": "EN-003-17", "group": 3, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-003-18", "group": 3, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["9416"]}
+{"id": "EN-003-19", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-003-20", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["7"]}
+{"id": "EN-003-21", "group": 3, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["276"]}
+{"id": "EN-003-22", "group": 3, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["101"]}
+{"id": "EN-003-23", "group": 3, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["846"]}
+{"id": "EN-003-24", "group": 3, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["781"]}
+{"id": "EN-003-25", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["10"]}
+{"id": "EN-003-26", "group": 3, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["135"]}
+{"id": "EN-003-27", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["29"]}
+{"id": "EN-003-28", "group": 3, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["69888"]}
+{"id": "EN-003-29", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["178"]}
+{"id": "EN-003-30", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["How many lane-instruction slots are inactive? Proposed answer: 122", "How many warp instructions issue? Proposed answer: 11"]}
+{"id": "EN-003-31", "group": 3, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-003-32", "group": 3, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["193"]}
+{"id": "EN-003-33", "group": 3, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-003-34", "group": 3, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "multi", "correct": ["Where does CUDA local memory physically reside? Proposed answer: Device memory with possible caching", "How many bytes of array storage belong to one thread? Proposed answer: 164"]}
+{"id": "EN-003-35", "group": 3, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["2304"]}
+{"id": "EN-003-36", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["67"]}
+{"id": "EN-003-37", "group": 3, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "multi", "correct": ["What is the padded row stride in bytes? Proposed answer: 404", "How many floats are allocated including padding? Proposed answer: 15453"]}
+{"id": "EN-003-38", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["21"]}
+{"id": "EN-003-39", "group": 3, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["cudaMemcpyHostToDevice"]}
+{"id": "EN-003-40", "group": 3, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["64"]}
+{"id": "EN-003-41", "group": 3, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["924"]}
+{"id": "EN-003-42", "group": 3, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["14"]}
+{"id": "EN-003-43", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["13"]}
+{"id": "EN-003-44", "group": 3, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "multi", "correct": ["Which node immediately postdominates S? Proposed answer: U", "Which node immediately dominates H? Proposed answer: G"]}
+{"id": "EN-003-45", "group": 3, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-003-46", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["58"]}
+{"id": "EN-003-47", "group": 3, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["65"]}
+{"id": "EN-003-48", "group": 3, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["30"]}
+{"id": "EN-003-49", "group": 3, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["496"]}
+{"id": "EN-003-50", "group": 3, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-004-01", "group": 4, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-004-02", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["45"]}
+{"id": "EN-004-03", "group": 4, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-004-04", "group": 4, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "multi", "correct": ["What is the source byte offset? Proposed answer: 76", "Which direction flag explicitly describes this transfer? Proposed answer: cudaMemcpyHostToDevice", "What is the count argument in bytes? Proposed answer: 9036"]}
+{"id": "EN-004-05", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["8"]}
+{"id": "EN-004-06", "group": 4, "topic": 6, "topic_name": "Ascend CANN", "origin": "long-code:105", "kind": "single", "correct": ["4096"]}
+{"id": "EN-004-07", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-004-08", "group": 4, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["69"]}
+{"id": "EN-004-09", "group": 4, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["36"]}
+{"id": "EN-004-10", "group": 4, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["H"]}
+{"id": "EN-004-11", "group": 4, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-004-12", "group": 4, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["5"]}
+{"id": "EN-004-13", "group": 4, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["16"]}
+{"id": "EN-004-14", "group": 4, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["36"]}
+{"id": "EN-004-15", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["122"]}
+{"id": "EN-004-16", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-004-17", "group": 4, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["One thread"]}
+{"id": "EN-004-18", "group": 4, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-004-19", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["10"]}
+{"id": "EN-004-20", "group": 4, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["16"]}
+{"id": "EN-004-21", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["11"]}
+{"id": "EN-004-22", "group": 4, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["30"]}
+{"id": "EN-004-23", "group": 4, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["522"]}
+{"id": "EN-004-24", "group": 4, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "multi", "correct": ["What is the first global index in the last block? Proposed answer: 384", "How many valid threads are in the last block? Proposed answer: 266", "How many blocks are launched? Proposed answer: 2"]}
+{"id": "EN-004-25", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "reserve:188", "kind": "single", "correct": ["thread"]}
+{"id": "EN-004-26", "group": 4, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["168"]}
+{"id": "EN-004-27", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-004-28", "group": 4, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["Device memory with possible caching"]}
+{"id": "EN-004-29", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["277094656"]}
+{"id": "EN-004-30", "group": 4, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["1193"]}
+{"id": "EN-004-31", "group": 4, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-004-32", "group": 4, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-004-33", "group": 4, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-004-34", "group": 4, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-004-35", "group": 4, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "multi", "correct": ["What is the byte offset of the last lane? Proposed answer: 504", "How many sectors are touched? Proposed answer: 14"]}
+{"id": "EN-004-36", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-004-37", "group": 4, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["14"]}
+{"id": "EN-004-38", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["265"]}
+{"id": "EN-004-39", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["27"]}
+{"id": "EN-004-40", "group": 4, "topic": 3, "topic_name": "Shared memory", "origin": "self-authored:711", "kind": "single", "correct": ["Bidirectional boundary exchange"]}
+{"id": "EN-004-41", "group": 4, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["260"]}
+{"id": "EN-004-42", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["7"]}
+{"id": "EN-004-43", "group": 4, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["18"]}
+{"id": "EN-004-44", "group": 4, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "multi", "correct": ["How many warps can be resident? Proposed answer: 10", "How many blocks fit considering only registers? Proposed answer: 7"]}
+{"id": "EN-004-45", "group": 4, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["45"]}
+{"id": "EN-004-46", "group": 4, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "multi", "correct": ["How many distinct words are requested? Proposed answer: 15", "Which bank serves the last active lane? Proposed answer: 10", "How many banks are used? Proposed answer: 15"]}
+{"id": "EN-004-47", "group": 4, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["11"]}
+{"id": "EN-004-48", "group": 4, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["Q"]}
+{"id": "EN-004-49", "group": 4, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-004-50", "group": 4, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["190"]}
+{"id": "EN-005-01", "group": 5, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["3"]}
+{"id": "EN-005-02", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["164"]}
+{"id": "EN-005-03", "group": 5, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["H"]}
+{"id": "EN-005-04", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["37"]}
+{"id": "EN-005-05", "group": 5, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-005-06", "group": 5, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-005-07", "group": 5, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["772"]}
+{"id": "EN-005-08", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["10"]}
+{"id": "EN-005-09", "group": 5, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["E"]}
+{"id": "EN-005-10", "group": 5, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["892"]}
+{"id": "EN-005-11", "group": 5, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["576"]}
+{"id": "EN-005-12", "group": 5, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["46"]}
+{"id": "EN-005-13", "group": 5, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["902"]}
+{"id": "EN-005-14", "group": 5, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["148"]}
+{"id": "EN-005-15", "group": 5, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-005-16", "group": 5, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-005-17", "group": 5, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "multi", "correct": ["What is the byte offset of the last lane? Proposed answer: 244", "How many bytes do those sectors contain? Proposed answer: 224"]}
+{"id": "EN-005-18", "group": 5, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["8"]}
+{"id": "EN-005-19", "group": 5, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["39"]}
+{"id": "EN-005-20", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["How many warp instructions issue? Proposed answer: 18", "What is SIMD utilization in whole percent, rounded down? Proposed answer: 57"]}
+{"id": "EN-005-21", "group": 5, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["7896"]}
+{"id": "EN-005-22", "group": 5, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["6"]}
+{"id": "EN-005-23", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["129"]}
+{"id": "EN-005-24", "group": 5, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["One thread"]}
+{"id": "EN-005-25", "group": 5, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["25"]}
+{"id": "EN-005-26", "group": 5, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["2268"]}
+{"id": "EN-005-27", "group": 5, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "multi", "correct": ["How many floats are allocated including padding? Proposed answer: 1680", "How many bytes are allocated in total? Proposed answer: 6720", "What is the padded row stride in bytes? Proposed answer: 140"]}
+{"id": "EN-005-28", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-005-29", "group": 5, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["16"]}
+{"id": "EN-005-30", "group": 5, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["320"]}
+{"id": "EN-005-31", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["What is SIMD utilization in whole percent, rounded down? Proposed answer: 77", "How many lane-instructions do useful work? Proposed answer: 224"]}
+{"id": "EN-005-32", "group": 5, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-005-33", "group": 5, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["42"]}
+{"id": "EN-005-34", "group": 5, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["3050"]}
+{"id": "EN-005-35", "group": 5, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["79488"]}
+{"id": "EN-005-36", "group": 5, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-005-37", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["13"]}
+{"id": "EN-005-38", "group": 5, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["344"]}
+{"id": "EN-005-39", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["244"]}
+{"id": "EN-005-40", "group": 5, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["14"]}
+{"id": "EN-005-41", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["119"]}
+{"id": "EN-005-42", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["22"]}
+{"id": "EN-005-43", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["23"]}
+{"id": "EN-005-44", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["75"]}
+{"id": "EN-005-45", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-005-46", "group": 5, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-005-47", "group": 5, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["P"]}
+{"id": "EN-005-48", "group": 5, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["162"]}
+{"id": "EN-005-49", "group": 5, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "multi", "correct": ["How many bytes of array storage belong to one thread? Proposed answer: 136", "How many distinct private array elements are named if each thread accesses its own index 17? Proposed answer: 32"]}
+{"id": "EN-005-50", "group": 5, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-006-01", "group": 6, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["44"]}
+{"id": "EN-006-02", "group": 6, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["P"]}
+{"id": "EN-006-03", "group": 6, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["14993"]}
+{"id": "EN-006-04", "group": 6, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["F"]}
+{"id": "EN-006-05", "group": 6, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["2150"]}
+{"id": "EN-006-06", "group": 6, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["2178"]}
+{"id": "EN-006-07", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["8"]}
+{"id": "EN-006-08", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["28"]}
+{"id": "EN-006-09", "group": 6, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["110"]}
+{"id": "EN-006-10", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-006-11", "group": 6, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["40"]}
+{"id": "EN-006-12", "group": 6, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["70500"]}
+{"id": "EN-006-13", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-006-14", "group": 6, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["217"]}
+{"id": "EN-006-15", "group": 6, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["336"]}
+{"id": "EN-006-16", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["6"]}
+{"id": "EN-006-17", "group": 6, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["32"]}
+{"id": "EN-006-18", "group": 6, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "multi", "correct": ["Which node immediately postdominates F? Proposed answer: N", "Which node immediately dominates F? Proposed answer: S"]}
+{"id": "EN-006-19", "group": 6, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-006-20", "group": 6, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-006-21", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["7"]}
+{"id": "EN-006-22", "group": 6, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "multi", "correct": ["What is theoretical occupancy in percent, rounded down? Proposed answer: 50", "How many blocks fit considering only registers? Proposed answer: 2", "How many blocks can reside simultaneously? Proposed answer: 2"]}
+{"id": "EN-006-23", "group": 6, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-006-24", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["5"]}
+{"id": "EN-006-25", "group": 6, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["11520"]}
+{"id": "EN-006-26", "group": 6, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["288"]}
+{"id": "EN-006-27", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["How many lane-instruction slots are inactive? Proposed answer: 293", "How many warp instructions issue? Proposed answer: 23"]}
+{"id": "EN-006-28", "group": 6, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["500"]}
+{"id": "EN-006-29", "group": 6, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["29"]}
+{"id": "EN-006-30", "group": 6, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-006-31", "group": 6, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["6912"]}
+{"id": "EN-006-32", "group": 6, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["27"]}
+{"id": "EN-006-33", "group": 6, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["15"]}
+{"id": "EN-006-34", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["18"]}
+{"id": "EN-006-35", "group": 6, "topic": 5, "topic_name": "Algorithms", "origin": "self-authored:1249", "kind": "single", "correct": ["Block matrix-vector multiplication"]}
+{"id": "EN-006-36", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["80"]}
+{"id": "EN-006-37", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["66"]}
+{"id": "EN-006-38", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["159"]}
+{"id": "EN-006-39", "group": 6, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["151"]}
+{"id": "EN-006-40", "group": 6, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "multi", "correct": ["How many valid threads are in the last block? Proposed answer: 28", "How many blocks are launched? Proposed answer: 119"]}
+{"id": "EN-006-41", "group": 6, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "multi", "correct": ["Which direction flag explicitly describes this transfer? Proposed answer: cudaMemcpyDeviceToHost", "What is the source byte offset? Proposed answer: 128"]}
+{"id": "EN-006-42", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["9"]}
+{"id": "EN-006-43", "group": 6, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["77"]}
+{"id": "EN-006-44", "group": 6, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-006-45", "group": 6, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["32"]}
+{"id": "EN-006-46", "group": 6, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-006-47", "group": 6, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-006-48", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-006-49", "group": 6, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["12"]}
+{"id": "EN-006-50", "group": 6, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["43"]}
+{"id": "EN-007-01", "group": 7, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["30"]}
+{"id": "EN-007-02", "group": 7, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["51"]}
+{"id": "EN-007-03", "group": 7, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["E"]}
+{"id": "EN-007-04", "group": 7, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["242"]}
+{"id": "EN-007-05", "group": 7, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["28"]}
+{"id": "EN-007-06", "group": 7, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-007-07", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["31"]}
+{"id": "EN-007-08", "group": 7, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["4864"]}
+{"id": "EN-007-09", "group": 7, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["79872"]}
+{"id": "EN-007-10", "group": 7, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "multi", "correct": ["How many warps can be resident? Proposed answer: 20", "How many blocks fit considering only registers? Proposed answer: 25"]}
+{"id": "EN-007-11", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["152"]}
+{"id": "EN-007-12", "group": 7, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["27444"]}
+{"id": "EN-007-13", "group": 7, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["936"]}
+{"id": "EN-007-14", "group": 7, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["36"]}
+{"id": "EN-007-15", "group": 7, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-007-16", "group": 7, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["263"]}
+{"id": "EN-007-17", "group": 7, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-007-18", "group": 7, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "multi", "correct": ["What is the useful byte percentage, rounded down? Proposed answer: 25", "How many bytes do those sectors contain? Proposed answer: 192"]}
+{"id": "EN-007-19", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["58"]}
+{"id": "EN-007-20", "group": 7, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["Device memory with possible caching"]}
+{"id": "EN-007-21", "group": 7, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-007-22", "group": 7, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["219"]}
+{"id": "EN-007-23", "group": 7, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-007-24", "group": 7, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["7200"]}
+{"id": "EN-007-25", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["How many lane-instruction slots are inactive? Proposed answer: 68", "How many lane-instructions do useful work? Proposed answer: 220", "How many warp instructions issue? Proposed answer: 9"]}
+{"id": "EN-007-26", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["47"]}
+{"id": "EN-007-27", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["117"]}
+{"id": "EN-007-28", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-007-29", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["38"]}
+{"id": "EN-007-30", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["What is SIMD utilization in whole percent, rounded down? Proposed answer: 64", "How many lane-instructions do useful work? Proposed answer: 288"]}
+{"id": "EN-007-31", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["25"]}
+{"id": "EN-007-32", "group": 7, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["48"]}
+{"id": "EN-007-33", "group": 7, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["U"]}
+{"id": "EN-007-34", "group": 7, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["113"]}
+{"id": "EN-007-35", "group": 7, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["2688"]}
+{"id": "EN-007-36", "group": 7, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-007-37", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["5"]}
+{"id": "EN-007-38", "group": 7, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["32"]}
+{"id": "EN-007-39", "group": 7, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-007-40", "group": 7, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["596"]}
+{"id": "EN-007-41", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-007-42", "group": 7, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["7344"]}
+{"id": "EN-007-43", "group": 7, "topic": 7, "topic_name": "Global access", "origin": "self-authored:2612", "kind": "single", "correct": ["Bandwidth"]}
+{"id": "EN-007-44", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["14"]}
+{"id": "EN-007-45", "group": 7, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["99"]}
+{"id": "EN-007-46", "group": 7, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["D"]}
+{"id": "EN-007-47", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["14"]}
+{"id": "EN-007-48", "group": 7, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "multi", "correct": ["How many bytes are occupied by two input tiles in a double-buffered TQue? Proposed answer: 64", "At what element offset should core 2 bind its GlobalTensor? Proposed answer: 1312"]}
+{"id": "EN-007-49", "group": 7, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["60"]}
+{"id": "EN-007-50", "group": 7, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["19"]}
+{"id": "EN-008-01", "group": 8, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-008-02", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-008-03", "group": 8, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["16"]}
+{"id": "EN-008-04", "group": 8, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-008-05", "group": 8, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["33"]}
+{"id": "EN-008-06", "group": 8, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["42"]}
+{"id": "EN-008-07", "group": 8, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["59"]}
+{"id": "EN-008-08", "group": 8, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-008-09", "group": 8, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["5120"]}
+{"id": "EN-008-10", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["34"]}
+{"id": "EN-008-11", "group": 8, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["96"]}
+{"id": "EN-008-12", "group": 8, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["62"]}
+{"id": "EN-008-13", "group": 8, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["12"]}
+{"id": "EN-008-14", "group": 8, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-008-15", "group": 8, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["304"]}
+{"id": "EN-008-16", "group": 8, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-008-17", "group": 8, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["18"]}
+{"id": "EN-008-18", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["79"]}
+{"id": "EN-008-19", "group": 8, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["184"]}
+{"id": "EN-008-20", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["50"]}
+{"id": "EN-008-21", "group": 8, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["48"]}
+{"id": "EN-008-22", "group": 8, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["325"]}
+{"id": "EN-008-23", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["What is SIMD utilization in whole percent, rounded down? Proposed answer: 78", "How many lane-instruction slots are inactive? Proposed answer: 145"]}
+{"id": "EN-008-24", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["83886080"]}
+{"id": "EN-008-25", "group": 8, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["36"]}
+{"id": "EN-008-26", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["11"]}
+{"id": "EN-008-27", "group": 8, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "multi", "correct": ["How many valid threads are in the last block? Proposed answer: 19", "How many blocks are launched? Proposed answer: 201"]}
+{"id": "EN-008-28", "group": 8, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-008-29", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["162"]}
+{"id": "EN-008-30", "group": 8, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1680"]}
+{"id": "EN-008-31", "group": 8, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "multi", "correct": ["How many output elements are produced? Proposed answer: 8", "How many values are used from one row of the left operand for a single dot product? Proposed answer: 44", "How many scalar multiplications are required? Proposed answer: 352"]}
+{"id": "EN-008-32", "group": 8, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["10240"]}
+{"id": "EN-008-33", "group": 8, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["H"]}
+{"id": "EN-008-34", "group": 8, "topic": 10, "topic_name": "Occupancy", "origin": "reserve:133", "kind": "single", "correct": ["allocate"]}
+{"id": "EN-008-35", "group": 8, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-008-36", "group": 8, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["43"]}
+{"id": "EN-008-37", "group": 8, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-008-38", "group": 8, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["30456"]}
+{"id": "EN-008-39", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["48"]}
+{"id": "EN-008-40", "group": 8, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "multi", "correct": ["What is the useful byte percentage, rounded down? Proposed answer: 12", "How many sectors are touched? Proposed answer: 15", "What is the byte offset of the last lane? Proposed answer: 624"]}
+{"id": "EN-008-41", "group": 8, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["128"]}
+{"id": "EN-008-42", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["48"]}
+{"id": "EN-008-43", "group": 8, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["36"]}
+{"id": "EN-008-44", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["56"]}
+{"id": "EN-008-45", "group": 8, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["8"]}
+{"id": "EN-008-46", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-008-47", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["How many warp instructions issue? Proposed answer: 9", "How many lane-instructions do useful work? Proposed answer: 164"]}
+{"id": "EN-008-48", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["10"]}
+{"id": "EN-008-49", "group": 8, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["5"]}
+{"id": "EN-008-50", "group": 8, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["5888"]}
+{"id": "EN-009-01", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["3"]}
+{"id": "EN-009-02", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-009-03", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["30"]}
+{"id": "EN-009-04", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["192"]}
+{"id": "EN-009-05", "group": 9, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["71680"]}
+{"id": "EN-009-06", "group": 9, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["277"]}
+{"id": "EN-009-07", "group": 9, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["416"]}
+{"id": "EN-009-08", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["9"]}
+{"id": "EN-009-09", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-009-10", "group": 9, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "multi", "correct": ["Which node immediately dominates P? Proposed answer: M", "How many successors does P have? Proposed answer: 2"]}
+{"id": "EN-009-11", "group": 9, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["31360"]}
+{"id": "EN-009-12", "group": 9, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["1016"]}
+{"id": "EN-009-13", "group": 9, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["498"]}
+{"id": "EN-009-14", "group": 9, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["18"]}
+{"id": "EN-009-15", "group": 9, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["3040"]}
+{"id": "EN-009-16", "group": 9, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["272"]}
+{"id": "EN-009-17", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["98"]}
+{"id": "EN-009-18", "group": 9, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["321"]}
+{"id": "EN-009-19", "group": 9, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["53"]}
+{"id": "EN-009-20", "group": 9, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["183"]}
+{"id": "EN-009-21", "group": 9, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["659"]}
+{"id": "EN-009-22", "group": 9, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["80896"]}
+{"id": "EN-009-23", "group": 9, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "multi", "correct": ["What is the padded row stride in bytes? Proposed answer: 328", "How many bytes of padding are allocated? Proposed answer: 2304", "How many bytes are allocated in total? Proposed answer: 20992"]}
+{"id": "EN-009-24", "group": 9, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["1349"]}
+{"id": "EN-009-25", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["24"]}
+{"id": "EN-009-26", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["6"]}
+{"id": "EN-009-27", "group": 9, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "multi", "correct": ["How many successors does S have? Proposed answer: 1", "Which node immediately dominates S? Proposed answer: V", "Which node immediately postdominates H? Proposed answer: N"]}
+{"id": "EN-009-28", "group": 9, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-009-29", "group": 9, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["39288"]}
+{"id": "EN-009-30", "group": 9, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["3822"]}
+{"id": "EN-009-31", "group": 9, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-009-32", "group": 9, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-009-33", "group": 9, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["5635"]}
+{"id": "EN-009-34", "group": 9, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["10560"]}
+{"id": "EN-009-35", "group": 9, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["E"]}
+{"id": "EN-009-36", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["232"]}
+{"id": "EN-009-37", "group": 9, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["32"]}
+{"id": "EN-009-38", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["12"]}
+{"id": "EN-009-39", "group": 9, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["108"]}
+{"id": "EN-009-40", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["12"]}
+{"id": "EN-009-41", "group": 9, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["12"]}
+{"id": "EN-009-42", "group": 9, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["72"]}
+{"id": "EN-009-43", "group": 9, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["45"]}
+{"id": "EN-009-44", "group": 9, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["22"]}
+{"id": "EN-009-45", "group": 9, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["4"]}
+{"id": "EN-009-46", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["What is SIMD utilization in whole percent, rounded down? Proposed answer: 55", "How many lane-instruction slots are inactive? Proposed answer: 230"]}
+{"id": "EN-009-47", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["9"]}
+{"id": "EN-009-48", "group": 9, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["5"]}
+{"id": "EN-009-49", "group": 9, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "multi", "correct": ["What is theoretical occupancy in percent, rounded down? Proposed answer: 100", "How many blocks can reside simultaneously? Proposed answer: 4"]}
+{"id": "EN-009-50", "group": 9, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["5"]}
+{"id": "EN-010-01", "group": 10, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-010-02", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["0"]}
+{"id": "EN-010-03", "group": 10, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["15"]}
+{"id": "EN-010-04", "group": 10, "topic": 6, "topic_name": "Ascend CANN", "origin": "generated", "kind": "single", "correct": ["3264"]}
+{"id": "EN-010-05", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["20"]}
+{"id": "EN-010-06", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "multi", "correct": ["How many lane-instruction slots are inactive? Proposed answer: 220", "What is SIMD utilization in whole percent, rounded down? Proposed answer: 68", "How many lane-instructions do useful work? Proposed answer: 484"]}
+{"id": "EN-010-07", "group": 10, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["480"]}
+{"id": "EN-010-08", "group": 10, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["2760"]}
+{"id": "EN-010-09", "group": 10, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-010-10", "group": 10, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["792"]}
+{"id": "EN-010-11", "group": 10, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["544"]}
+{"id": "EN-010-12", "group": 10, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["L"]}
+{"id": "EN-010-13", "group": 10, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["7700"]}
+{"id": "EN-010-14", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["26"]}
+{"id": "EN-010-15", "group": 10, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["61"]}
+{"id": "EN-010-16", "group": 10, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["12800"]}
+{"id": "EN-010-17", "group": 10, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["H"]}
+{"id": "EN-010-18", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["20"]}
+{"id": "EN-010-19", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-010-20", "group": 10, "topic": 9, "topic_name": "Local memory", "origin": "generated", "kind": "single", "correct": ["2560"]}
+{"id": "EN-010-21", "group": 10, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["48"]}
+{"id": "EN-010-22", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["10"]}
+{"id": "EN-010-23", "group": 10, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["2344"]}
+{"id": "EN-010-24", "group": 10, "topic": 4, "topic_name": "Boundaries", "origin": "generated", "kind": "single", "correct": ["1063"]}
+{"id": "EN-010-25", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["8"]}
+{"id": "EN-010-26", "group": 10, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["42"]}
+{"id": "EN-010-27", "group": 10, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-010-28", "group": 10, "topic": 4, "topic_name": "Boundaries", "origin": "self-authored:1466", "kind": "single", "correct": ["Write-back"]}
+{"id": "EN-010-29", "group": 10, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["44"]}
+{"id": "EN-010-30", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["70"]}
+{"id": "EN-010-31", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-010-32", "group": 10, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["171"]}
+{"id": "EN-010-33", "group": 10, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "multi", "correct": ["Which bank serves the last active lane? Proposed answer: 5", "How many distinct words are requested? Proposed answer: 22"]}
+{"id": "EN-010-34", "group": 10, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "single", "correct": ["1"]}
+{"id": "EN-010-35", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["18"]}
+{"id": "EN-010-36", "group": 10, "topic": 10, "topic_name": "Occupancy", "origin": "generated", "kind": "single", "correct": ["28"]}
+{"id": "EN-010-37", "group": 10, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["320"]}
+{"id": "EN-010-38", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["90"]}
+{"id": "EN-010-39", "group": 10, "topic": 8, "topic_name": "Host transfers", "origin": "generated", "kind": "single", "correct": ["160"]}
+{"id": "EN-010-40", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["2"]}
+{"id": "EN-010-41", "group": 10, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "single", "correct": ["744"]}
+{"id": "EN-010-42", "group": 10, "topic": 3, "topic_name": "Shared memory", "origin": "long-code:53", "kind": "single", "correct": ["Two threads writing to the same lane in the same round; read-modify-write is not atomic."]}
+{"id": "EN-010-43", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["43"]}
+{"id": "EN-010-44", "group": 10, "topic": 6, "topic_name": "Ascend CANN", "origin": "practice-30:11", "kind": "single", "correct": ["(__gm__ float*)x + b*320"]}
+{"id": "EN-010-45", "group": 10, "topic": 5, "topic_name": "Algorithms", "origin": "generated", "kind": "single", "correct": ["42"]}
+{"id": "EN-010-46", "group": 10, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "multi", "correct": ["How many bytes are allocated in total? Proposed answer: 8680", "How many bytes of padding are allocated? Proposed answer: 3360"]}
+{"id": "EN-010-47", "group": 10, "topic": 3, "topic_name": "Shared memory", "origin": "generated", "kind": "multi", "correct": ["How many extra elements are needed for the halo? Proposed answer: 324", "How many input elements are staged? Proposed answer: 704"]}
+{"id": "EN-010-48", "group": 10, "topic": 1, "topic_name": "SIMT", "origin": "generated", "kind": "single", "correct": ["51"]}
+{"id": "EN-010-49", "group": 10, "topic": 7, "topic_name": "Global access", "origin": "generated", "kind": "single", "correct": ["9"]}
+{"id": "EN-010-50", "group": 10, "topic": 2, "topic_name": "Control flow", "origin": "generated", "kind": "multi", "correct": ["Which node immediately postdominates R? Proposed answer: C", "Which node immediately dominates G? Proposed answer: V"]}

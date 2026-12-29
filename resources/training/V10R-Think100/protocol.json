@@ -1,0 +1,15 @@
+{
+  "system": "Solve the GPU question. One or several choices may be correct. On the first line give only sorted uppercase answer letters, no punctuation. On the second line give a concise, checkable solution in English (at most 45 words). Include the relevant rule or numerical substitution. Do not refer to letter labels in the solution.",
+  "questions": 100,
+  "teacher": "Qwen3.5-35B-A3B-Q4_K_M.gguf",
+  "modes": [
+    "off",
+    "on"
+  ],
+  "budget": 512,
+  "rag": false,
+  "temperature": 0,
+  "max_tokens": 768,
+  "seed": 42,
+  "sha256": "eaf8826c4457147c0cc9fa023394e630f02368bf6885745d89e594831491c2eb"
+}

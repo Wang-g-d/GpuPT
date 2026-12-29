@@ -1,5 +1,13 @@
 # Third-party notices
 
+## Course materials and datasets
+
+The maintainer has confirmed permission to distribute the course materials included in this release, including the lecture handout, exam material and the two sets of textbook excerpts. The materials retain their original attribution and applicable terms. No additional downstream redistribution rights are granted here. See the [data guide](resources/README.md) for the scope of this release.
+
+- The autumn 2026 GPU Architecture and Programming handout from the University of Chinese Academy of Sciences is the source for the lecture PDF, slide images, OCR, revision guides and lecture-based cards. See the [chapter index](resources/knowledge/README.md#章节索引).
+- [UCAS-GPU-Study-Flow at b790246](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/tree/b790246f0941478d275ea3491ce6ea77ac0e525c) supplied the [exam compilation](resources/evaluation/exams/README.md) and the index used to prepare excerpts from *General-Purpose Graphics Processor Architecture* (2018) and *Programming Massively Parallel Processors* (4th edition). Source keys, book titles and locations are retained. The NVIDIA documentation cards identify their source URLs individually.
+- The historical questions, development set and V9_EN comparison data draw on [GPU-Course-Lab](https://github.com/STEAVETM/GPU-Course-Lab). Its original questions, explanations and arrangement are for non-commercial study and research. Retain attribution and consult the [evaluation](resources/evaluation/README.md) and [training](resources/training/README.md) notes for details.
+
 ## UCAS-GPU-Study-Flow
 
 The following files are adapted from [Wzhongkai/UCAS-GPU-Study-Flow at b790246](https://github.com/Wzhongkai/UCAS-GPU-Study-Flow/tree/b790246f0941478d275ea3491ce6ea77ac0e525c).

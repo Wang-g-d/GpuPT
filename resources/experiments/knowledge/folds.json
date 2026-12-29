@@ -1,0 +1,73 @@
+{
+ "dev_only": true,
+ "folds": [
+  {
+   "fold": 0,
+   "n": 78,
+   "choice": "B",
+   "correct": 67,
+   "control": 68,
+   "all": {
+    "A": 68,
+    "B": 67,
+    "C": 67,
+    "D": 64
+   }
+  },
+  {
+   "fold": 1,
+   "n": 75,
+   "choice": "B",
+   "correct": 64,
+   "control": 64,
+   "all": {
+    "A": 64,
+    "B": 64,
+    "C": 62,
+    "D": 64
+   }
+  },
+  {
+   "fold": 2,
+   "n": 74,
+   "choice": "B",
+   "correct": 69,
+   "control": 65,
+   "all": {
+    "A": 65,
+    "B": 69,
+    "C": 68,
+    "D": 68
+   }
+  },
+  {
+   "fold": 3,
+   "n": 92,
+   "choice": "B",
+   "correct": 82,
+   "control": 80,
+   "all": {
+    "A": 80,
+    "B": 82,
+    "C": 82,
+    "D": 82
+   }
+  },
+  {
+   "fold": 4,
+   "n": 93,
+   "choice": "B",
+   "correct": 84,
+   "control": 80,
+   "all": {
+    "A": 80,
+    "B": 84,
+    "C": 81,
+    "D": 80
+   }
+  }
+ ],
+ "n": 412,
+ "selected_correct": 366,
+ "control": 357
+}

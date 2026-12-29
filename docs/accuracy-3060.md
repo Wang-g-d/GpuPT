@@ -1,11 +1,11 @@
 # 小显存设备上的多选复核与检索
 
-建议先用默认的 `review` 保存一份初答，再对照 `grounded`。下例采用 4B Q4_K_M、四个槽位和每槽 6144 个上下文 token。请先按[快速开始](../README.md#快速开始)准备模型与 llama.cpp，准备[课件 JSONL](rules-and-notes.md#什么时候检索课件)，用自己的文件替换示例路径。
+建议先用默认的 `review` 保存一份初答，再对照 `grounded`。下例采用 4B Q4_K_M、四个槽位和每槽 6144 个上下文 token。请先按[快速开始](../README.md#快速开始)准备模型与 llama.cpp，以下示例直接使用[随库提供的讲义](../resources/knowledge/README.md)。
 
 ```bash
-python -m gpupt --file question.txt --mode review --profile original
-python -m gpupt --file question.txt --mode grounded --profile original --notes data/slides.jsonl --slots 4 --ctx 6144
-python -m gpupt --file question.txt --mode retry --profile original --notes data/slides.jsonl --slots 4 --ctx 6144
+python -m gpupt --file examples/stream.txt --mode review --profile original
+python -m gpupt --file examples/stream.txt --mode grounded --profile original --notes resources/knowledge/slides_structured.jsonl --slots 4 --ctx 6144
+python -m gpupt --file examples/stream.txt --mode retry --profile original --notes resources/knowledge/slides_structured.jsonl --slots 4 --ctx 6144
 ```
 
 只给 `--notes` 使用 BM25，不加载嵌入模型。没有课件也能运行 `grounded`，但不能用课件作第二来源。CPU 部署见[纯 CPU 说明](cpu.md)。
@@ -31,12 +31,12 @@ python -m gpupt --file question.txt --mode retry --profile original --notes data
 
 ## 可选的向量检索
 
-下面两步可分开运行。建立索引时先退出占用显存的答题服务。构建阶段默认使用 CUDA，也可加 `--cpu`。嵌入模型路径必须显式提供。
+使用[预建索引](../resources/indices/README.md)时，可跳过建库命令，将最后一行的 `data/slides.npz` 改成 `resources/indices/slides.npz`。建立索引时先退出占用显存的答题服务。构建阶段默认使用 CUDA，也可加 `--cpu`。嵌入模型路径必须显式提供。
 
 ```bash
 python -m pip install -e ".[vectors]"
-python -m gpupt.vectors --notes data/slides.jsonl --server runtime/llama-server.exe --model models/Qwen3-Embedding-0.6B-Q8_0.gguf --output data/slides.npz
-python -m gpupt --file question.txt --mode consensus --notes data/slides.jsonl --vectors data/slides.npz --embedding-model models/Qwen3-Embedding-0.6B-Q8_0.gguf
+python -m gpupt.vectors --notes resources/knowledge/slides_structured.jsonl --server runtime/llama-server.exe --model models/Qwen3-Embedding-0.6B-Q8_0.gguf --output data/slides.npz
+python -m gpupt --file examples/stream.txt --mode consensus --notes resources/knowledge/slides_structured.jsonl --vectors data/slides.npz --embedding-model models/Qwen3-Embedding-0.6B-Q8_0.gguf
 ```
 
 - **建库**。先过滤课件，再逐条编码。索引记录有序编号、过滤后语料摘要、嵌入模型摘要和上下文长度 2048。加载时逐项核对，材料或模型变化后需重建。请妥善保管原文和索引。
@@ -45,7 +45,7 @@ python -m gpupt --file question.txt --mode consensus --notes data/slides.jsonl -
 - **对照**。GUI 和评测命令也接受这些检索参数。比较不同检索方式时，保持复核方式、模型、上下文和题目顺序一致，为每组指定不同的输出目录。
 
 ```bash
-python -m gpupt.benchmark --input examples/practice.jsonl --output runs/lexical --profiles original --modes review consensus grounded --notes data/slides.jsonl
+python -m gpupt.benchmark --input examples/practice.jsonl --output runs/lexical --profiles original --modes review consensus grounded --notes resources/knowledge/slides_structured.jsonl
 ```
 
 每题按完整选项集合计分，分别统计单选、多选、改对、改错和总耗时。相同题干或同一模板的改写应放在同一数据分组。参与过卡片或规则设计的题目只能用于回归测试。默认模式的选择应以独立题集的结果为准。

@@ -30,7 +30,7 @@ python -m gpupt.gui --cpu --file question.jpg
 ```bash
 python -m gpupt --file examples/stream.txt --mode recheck
 python -m gpupt.benchmark --input examples/practice.jsonl --output runs/new-check --modes review recheck
-python -m gpupt.benchmark --input examples/practice.jsonl --output runs/with-notes --modes recheck --notes data/slides.jsonl
+python -m gpupt.benchmark --input examples/practice.jsonl --output runs/with-notes --modes recheck --notes resources/knowledge/slides_structured.jsonl
 ```
 
 以上为独立使用示例。分开保存不同语料、不同硬件及版本的断点。正式对照应锁定相同权重、推理引擎、硬件、并发与题集，报告改对、改错和净增。历史题参与了规则开发，评估新题泛化需要额外留出的不同模板。
